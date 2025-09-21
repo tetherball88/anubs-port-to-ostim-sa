@@ -27,11 +27,12 @@
     "actors": [
         {
             "intendedSex": "male",
-            "sosBend": 5,
+            "sosBend": 3,
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "lyingback"
+                "lyingback",
+                "onbottom"
             ]
         },
         {
@@ -59,7 +60,6 @@
         }
     ],
     "tags": [
-        "anubs",
-        "reversecowgirl"
+        "nelson"
     ]
 }

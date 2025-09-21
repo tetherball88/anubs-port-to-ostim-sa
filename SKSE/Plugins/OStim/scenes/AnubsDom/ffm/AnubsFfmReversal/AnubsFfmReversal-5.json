@@ -27,7 +27,7 @@
     "actors": [
         {
             "intendedSex": "male",
-            "sosBend": 0,
+            "sosBend": -2,
             "scale": 1,
             "feetOnGround": true,
             "tags": [
@@ -45,10 +45,7 @@
                 "onbottom",
                 "facingaway",
                 "lyingfront"
-            ],
-            "autoTransitions": {
-                "climax": "AnubsFfmReversal-6"
-            }
+            ]
         },
         {
             "intendedSex": "female",
@@ -58,7 +55,10 @@
                 "ontop",
                 "facingaway",
                 "lyingfront"
-            ]
+            ],
+            "autoTransitions": {
+                "climax": "AnubsFfmReversal-6"
+            }
         }
     ],
     "actions": [
@@ -69,6 +69,6 @@
         }
     ],
     "tags": [
-        "anubs"
+        "prone"
     ]
 }

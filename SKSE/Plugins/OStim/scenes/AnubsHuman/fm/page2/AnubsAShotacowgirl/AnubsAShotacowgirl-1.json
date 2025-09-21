@@ -6,7 +6,8 @@
         {
             "origin": "AnubsHumanPage2",
             "description": "Anubs Adult S Cowgirl (remake)",
-            "icon": "OStim/sexual/cowgirl_mf"
+            "icon": "OStim/sexual/cowgirl_mf",
+            "priority": 600
         },
         {
             "destination": "AnubsAShotacowgirl-2",
@@ -50,7 +51,5 @@
             "target": 0
         }
     ],
-    "tags": [
-        "anubs"
-    ]
+    "tags": []
 }

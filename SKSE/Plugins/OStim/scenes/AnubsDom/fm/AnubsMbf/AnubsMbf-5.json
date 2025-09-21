@@ -11,7 +11,7 @@
     "actors": [
         {
             "intendedSex": "male",
-            "sosBend": -6,
+            "sosBend": -4,
             "scale": 1,
             "feetOnGround": false,
             "tags": [
@@ -26,7 +26,8 @@
             "feetOnGround": true,
             "tags": [
                 "sitting",
-                "ontop"
+                "ontop",
+                "climaxing"
             ]
         }
     ],
@@ -40,7 +41,7 @@
     ],
     "noRandomSelection": true,
     "tags": [
-        "anubs",
+        "cowgirl",
         "magic",
         "femdom",
         "transition"

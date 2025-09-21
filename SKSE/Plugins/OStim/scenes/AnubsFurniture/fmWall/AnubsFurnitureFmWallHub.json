@@ -12,7 +12,8 @@
         {
             "origin": "AnubsFmWallPack",
             "description": "AnubsFurnitureFmWallHub",
-            "icon": "OStim/anub_pack"
+            "icon": "OStim/anub_pack",
+            "priority": -100
         },
         {
             "destination": "AnubsFmWallPack",

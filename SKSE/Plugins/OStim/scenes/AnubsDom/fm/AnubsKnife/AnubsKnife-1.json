@@ -6,7 +6,8 @@
         {
             "origin": "AnubsDomFmHub",
             "description": "Anubs  Knife Femdom",
-            "icon": "OStim/sexual/cowgirl_mf"
+            "icon": "OStim/sexual/cowgirl_mf",
+            "priority": 600
         },
         {
             "destination": "AnubsKnife-2",
@@ -51,7 +52,6 @@
         }
     ],
     "tags": [
-        "anubs",
         "femdom"
     ]
 }

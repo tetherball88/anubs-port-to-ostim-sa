@@ -6,7 +6,8 @@
         {
             "origin": "AnubsFurnitureFmBedHub",
             "description": "Anubs Adult Bed 2(invisible)",
-            "icon": "OStim/sexual/reversecowgirl_mf"
+            "icon": "OStim/sexual/reversecowgirl_mf",
+            "priority": 600
         },
         {
             "destination": "AnubsABed2-2",
@@ -55,9 +56,7 @@
             "target": 1
         }
     ],
-    "tags": [
-        "anubs"
-    ],
+    "tags": [],
     "furniture": "bed",
     "offset": {
         "x": 16,

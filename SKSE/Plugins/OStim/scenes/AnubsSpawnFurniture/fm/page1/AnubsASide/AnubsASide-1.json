@@ -6,7 +6,8 @@
         {
             "origin": "AnubsSpawnFurniturePage1",
             "description": "Anubs Adult Chair Side",
-            "icon": "OStim/sexual/sideways_mf"
+            "icon": "OStim/sexual/sideways_mf",
+            "priority": 600
         },
         {
             "destination": "AnubsASide-2",
@@ -27,7 +28,7 @@
     "actors": [
         {
             "intendedSex": "male",
-            "sosBend": 4,
+            "sosBend": 3,
             "scale": 1,
             "feetOnGround": true,
             "tags": [
@@ -51,7 +52,5 @@
         }
     ],
     "noRandomSelection": true,
-    "tags": [
-        "anubs"
-    ]
+    "tags": []
 }

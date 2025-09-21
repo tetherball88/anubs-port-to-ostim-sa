@@ -6,7 +6,8 @@
         {
             "origin": "AnubsHumanFfmHub",
             "description": "Anubs FFM Wakeup Handjob",
-            "icon": "OStim/positional/lyingdown_mff"
+            "icon": "OStim/positional/lyingdown_mff",
+            "priority": 400
         },
         {
             "destination": "AnubsFfmSleep-2",
@@ -57,7 +58,5 @@
             "actor": 0
         }
     ],
-    "tags": [
-        "anubs"
-    ]
+    "tags": []
 }

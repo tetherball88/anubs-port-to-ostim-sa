@@ -24,6 +24,7 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
+                "climaxing",
                 "facingaway",
                 "lyingfront"
             ]
@@ -37,7 +38,6 @@
         }
     ],
     "tags": [
-        "anubs",
         "prone",
         "transition"
     ]

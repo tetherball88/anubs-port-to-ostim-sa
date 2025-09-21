@@ -59,9 +59,11 @@
     ],
     "noRandomSelection": true,
     "tags": [
-        "anubs",
         "femdom",
         "cowgirl"
     ],
-    "furniture": "chair"
+    "furniture": "chair",
+    "offset": {
+        "r": 180
+    }
 }

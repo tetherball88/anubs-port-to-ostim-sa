@@ -6,7 +6,8 @@
         {
             "origin": "AnubsLesbianFfHub",
             "description": "Anubs Lesbian",
-            "icon": "OStim/sexual/cunnilingus_ff"
+            "icon": "OStim/sexual/cunnilingus_ff",
+            "priority": 600
         },
         {
             "destination": "AnubsLesbian-2",
@@ -49,7 +50,5 @@
             "target": 1
         }
     ],
-    "tags": [
-        "anubs"
-    ]
+    "tags": []
 }

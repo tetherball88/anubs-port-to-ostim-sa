@@ -6,7 +6,8 @@
         {
             "origin": "AnubsFurnitureFmTableHub",
             "description": "Anubs Adult Table 2 (Invisible)",
-            "icon": "OStim/sexual/table/missionary_legsup_mf"
+            "icon": "OStim/sexual/table/missionary_legsup_mf",
+            "priority": 600
         },
         {
             "destination": "AnubsAInvTable-2",
@@ -27,7 +28,7 @@
     "actors": [
         {
             "intendedSex": "male",
-            "sosBend": 7,
+            "sosBend": 6,
             "scale": 1,
             "feetOnGround": true,
             "tags": [
@@ -55,8 +56,6 @@
             "target": 0
         }
     ],
-    "tags": [
-        "anubs"
-    ],
+    "tags": [],
     "furniture": "table"
 }

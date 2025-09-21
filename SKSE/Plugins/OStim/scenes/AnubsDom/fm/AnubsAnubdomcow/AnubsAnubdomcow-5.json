@@ -11,7 +11,7 @@
     "actors": [
         {
             "intendedSex": "male",
-            "sosBend": 1,
+            "sosBend": 0,
             "scale": 1,
             "feetOnGround": true,
             "tags": [
@@ -24,6 +24,7 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
+                "climaxing",
                 "facingaway",
                 "squatting"
             ]
@@ -42,7 +43,6 @@
         }
     ],
     "tags": [
-        "anubs",
         "cowgirl",
         "femdom",
         "transition"

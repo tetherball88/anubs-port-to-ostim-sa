@@ -6,7 +6,8 @@
         {
             "origin": "AnubsHumanPage3",
             "description": "Anubs Split Pose Sex",
-            "icon": "OStim/sexual/doggystyle_mf"
+            "icon": "OStim/sexual/doggystyle_mf",
+            "priority": 600
         },
         {
             "destination": "AnubsJacko-2",
@@ -52,7 +53,5 @@
             "target": 1
         }
     ],
-    "tags": [
-        "anubs"
-    ]
+    "tags": []
 }

@@ -6,7 +6,8 @@
         {
             "origin": "AnubsHumanPage4",
             "description": "Anubs  Training",
-            "icon": "OStim/sexual/carryingsex_mf"
+            "icon": "OStim/sexual/carryingsex_mf",
+            "priority": 600
         },
         {
             "destination": "AnubsTraining-2",
@@ -50,7 +51,5 @@
             "target": 1
         }
     ],
-    "tags": [
-        "anubs"
-    ]
+    "tags": []
 }

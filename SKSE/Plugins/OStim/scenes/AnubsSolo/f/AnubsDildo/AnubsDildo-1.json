@@ -6,7 +6,8 @@
         {
             "origin": "AnubsSoloFHub",
             "description": "Anubs  Magick Dildos",
-            "icon": "OStim/sexual/strapon_insert_vert"
+            "icon": "OStim/sexual/strapon_insert_vert",
+            "priority": 500
         },
         {
             "destination": "AnubsDildo-2",
@@ -35,7 +36,5 @@
         }
     ],
     "actions": [],
-    "tags": [
-        "anubs"
-    ]
+    "tags": []
 }

@@ -6,7 +6,8 @@
         {
             "origin": "AnubsLesbianFfHub",
             "description": "Anubs Lesbian Foot Fetish",
-            "icon": "OStim/sexual/cunnilingus_ff"
+            "icon": "OStim/sexual/cunnilingus_ff",
+            "priority": 600
         },
         {
             "destination": "AnubsLesbianFf-2",
@@ -54,7 +55,5 @@
             "target": 1
         }
     ],
-    "tags": [
-        "anubs"
-    ]
+    "tags": []
 }

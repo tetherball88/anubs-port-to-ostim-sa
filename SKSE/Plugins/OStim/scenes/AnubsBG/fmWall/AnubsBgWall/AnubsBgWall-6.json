@@ -15,7 +15,8 @@
             "scale": 1.15,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "climaxing"
             ]
         },
         {
@@ -24,7 +25,8 @@
             "feetOnGround": false,
             "tags": [
                 "suspended",
-                "facingaway"
+                "facingaway",
+                "climaxing"
             ]
         }
     ],
@@ -37,7 +39,6 @@
     ],
     "noRandomSelection": true,
     "tags": [
-        "anubs",
         "bigguy",
         "transition"
     ],

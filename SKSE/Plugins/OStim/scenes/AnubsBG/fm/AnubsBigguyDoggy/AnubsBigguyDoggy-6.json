@@ -25,7 +25,8 @@
             "feetOnGround": false,
             "tags": [
                 "lyingfront",
-                "facingaway"
+                "facingaway",
+                "climaxing"
             ]
         }
     ],
@@ -38,9 +39,8 @@
     ],
     "noRandomSelection": true,
     "tags": [
-        "anubs",
         "bigguy",
-        "doggystyle",
+        "prone",
         "transition"
     ]
 }

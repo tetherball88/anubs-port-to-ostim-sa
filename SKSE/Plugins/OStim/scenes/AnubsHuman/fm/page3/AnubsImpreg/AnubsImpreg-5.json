@@ -36,6 +36,9 @@
             ],
             "autoTransitions": {
                 "climax": "AnubsImpreg-6"
+            },
+            "offset": {
+                "y": 1
             }
         },
         {
@@ -65,7 +68,6 @@
         }
     ],
     "tags": [
-        "anubs",
         "missionary"
     ]
 }

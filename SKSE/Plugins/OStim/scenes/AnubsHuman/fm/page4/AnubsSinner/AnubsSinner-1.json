@@ -6,7 +6,8 @@
         {
             "origin": "AnubsHumanPage4",
             "description": "Anubs Kissing Standing",
-            "icon": "OStim/sexual/thighjob_mf"
+            "icon": "OStim/sexual/thighjob_mf",
+            "priority": 600
         },
         {
             "destination": "AnubsSinner-2",
@@ -27,7 +28,7 @@
     "actors": [
         {
             "intendedSex": "male",
-            "sosBend": -4,
+            "sosBend": -7,
             "scale": 1,
             "feetOnGround": true,
             "tags": [
@@ -60,7 +61,5 @@
             "target": 1
         }
     ],
-    "tags": [
-        "anubs"
-    ]
+    "tags": []
 }

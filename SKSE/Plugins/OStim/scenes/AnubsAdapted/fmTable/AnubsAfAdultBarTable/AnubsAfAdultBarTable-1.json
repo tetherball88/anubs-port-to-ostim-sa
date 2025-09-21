@@ -6,7 +6,8 @@
         {
             "origin": "AnubsAdaptedFmTableHub",
             "description": "Anubs Adult Bar Table",
-            "icon": "OStim/sexual/table/blowjob_lyingback_mf"
+            "icon": "OStim/sexual/table/blowjob_lyingback_mf",
+            "priority": 600
         },
         {
             "destination": "AnubsAfAdultBarTable-2",
@@ -55,9 +56,7 @@
             "target": 1
         }
     ],
-    "tags": [
-        "anubs"
-    ],
+    "tags": [],
     "furniture": "table",
     "offset": {
         "y": 30,

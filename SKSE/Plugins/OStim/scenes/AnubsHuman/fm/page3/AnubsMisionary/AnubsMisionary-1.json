@@ -6,7 +6,8 @@
         {
             "origin": "AnubsHumanPage3",
             "description": "Anubs  Missionary",
-            "icon": "OStim/sexual/missionary_mf"
+            "icon": "OStim/sexual/missionary_mf",
+            "priority": 600
         },
         {
             "destination": "AnubsMisionary-2",
@@ -60,7 +61,5 @@
             "target": 0
         }
     ],
-    "tags": [
-        "anubs"
-    ]
+    "tags": []
 }

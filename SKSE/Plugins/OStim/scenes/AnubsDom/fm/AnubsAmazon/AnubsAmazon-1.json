@@ -6,7 +6,8 @@
         {
             "origin": "AnubsDomFmHub",
             "description": "Anubs  Amazon",
-            "icon": "OStim/sexual/cowgirl_mf"
+            "icon": "OStim/sexual/femdom/amazon_mf",
+            "priority": 600
         },
         {
             "destination": "AnubsAmazon-2",
@@ -57,7 +58,6 @@
         }
     ],
     "tags": [
-        "anubs",
         "cowgirl",
         "femdom"
     ]

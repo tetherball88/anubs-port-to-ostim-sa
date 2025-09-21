@@ -1,8 +1,19 @@
 {
     "name": "Anubs FFM Lux Bed",
     "modpack": "AnubsAnimations",
-    "length": 11,
-    "destination": "AnubsFfmBed-5",
+    "length": 2,
+    "navigations": [
+        {
+            "destination": "AnubsFfmBed-5",
+            "description": "Back",
+            "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "AnubsSpawnFurnitureFfmHub",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
     "speeds": [
         {
             "animation": "AnubsFfmBed_6"
@@ -46,9 +57,7 @@
             "actor": 1
         }
     ],
-    "noRandomSelection": true,
     "tags": [
-        "anubs",
         "missionary",
         "transition"
     ]

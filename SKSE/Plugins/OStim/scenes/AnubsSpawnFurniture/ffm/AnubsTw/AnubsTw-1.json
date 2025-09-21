@@ -6,7 +6,8 @@
         {
             "origin": "AnubsSpawnFurnitureFfmHub",
             "description": "Anubs  FFM Throne Worship",
-            "icon": "OStim/symbols/placeholder"
+            "icon": "OStim/symbols/placeholder",
+            "priority": 600
         },
         {
             "destination": "AnubsTw-2",
@@ -63,8 +64,5 @@
             "target": 0
         }
     ],
-    "noRandomSelection": true,
-    "tags": [
-        "anubs"
-    ]
+    "tags": []
 }

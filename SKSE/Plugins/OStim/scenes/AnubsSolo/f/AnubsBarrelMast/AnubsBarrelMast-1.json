@@ -6,7 +6,8 @@
         {
             "origin": "AnubsSoloFHub",
             "description": "Anubs  Female Masturbation 3",
-            "icon": "OStim/sexual/femalemasturbation"
+            "icon": "OStim/sexual/femalemasturbation",
+            "priority": 300
         },
         {
             "destination": "AnubsBarrelMast-2",
@@ -41,7 +42,5 @@
         }
     ],
     "noRandomSelection": true,
-    "tags": [
-        "anubs"
-    ]
+    "tags": []
 }

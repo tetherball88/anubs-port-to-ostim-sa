@@ -6,7 +6,8 @@
         {
             "origin": "AnubsAdaptedFmHub",
             "description": "Anubs  Drunk",
-            "icon": "OStim/sexual/table/missionary_mf"
+            "icon": "OStim/sexual/table/missionary_mf",
+            "priority": 600
         },
         {
             "destination": "AnubsAfDrunk-2",
@@ -51,7 +52,5 @@
         }
     ],
     "noRandomSelection": true,
-    "tags": [
-        "anubs"
-    ]
+    "tags": []
 }

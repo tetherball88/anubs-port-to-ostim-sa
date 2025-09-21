@@ -6,7 +6,8 @@
         {
             "origin": "AnubsDomFmHub",
             "description": "Anubs  Sword Cowgirl",
-            "icon": "OStim/sexual/reversecowgirl_mf"
+            "icon": "OStim/sexual/reversecowgirl_mf",
+            "priority": 600
         },
         {
             "destination": "AnubsSwordCg-2",
@@ -46,7 +47,6 @@
     "actions": [],
     "noRandomSelection": true,
     "tags": [
-        "anubs",
         "femdom"
     ]
 }

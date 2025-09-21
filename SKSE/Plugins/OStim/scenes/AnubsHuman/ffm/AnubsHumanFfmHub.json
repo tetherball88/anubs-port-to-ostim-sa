@@ -11,7 +11,8 @@
         {
             "origin": "AnubsFfmPack",
             "description": "AnubsHumanFfmHub",
-            "icon": "OStim/anub_pack"
+            "icon": "OStim/anub_pack",
+            "priority": -100
         },
         {
             "destination": "AnubsFfmPack",

@@ -6,7 +6,8 @@
         {
             "origin": "AnubsHumanPage1",
             "description": "Anubs Adult 69",
-            "icon": "OStim/sexual/sixtynine_mf"
+            "icon": "OStim/sexual/sixtynine_mf",
+            "priority": 400
         },
         {
             "destination": "AnubsA69-2",
@@ -39,6 +40,7 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
+                "facingaway",
                 "kneeling"
             ]
         }
@@ -55,7 +57,5 @@
             "target": 1
         }
     ],
-    "tags": [
-        "anubs"
-    ]
+    "tags": []
 }

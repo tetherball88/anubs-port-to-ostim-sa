@@ -6,7 +6,8 @@
         {
             "origin": "AnubsFurnitureFmTableHub",
             "description": "Anubs Adult Table (Invisible)",
-            "icon": "OStim/sexual/table/missionary_mf"
+            "icon": "OStim/sexual/table/missionary_mf",
+            "priority": 600
         },
         {
             "destination": "AnubsATable-2",
@@ -52,9 +53,7 @@
             "target": 1
         }
     ],
-    "tags": [
-        "anubs"
-    ],
+    "tags": [],
     "furniture": "table",
     "offset": {
         "y": 20

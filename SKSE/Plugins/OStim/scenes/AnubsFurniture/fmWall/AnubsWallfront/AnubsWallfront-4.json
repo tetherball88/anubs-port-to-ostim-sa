@@ -27,7 +27,7 @@
     "actors": [
         {
             "intendedSex": "male",
-            "sosBend": 8,
+            "sosBend": 6,
             "scale": 1,
             "feetOnGround": true,
             "tags": [
@@ -53,10 +53,15 @@
             "type": "hugging",
             "actor": 1,
             "target": 0
+        },
+        {
+            "type": "leglocking",
+            "actor": 1,
+            "target": 0
         }
     ],
     "tags": [
-        "anubs"
+        "carrying"
     ],
     "furniture": "wall",
     "offset": {

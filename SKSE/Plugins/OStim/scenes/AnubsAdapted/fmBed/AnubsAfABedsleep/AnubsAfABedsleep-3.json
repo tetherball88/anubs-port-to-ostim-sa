@@ -27,12 +27,15 @@
     "actors": [
         {
             "intendedSex": "male",
-            "sosBend": -1,
+            "sosBend": 0,
             "scale": 1,
             "feetOnGround": true,
             "tags": [
                 "standing"
-            ]
+            ],
+            "offset": {
+                "z": -1
+            }
         },
         {
             "intendedSex": "female",
@@ -55,9 +58,7 @@
             "actor": 1
         }
     ],
-    "tags": [
-        "anubs"
-    ],
+    "tags": [],
     "furniture": "bed",
     "offset": {
         "x": 15,

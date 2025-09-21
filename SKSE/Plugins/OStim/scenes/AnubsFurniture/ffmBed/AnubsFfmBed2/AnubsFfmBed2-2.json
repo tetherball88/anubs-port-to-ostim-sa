@@ -63,9 +63,7 @@
             "actor": 2
         }
     ],
-    "tags": [
-        "anubs"
-    ],
+    "tags": [],
     "furniture": "bed",
     "offset": {
         "x": -20,

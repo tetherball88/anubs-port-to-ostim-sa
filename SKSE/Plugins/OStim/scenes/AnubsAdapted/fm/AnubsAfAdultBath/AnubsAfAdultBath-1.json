@@ -6,7 +6,8 @@
         {
             "origin": "AnubsAdaptedFmHub",
             "description": "Anubs Adult Bath",
-            "icon": "OStim/sexual/blowjob_lying_mf"
+            "icon": "OStim/sexual/blowjob_lying_mf",
+            "priority": 400
         },
         {
             "destination": "AnubsAfAdultBath-2",
@@ -51,7 +52,5 @@
         }
     ],
     "noRandomSelection": true,
-    "tags": [
-        "anubs"
-    ]
+    "tags": []
 }

@@ -6,7 +6,8 @@
         {
             "origin": "AnubsFurnitureFfmBedHub",
             "description": "Anubs FFM Bed 2 (Invisible)",
-            "icon": "OStim/sexual/doggystyle_mff"
+            "icon": "OStim/sexual/doggystyle_mff",
+            "priority": 600
         },
         {
             "destination": "AnubsFfmBed2-2",
@@ -27,7 +28,7 @@
     "actors": [
         {
             "intendedSex": "male",
-            "sosBend": 4,
+            "sosBend": 3,
             "scale": 1,
             "feetOnGround": true,
             "tags": [
@@ -63,9 +64,7 @@
             "target": 0
         }
     ],
-    "tags": [
-        "anubs"
-    ],
+    "tags": [],
     "furniture": "bed",
     "offset": {
         "x": -20,

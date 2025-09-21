@@ -6,7 +6,8 @@
         {
             "origin": "AnubsAdaptedFmChairHub",
             "description": "Anubs  Chair Anal Doggy",
-            "icon": "OStim/sexual/doggystyle_mf"
+            "icon": "OStim/sexual/doggystyle_mf",
+            "priority": 600
         },
         {
             "destination": "AnubsAfChairDoggy-2",
@@ -54,8 +55,6 @@
             "target": 0
         }
     ],
-    "tags": [
-        "anubs"
-    ],
+    "tags": [],
     "furniture": "chair"
 }

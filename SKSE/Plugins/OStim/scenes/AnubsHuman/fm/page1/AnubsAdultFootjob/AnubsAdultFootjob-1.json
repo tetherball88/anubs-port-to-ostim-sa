@@ -6,7 +6,8 @@
         {
             "origin": "AnubsHumanPage1",
             "description": "Anubs  Adult Footjob",
-            "icon": "OStim/sexual/footjob_mf"
+            "icon": "OStim/sexual/footjob_mf",
+            "priority": 300
         },
         {
             "destination": "AnubsAdultFootjob-2",
@@ -51,7 +52,5 @@
             "target": 0
         }
     ],
-    "tags": [
-        "anubs"
-    ]
+    "tags": []
 }

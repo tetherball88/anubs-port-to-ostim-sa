@@ -6,7 +6,8 @@
         {
             "origin": "AnubsHumanPage4",
             "description": "Anubs Female Vampire Feeding",
-            "icon": "OStim/sensual/vampirebite"
+            "icon": "OStim/sensual/vampirebite",
+            "priority": 700
         },
         {
             "destination": "AnubsVampfemale-2",
@@ -44,7 +45,5 @@
         }
     ],
     "actions": [],
-    "tags": [
-        "anubs"
-    ]
+    "tags": []
 }

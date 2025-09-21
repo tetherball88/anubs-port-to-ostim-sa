@@ -57,9 +57,11 @@
     ],
     "noRandomSelection": true,
     "tags": [
-        "anubs",
         "femdom",
         "facesitting"
     ],
-    "furniture": "chair"
+    "furniture": "chair",
+    "offset": {
+        "r": 180
+    }
 }

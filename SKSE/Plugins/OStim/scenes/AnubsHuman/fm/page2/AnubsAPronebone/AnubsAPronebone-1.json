@@ -6,7 +6,8 @@
         {
             "origin": "AnubsHumanPage2",
             "description": "Anubs Adult Pronebone",
-            "icon": "OStim/sexual/prone_mf"
+            "icon": "OStim/sexual/prone_mf",
+            "priority": 600
         },
         {
             "destination": "AnubsAPronebone-2",
@@ -56,7 +57,5 @@
             "target": 1
         }
     ],
-    "tags": [
-        "anubs"
-    ]
+    "tags": []
 }

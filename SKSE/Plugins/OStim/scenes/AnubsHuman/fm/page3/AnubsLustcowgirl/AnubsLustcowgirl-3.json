@@ -27,7 +27,7 @@
     "actors": [
         {
             "intendedSex": "male",
-            "sosBend": 1,
+            "sosBend": -2,
             "scale": 1,
             "feetOnGround": false,
             "tags": [
@@ -40,7 +40,10 @@
             "feetOnGround": false,
             "tags": [
                 "kneeling"
-            ]
+            ],
+            "offset": {
+                "y": -4
+            }
         }
     ],
     "actions": [
@@ -52,7 +55,6 @@
         }
     ],
     "tags": [
-        "anubs",
         "cowgirl"
     ]
 }

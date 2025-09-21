@@ -27,7 +27,7 @@
     "actors": [
         {
             "intendedSex": "male",
-            "sosBend": 2,
+            "sosBend": 3,
             "scale": 1,
             "feetOnGround": true,
             "tags": [
@@ -56,9 +56,7 @@
             "target": 1
         }
     ],
-    "tags": [
-        "anubs"
-    ],
+    "tags": [],
     "furniture": "wall",
     "offset": {
         "y": 26,

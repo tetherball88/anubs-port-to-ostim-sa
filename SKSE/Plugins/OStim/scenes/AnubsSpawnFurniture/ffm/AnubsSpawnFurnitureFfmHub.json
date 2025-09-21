@@ -11,7 +11,8 @@
         {
             "origin": "AnubsFfmPack",
             "description": "AnubsSpawnFurnitureFfmHub",
-            "icon": "OStim/anub_pack"
+            "icon": "OStim/anub_pack",
+            "priority": 0
         },
         {
             "destination": "AnubsFfmPack",

@@ -5,8 +5,8 @@
     "navigations": [
         {
             "destination": "AnubsAfFfmBed-6",
-            "description": "Next(climax)",
-            "icon": "OStim/symbols/climax"
+            "description": "Next",
+            "icon": "OStim/symbols/next"
         },
         {
             "destination": "AnubsAfFfmBed-4",
@@ -32,10 +32,7 @@
             "feetOnGround": false,
             "tags": [
                 "kneeling"
-            ],
-            "autoTransitions": {
-                "climax": "AnubsAfFfmBed-6"
-            }
+            ]
         },
         {
             "intendedSex": "female",
@@ -44,10 +41,7 @@
             "tags": [
                 "allfours",
                 "facingaway"
-            ],
-            "autoTransitions": {
-                "climax": "AnubsAfFfmBed-6"
-            }
+            ]
         },
         {
             "intendedSex": "female",
@@ -55,10 +49,7 @@
             "feetOnGround": true,
             "tags": [
                 "lyingback"
-            ],
-            "autoTransitions": {
-                "climax": "AnubsAfFfmBed-6"
-            }
+            ]
         }
     ],
     "actions": [
@@ -78,7 +69,6 @@
         }
     ],
     "tags": [
-        "anubs",
         "doggystyle"
     ],
     "furniture": "bed",

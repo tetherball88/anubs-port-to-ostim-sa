@@ -11,7 +11,8 @@
         {
             "origin": "OStim1PStandingF",
             "description": "AnubsSoloFHub",
-            "icon": "OStim/anub_pack"
+            "icon": "OStim/anub_pack",
+            "priority": -50
         },
         {
             "destination": "OStim1PStandingF",

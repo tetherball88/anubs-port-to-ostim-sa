@@ -27,7 +27,7 @@
     "actors": [
         {
             "intendedSex": "male",
-            "sosBend": 0,
+            "sosBend": -1,
             "scale": 1,
             "feetOnGround": false,
             "tags": [
@@ -69,7 +69,6 @@
         }
     ],
     "tags": [
-        "anubs",
         "missionary"
     ]
 }

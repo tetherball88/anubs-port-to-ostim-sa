@@ -6,7 +6,8 @@
         {
             "origin": "AnubsDomFfmHub",
             "description": "Anubs FFM Femdom",
-            "icon": "OStim/symbols/placeholder"
+            "icon": "OStim/symbols/placeholder",
+            "priority": 600
         },
         {
             "destination": "AnubsFfmfemdom-2",
@@ -69,7 +70,6 @@
         }
     ],
     "tags": [
-        "anubs",
         "femdom"
     ]
 }

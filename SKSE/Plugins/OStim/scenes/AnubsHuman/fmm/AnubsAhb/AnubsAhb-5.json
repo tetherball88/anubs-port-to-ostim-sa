@@ -52,10 +52,7 @@
             "feetOnGround": false,
             "tags": [
                 "lyingback"
-            ],
-            "autoTransitions": {
-                "climax": "AnubsAhb-6"
-            }
+            ]
         }
     ],
     "actions": [
@@ -70,7 +67,8 @@
             "target": 2
         }
     ],
+    "noRandomSelection": true,
     "tags": [
-        "anubs"
+        "sideways"
     ]
 }

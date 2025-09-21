@@ -27,7 +27,7 @@
     "actors": [
         {
             "intendedSex": "male",
-            "sosBend": 6,
+            "sosBend": 4,
             "scale": 1,
             "feetOnGround": true,
             "tags": [
@@ -62,7 +62,7 @@
         }
     ],
     "tags": [
-        "anubs"
+        "reversecowgirl"
     ],
     "furniture": "bed",
     "offset": {

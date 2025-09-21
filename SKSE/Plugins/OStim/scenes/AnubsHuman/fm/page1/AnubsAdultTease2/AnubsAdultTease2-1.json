@@ -6,7 +6,8 @@
         {
             "origin": "AnubsHumanPage1",
             "description": "Anubs Adult Tease 2",
-            "icon": "OStim/sexual/grindingpenis_mf"
+            "icon": "OStim/sexual/grindingpenis_mf",
+            "priority": 300
         },
         {
             "destination": "AnubsAdultTease2-2",
@@ -27,7 +28,7 @@
     "actors": [
         {
             "intendedSex": "male",
-            "sosBend": 9,
+            "sosBend": 5,
             "scale": 1,
             "feetOnGround": false,
             "tags": [
@@ -40,7 +41,10 @@
             "feetOnGround": true,
             "tags": [
                 "allfours"
-            ]
+            ],
+            "offset": {
+                "y": 2
+            }
         }
     ],
     "actions": [
@@ -50,7 +54,5 @@
             "target": 0
         }
     ],
-    "tags": [
-        "anubs"
-    ]
+    "tags": []
 }

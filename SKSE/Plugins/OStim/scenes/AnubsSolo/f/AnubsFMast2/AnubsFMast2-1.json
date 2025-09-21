@@ -6,7 +6,8 @@
         {
             "origin": "AnubsSoloFHub",
             "description": "Anubs  Female Masturbation 2",
-            "icon": "OStim/sexual/strapon_insert_vert"
+            "icon": "OStim/sexual/strapon_insert_vert",
+            "priority": 500
         },
         {
             "destination": "AnubsFMast2-2",
@@ -40,7 +41,5 @@
             "actor": 0
         }
     ],
-    "tags": [
-        "anubs"
-    ]
+    "tags": []
 }

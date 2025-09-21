@@ -6,7 +6,8 @@
         {
             "origin": "AnubsHumanPage1",
             "description": "Anubs  Adult Doggystyle 2",
-            "icon": "OStim/sexual/doggystyle_mf"
+            "icon": "OStim/sexual/doggystyle_mf",
+            "priority": 600
         },
         {
             "destination": "AnubsAdultDoggy2-2",
@@ -39,6 +40,7 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
+                "facingaway",
                 "allfours"
             ]
         }
@@ -56,7 +58,6 @@
         }
     ],
     "tags": [
-        "anubs",
         "doggystyle"
     ]
 }

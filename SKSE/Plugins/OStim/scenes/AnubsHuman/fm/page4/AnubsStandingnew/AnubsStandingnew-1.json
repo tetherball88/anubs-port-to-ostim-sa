@@ -6,7 +6,8 @@
         {
             "origin": "AnubsHumanPage4",
             "description": "Anubs Adult Standing 2",
-            "icon": "OStim/sexual/missionary_standing_mf"
+            "icon": "OStim/sexual/missionary_standing_mf",
+            "priority": 600
         },
         {
             "destination": "AnubsStandingnew-2",
@@ -55,7 +56,5 @@
             "target": 1
         }
     ],
-    "tags": [
-        "anubs"
-    ]
+    "tags": []
 }

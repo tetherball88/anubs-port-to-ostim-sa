@@ -6,7 +6,8 @@
         {
             "origin": "AnubsDomFfmHub",
             "description": "Anubs  FFM Housecarl Gets Even",
-            "icon": "OStim/symbols/placeholder"
+            "icon": "OStim/symbols/placeholder",
+            "priority": 600
         },
         {
             "destination": "AnubsHge-2",
@@ -64,7 +65,5 @@
             "target": 0
         }
     ],
-    "tags": [
-        "anubs"
-    ]
+    "tags": []
 }

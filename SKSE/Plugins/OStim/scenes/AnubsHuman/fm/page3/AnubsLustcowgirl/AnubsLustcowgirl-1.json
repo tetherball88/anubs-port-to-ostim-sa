@@ -6,7 +6,8 @@
         {
             "origin": "AnubsHumanPage3",
             "description": "Anubs  Lust Cowgirl",
-            "icon": "OStim/sexual/cowgirl_holdinghips_mf"
+            "icon": "OStim/sexual/cowgirl_holdinghips_mf",
+            "priority": 600
         },
         {
             "destination": "AnubsLustcowgirl-2",
@@ -50,7 +51,5 @@
             "target": 0
         }
     ],
-    "tags": [
-        "anubs"
-    ]
+    "tags": []
 }

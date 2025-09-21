@@ -12,7 +12,8 @@
         {
             "origin": "AnubsFmTablePack",
             "description": "AnubsFurnitureFmTableHub",
-            "icon": "OStim/anub_pack"
+            "icon": "OStim/anub_pack",
+            "priority": -100
         },
         {
             "destination": "AnubsFmTablePack",

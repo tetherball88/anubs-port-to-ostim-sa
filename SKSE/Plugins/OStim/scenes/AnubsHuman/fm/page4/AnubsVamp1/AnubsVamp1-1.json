@@ -6,7 +6,8 @@
         {
             "origin": "AnubsHumanPage4",
             "description": "Anubs  Male Vampire Feeding (remake)",
-            "icon": "OStim/sensual/vampirebite"
+            "icon": "OStim/sensual/vampirebite",
+            "priority": 700
         },
         {
             "destination": "AnubsVamp1-2",
@@ -55,7 +56,5 @@
             "target": 1
         }
     ],
-    "tags": [
-        "anubs"
-    ]
+    "tags": []
 }

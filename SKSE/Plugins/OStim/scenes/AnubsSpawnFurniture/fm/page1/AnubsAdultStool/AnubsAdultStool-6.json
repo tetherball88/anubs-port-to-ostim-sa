@@ -11,7 +11,7 @@
     "actors": [
         {
             "intendedSex": "male",
-            "sosBend": 2,
+            "sosBend": 5,
             "scale": 1,
             "feetOnGround": true,
             "tags": [
@@ -24,7 +24,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "sitting"
+                "sitting",
+                "climaxing"
             ]
         }
     ],
@@ -47,7 +48,6 @@
     ],
     "noRandomSelection": true,
     "tags": [
-        "anubs",
         "transition"
     ]
 }

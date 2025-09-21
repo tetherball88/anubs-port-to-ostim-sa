@@ -6,7 +6,8 @@
         {
             "origin": "AnubsDomFfmHub",
             "description": "Anubs FFM Femdom 2",
-            "icon": "OStim/symbols/placeholder"
+            "icon": "OStim/symbols/placeholder",
+            "priority": 600
         },
         {
             "destination": "AnubsFfmfemdom2-2",

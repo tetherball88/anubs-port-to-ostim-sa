@@ -27,7 +27,7 @@
     "actors": [
         {
             "intendedSex": "male",
-            "sosBend": 8,
+            "sosBend": 6,
             "scale": 1,
             "feetOnGround": true,
             "tags": [
@@ -67,7 +67,7 @@
         }
     ],
     "tags": [
-        "anubs"
+        "carrying"
     ],
     "furniture": "wall",
     "offset": {

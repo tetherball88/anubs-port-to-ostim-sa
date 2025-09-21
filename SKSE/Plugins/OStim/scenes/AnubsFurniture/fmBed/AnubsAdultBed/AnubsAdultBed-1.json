@@ -6,7 +6,8 @@
         {
             "origin": "AnubsFurnitureFmBedHub",
             "description": "Anubs Adult Bed (invisible)",
-            "icon": "OStim/sexual/doggystyle_mf"
+            "icon": "OStim/sexual/doggystyle_mf",
+            "priority": 600
         },
         {
             "destination": "AnubsAdultBed-2",
@@ -52,7 +53,6 @@
         }
     ],
     "tags": [
-        "anubs",
         "cowgirl"
     ],
     "furniture": "bed",

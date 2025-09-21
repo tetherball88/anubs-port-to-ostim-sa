@@ -6,7 +6,8 @@
         {
             "origin": "AnubsHumanPage1",
             "description": "Anubs Adult Matingpress",
-            "icon": "OStim/sexual/matingpress_mf"
+            "icon": "OStim/sexual/matingpress_mf",
+            "priority": 600
         },
         {
             "destination": "AnubsAdultMatingpress-2",
@@ -27,7 +28,7 @@
     "actors": [
         {
             "intendedSex": "male",
-            "sosBend": -4,
+            "sosBend": -5,
             "scale": 1,
             "feetOnGround": true,
             "tags": [
@@ -51,7 +52,6 @@
         }
     ],
     "tags": [
-        "anubs",
-        "missionary"
+        "matingpress"
     ]
 }

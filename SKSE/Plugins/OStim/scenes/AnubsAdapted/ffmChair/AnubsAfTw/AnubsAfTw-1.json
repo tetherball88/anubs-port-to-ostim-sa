@@ -6,7 +6,8 @@
         {
             "origin": "AnubsAdaptedFfmChairHub",
             "description": "Anubs  FFM Throne Worship",
-            "icon": "OStim/symbols/placeholder"
+            "icon": "OStim/symbols/placeholder",
+            "priority": 600
         },
         {
             "destination": "AnubsAfTw-2",
@@ -63,8 +64,6 @@
             "target": 0
         }
     ],
-    "tags": [
-        "anubs"
-    ],
+    "tags": [],
     "furniture": "chair"
 }

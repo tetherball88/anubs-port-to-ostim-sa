@@ -6,7 +6,8 @@
         {
             "origin": "AnubsBGFmHub",
             "description": "Anubs Big Guy Gentle(Basescale 1.15)",
-            "icon": "OStim/sexual/carryingsex_mf"
+            "icon": "OStim/sexual/carryingsex_mf",
+            "priority": 600
         },
         {
             "destination": "AnubsBgGentle-2",
@@ -27,7 +28,7 @@
     "actors": [
         {
             "intendedSex": "male",
-            "sosBend": 0,
+            "sosBend": -7,
             "scale": 1.15,
             "feetOnGround": true,
             "tags": [
@@ -62,7 +63,6 @@
     ],
     "noRandomSelection": true,
     "tags": [
-        "anubs",
         "bigguy"
     ]
 }

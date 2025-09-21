@@ -6,7 +6,8 @@
         {
             "origin": "AnubsBGFmHub",
             "description": "Anubs BigGuy Doggystyle(Basescale 1.15)",
-            "icon": "OStim/sexual/doggystyle_mf"
+            "icon": "OStim/sexual/doggystyle_mf",
+            "priority": 600
         },
         {
             "destination": "AnubsBigguyDoggy-2",
@@ -63,8 +64,7 @@
     ],
     "noRandomSelection": true,
     "tags": [
-        "anubs",
         "bigguy",
-        "doggystyle"
+        "reversecowgirl"
     ]
 }

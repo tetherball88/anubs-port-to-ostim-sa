@@ -6,7 +6,8 @@
         {
             "origin": "AnubsHumanPage1",
             "description": "Anubs Adult Missionary 3 (HTB)",
-            "icon": "OStim/sexual/missionary_mf"
+            "icon": "OStim/sexual/missionary_mf",
+            "priority": 600
         },
         {
             "destination": "AnubsAdultmissionary-2",
@@ -54,7 +55,5 @@
             "target": 0
         }
     ],
-    "tags": [
-        "anubs"
-    ]
+    "tags": []
 }

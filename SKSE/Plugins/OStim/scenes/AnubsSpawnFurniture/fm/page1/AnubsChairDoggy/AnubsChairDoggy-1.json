@@ -6,7 +6,8 @@
         {
             "origin": "AnubsSpawnFurniturePage1",
             "description": "Anubs  Chair Anal Doggy",
-            "icon": "OStim/sexual/doggystyle_mf"
+            "icon": "OStim/sexual/doggystyle_mf",
+            "priority": 600
         },
         {
             "destination": "AnubsChairDoggy-2",
@@ -55,7 +56,5 @@
         }
     ],
     "noRandomSelection": true,
-    "tags": [
-        "anubs"
-    ]
+    "tags": []
 }

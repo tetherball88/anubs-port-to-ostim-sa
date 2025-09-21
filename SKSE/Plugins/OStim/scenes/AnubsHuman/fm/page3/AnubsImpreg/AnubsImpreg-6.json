@@ -15,15 +15,20 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
+                "climaxing",
                 "lyingfront",
                 "ontop"
-            ]
+            ],
+            "offset": {
+                "y": 1
+            }
         },
         {
             "intendedSex": "female",
             "scale": 1,
             "feetOnGround": false,
             "tags": [
+                "climaxing",
                 "spreadlegs",
                 "lyingback",
                 "onbottom"
@@ -43,7 +48,6 @@
         }
     ],
     "tags": [
-        "anubs",
         "missionary",
         "transition"
     ]

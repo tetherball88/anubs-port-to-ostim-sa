@@ -6,7 +6,8 @@
         {
             "origin": "AnubsAdaptedFmBedHub",
             "description": "Anubs Adult Bed Sleep",
-            "icon": "OStim/sexual/missionary_mf"
+            "icon": "OStim/sexual/missionary_mf",
+            "priority": 600
         },
         {
             "destination": "AnubsAfABedsleep-2",
@@ -58,9 +59,7 @@
             "actor": 1
         }
     ],
-    "tags": [
-        "anubs"
-    ],
+    "tags": [],
     "furniture": "bed",
     "offset": {
         "x": 15,

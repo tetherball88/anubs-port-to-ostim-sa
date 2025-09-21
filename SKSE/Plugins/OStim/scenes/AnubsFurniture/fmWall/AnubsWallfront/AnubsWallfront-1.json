@@ -6,7 +6,8 @@
         {
             "origin": "AnubsFurnitureFmWallHub",
             "description": "Anubs  Wall Front",
-            "icon": "OStim/sexual/carryingsex_mf"
+            "icon": "OStim/sexual/carryingsex_mf",
+            "priority": 600
         },
         {
             "destination": "AnubsWallfront-2",
@@ -60,9 +61,7 @@
             "target": 0
         }
     ],
-    "tags": [
-        "anubs"
-    ],
+    "tags": [],
     "furniture": "wall",
     "offset": {
         "y": 37,

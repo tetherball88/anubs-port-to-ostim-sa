@@ -6,7 +6,8 @@
         {
             "origin": "AnubsFurnitureFmWallHub",
             "description": "Anubs  Wall Side",
-            "icon": "OStim/sexual/legup_mf"
+            "icon": "OStim/sexual/legup_mf",
+            "priority": 600
         },
         {
             "destination": "AnubsWallside-2",
@@ -55,9 +56,7 @@
             "target": 1
         }
     ],
-    "tags": [
-        "anubs"
-    ],
+    "tags": [],
     "furniture": "wall",
     "offset": {
         "y": 37,

@@ -6,7 +6,8 @@
         {
             "origin": "AnubsHumanPage3",
             "description": "Anubs  Magick Fuck",
-            "icon": "OStim/action/magic_m"
+            "icon": "OStim/action/magic_m",
+            "priority": 600
         },
         {
             "destination": "AnubsMf-2",
@@ -27,7 +28,7 @@
     "actors": [
         {
             "intendedSex": "male",
-            "sosBend": 0,
+            "sosBend": -4,
             "scale": 1,
             "feetOnGround": false,
             "tags": [
@@ -52,7 +53,6 @@
     ],
     "noRandomSelection": true,
     "tags": [
-        "anubs",
         "magic"
     ]
 }

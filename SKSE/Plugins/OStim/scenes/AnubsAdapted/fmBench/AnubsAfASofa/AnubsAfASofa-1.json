@@ -6,7 +6,8 @@
         {
             "origin": "AnubsAdaptedFmBenchHub",
             "description": "Anubs  Adult Sofa",
-            "icon": "OStim/sexual/reversecowgirl_mf"
+            "icon": "OStim/sexual/reversecowgirl_mf",
+            "priority": 600
         },
         {
             "destination": "AnubsAfASofa-2",
@@ -50,8 +51,6 @@
             "target": 0
         }
     ],
-    "tags": [
-        "anubs"
-    ],
+    "tags": [],
     "furniture": "bench"
 }

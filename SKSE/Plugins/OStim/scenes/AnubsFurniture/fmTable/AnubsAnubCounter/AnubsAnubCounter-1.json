@@ -6,7 +6,8 @@
         {
             "origin": "AnubsFurnitureFmTableHub",
             "description": "Anubs Counter Sex (Invisible)",
-            "icon": "OStim/sexual/table/missionary_mf"
+            "icon": "OStim/sexual/table/missionary_mf",
+            "priority": 600
         },
         {
             "destination": "AnubsAnubCounter-2",
@@ -50,8 +51,6 @@
             "target": 1
         }
     ],
-    "tags": [
-        "anubs"
-    ],
+    "tags": [],
     "furniture": "table"
 }

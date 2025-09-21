@@ -6,7 +6,8 @@
         {
             "origin": "AnubsSpawnFurniturePage1",
             "description": "Anubs Adult Bar Stool",
-            "icon": "OStim/sexual/chair/reversecowgirl_mf"
+            "icon": "OStim/sexual/chair/reversecowgirl_mf",
+            "priority": 600
         },
         {
             "destination": "AnubsAdultStool-2",
@@ -27,7 +28,7 @@
     "actors": [
         {
             "intendedSex": "male",
-            "sosBend": 9,
+            "sosBend": 8,
             "scale": 1,
             "feetOnGround": true,
             "tags": [
@@ -53,7 +54,5 @@
         }
     ],
     "noRandomSelection": true,
-    "tags": [
-        "anubs"
-    ]
+    "tags": []
 }

@@ -6,7 +6,8 @@
         {
             "origin": "AnubsSpawnFurnitureFfmHub",
             "description": "Anubs FFM Lux Bed",
-            "icon": "OStim/symbols/placeholder"
+            "icon": "OStim/symbols/placeholder",
+            "priority": 600
         },
         {
             "destination": "AnubsFfmBed-2",
@@ -27,7 +28,7 @@
     "actors": [
         {
             "intendedSex": "male",
-            "sosBend": 1,
+            "sosBend": 0,
             "scale": 1,
             "feetOnGround": true,
             "tags": [
@@ -66,8 +67,5 @@
             "target": 1
         }
     ],
-    "noRandomSelection": true,
-    "tags": [
-        "anubs"
-    ]
+    "tags": []
 }

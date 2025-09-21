@@ -6,7 +6,8 @@
         {
             "origin": "AnubsDomFmHub",
             "description": "Anubs  Femdom Cowgirl",
-            "icon": "OStim/sexual/cowgirl_mf"
+            "icon": "OStim/sexual/cowgirl_mf",
+            "priority": 600
         },
         {
             "destination": "AnubsAnubdomcow-2",
@@ -51,7 +52,6 @@
         }
     ],
     "tags": [
-        "anubs",
         "femdom"
     ]
 }

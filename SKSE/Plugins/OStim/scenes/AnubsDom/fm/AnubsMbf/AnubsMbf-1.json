@@ -6,7 +6,8 @@
         {
             "origin": "AnubsDomFmHub",
             "description": "Anubs  Magick Bound Femdom",
-            "icon": "OStim/action/magic_f"
+            "icon": "OStim/action/magic_f",
+            "priority": 600
         },
         {
             "destination": "AnubsMbf-2",
@@ -52,7 +53,6 @@
     ],
     "noRandomSelection": true,
     "tags": [
-        "anubs",
         "magic",
         "femdom"
     ]

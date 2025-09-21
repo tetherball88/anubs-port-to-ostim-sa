@@ -14,6 +14,7 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
+                "climaxing",
                 "kneeling"
             ]
         },
@@ -22,6 +23,7 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
+                "climaxing",
                 "lyingback"
             ]
         }
@@ -39,7 +41,6 @@
         }
     ],
     "tags": [
-        "anubs",
         "transition"
     ]
 }

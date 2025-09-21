@@ -11,7 +11,7 @@
     "actors": [
         {
             "intendedSex": "male",
-            "sosBend": 4,
+            "sosBend": 5,
             "scale": 1,
             "feetOnGround": true,
             "tags": [
@@ -27,7 +27,8 @@
             "tags": [
                 "sitting",
                 "ontop",
-                "facingaway"
+                "facingaway",
+                "climaxing"
             ]
         }
     ],
@@ -45,7 +46,6 @@
     ],
     "noRandomSelection": true,
     "tags": [
-        "anubs",
         "reversecowgirl",
         "transition"
     ]

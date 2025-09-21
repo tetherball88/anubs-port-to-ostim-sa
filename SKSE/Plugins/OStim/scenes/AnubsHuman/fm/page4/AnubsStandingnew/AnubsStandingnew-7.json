@@ -11,7 +11,7 @@
     "actors": [
         {
             "intendedSex": "male",
-            "sosBend": 0,
+            "sosBend": -1,
             "scale": 1,
             "feetOnGround": true,
             "tags": [
@@ -24,6 +24,7 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
+                "climaxing",
                 "bendover",
                 "spreadlegs",
                 "standing"
@@ -38,7 +39,7 @@
         }
     ],
     "tags": [
-        "anubs",
+        "piledrive",
         "transition"
     ]
 }

@@ -11,7 +11,7 @@
     "actors": [
         {
             "intendedSex": "male",
-            "sosBend": -2,
+            "sosBend": -3,
             "scale": 1,
             "feetOnGround": false,
             "tags": [
@@ -24,6 +24,7 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
+                "climaxing",
                 "squatting"
             ]
         }
@@ -42,9 +43,8 @@
         }
     ],
     "tags": [
-        "anubs",
         "femdom",
-        "cowgirl",
+        "amazon",
         "transition"
     ]
 }

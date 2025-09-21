@@ -59,10 +59,19 @@
             "type": "hug",
             "actor": 1,
             "target": 0
+        },
+        {
+            "type": "leglocking",
+            "actor": 1,
+            "target": 0
+        },
+        {
+            "type": "breastsmothering",
+            "actor": 1,
+            "target": 0
         }
     ],
     "tags": [
-        "anubs",
         "missionary"
     ]
 }

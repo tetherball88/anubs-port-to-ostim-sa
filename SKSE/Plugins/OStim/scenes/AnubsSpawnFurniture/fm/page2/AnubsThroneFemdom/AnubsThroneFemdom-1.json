@@ -6,7 +6,8 @@
         {
             "origin": "AnubsSpawnFurniturePage2",
             "description": "Anubs Throne Femdom",
-            "icon": "OStim/sexual/chair/cowgirl_mf"
+            "icon": "OStim/sexual/chair/cowgirl_mf",
+            "priority": 600
         },
         {
             "destination": "AnubsThroneFemdom-2",
@@ -52,7 +53,6 @@
     ],
     "noRandomSelection": true,
     "tags": [
-        "anubs",
         "femdom"
     ]
 }

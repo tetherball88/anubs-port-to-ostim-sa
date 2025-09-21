@@ -6,7 +6,8 @@
         {
             "origin": "AnubsLesbianFffHub",
             "description": "Anubs  FFF Mistress",
-            "icon": "OStim/symbols/placeholder"
+            "icon": "OStim/symbols/placeholder",
+            "priority": 500
         },
         {
             "destination": "AnubsFffmistress-2",
@@ -68,7 +69,5 @@
         }
     ],
     "noRandomSelection": true,
-    "tags": [
-        "anubs"
-    ]
+    "tags": []
 }

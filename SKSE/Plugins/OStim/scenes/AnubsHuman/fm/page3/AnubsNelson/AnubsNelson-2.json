@@ -31,7 +31,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "lyingback"
+                "lyingback",
+                "onbottom"
             ]
         },
         {
@@ -59,7 +60,6 @@
         }
     ],
     "tags": [
-        "anubs",
         "reversecowgirl"
     ]
 }

@@ -12,7 +12,8 @@
         {
             "origin": "AnubsFmTablePack",
             "description": "AnubsAdaptedFmTableHub",
-            "icon": "OStim/anub_pack"
+            "icon": "OStim/anub_pack",
+            "priority": 0
         },
         {
             "destination": "AnubsFmTablePack",

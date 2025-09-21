@@ -6,7 +6,8 @@
         {
             "origin": "AnubsFurnitureFmWallHub",
             "description": "Anubs Wall Back 2(HTB)",
-            "icon": "OStim/sexual/bendover_standing_mf"
+            "icon": "OStim/sexual/bendover_standing_mf",
+            "priority": 600
         },
         {
             "destination": "AnubsAWall4-2",
@@ -50,9 +51,7 @@
             "target": 1
         }
     ],
-    "tags": [
-        "anubs"
-    ],
+    "tags": [],
     "furniture": "wall",
     "offset": {
         "y": -19

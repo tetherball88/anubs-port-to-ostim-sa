@@ -31,8 +31,12 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "lyingback"
-            ]
+                "lyingback",
+                "onbottom"
+            ],
+            "offset": {
+                "z": 1
+            }
         },
         {
             "intendedSex": "female",
@@ -51,7 +55,5 @@
             "target": 0
         }
     ],
-    "tags": [
-        "anubs"
-    ]
+    "tags": []
 }

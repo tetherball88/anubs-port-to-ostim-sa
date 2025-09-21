@@ -6,7 +6,8 @@
         {
             "origin": "AnubsSpawnFurniturePage1",
             "description": "Anubs Adult Bed Sleep",
-            "icon": "OStim/sexual/missionary_mf"
+            "icon": "OStim/sexual/missionary_mf",
+            "priority": 600
         },
         {
             "destination": "AnubsABedsleep-2",
@@ -59,7 +60,5 @@
         }
     ],
     "noRandomSelection": true,
-    "tags": [
-        "anubs"
-    ]
+    "tags": []
 }

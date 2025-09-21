@@ -11,10 +11,11 @@
     "actors": [
         {
             "intendedSex": "male",
-            "sosBend": 4,
+            "sosBend": 5,
             "scale": 1,
             "feetOnGround": true,
             "tags": [
+                "climaxing",
                 "standing"
             ]
         },
@@ -47,7 +48,6 @@
         }
     ],
     "tags": [
-        "anubs",
         "transition"
     ]
 }

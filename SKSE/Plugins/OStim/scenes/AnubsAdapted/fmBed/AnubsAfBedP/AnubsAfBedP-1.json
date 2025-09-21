@@ -6,7 +6,8 @@
         {
             "origin": "AnubsAdaptedFmBedHub",
             "description": "Anubs Bed Prostitution",
-            "icon": "OStim/sexual/doggystyle_mm"
+            "icon": "OStim/sexual/doggystyle_mf",
+            "priority": 600
         },
         {
             "destination": "AnubsAfBedP-2",
@@ -45,9 +46,7 @@
     ],
     "actions": [],
     "noRandomSelection": true,
-    "tags": [
-        "anubs"
-    ],
+    "tags": [],
     "furniture": "bed",
     "offset": {
         "z": -40,

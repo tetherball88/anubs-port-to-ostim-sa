@@ -6,7 +6,8 @@
         {
             "origin": "AnubsDomFmHub",
             "description": "Anubs  Femdom Footjob",
-            "icon": "OStim/sexual/footjob_mf"
+            "icon": "OStim/sexual/footjob_mf",
+            "priority": 400
         },
         {
             "destination": "AnubsFemfoot-2",
@@ -58,7 +59,6 @@
         }
     ],
     "tags": [
-        "anubs",
         "facesitting",
         "femdom"
     ]

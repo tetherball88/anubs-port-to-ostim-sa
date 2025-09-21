@@ -6,7 +6,8 @@
         {
             "origin": "AnubsHumanPage1",
             "description": "Anubs Adult Anal Doggy",
-            "icon": "OStim/sexual/doggystyle_mf"
+            "icon": "OStim/sexual/doggystyle_mf",
+            "priority": 600
         },
         {
             "destination": "AnubsAanaldoggy-2",
@@ -27,7 +28,7 @@
     "actors": [
         {
             "intendedSex": "male",
-            "sosBend": 5,
+            "sosBend": 3,
             "scale": 1,
             "feetOnGround": true,
             "tags": [
@@ -53,7 +54,6 @@
         }
     ],
     "tags": [
-        "anubs",
         "doggystyle"
     ]
 }

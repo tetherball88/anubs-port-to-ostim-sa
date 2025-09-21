@@ -57,9 +57,7 @@
             "target": 1
         }
     ],
-    "tags": [
-        "anubs"
-    ],
+    "tags": [],
     "furniture": "chair",
     "offset": {
         "y": 15

@@ -24,7 +24,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "suspended"
+                "suspended",
+                "climaxing"
             ]
         }
     ],
@@ -47,7 +48,7 @@
     ],
     "noRandomSelection": true,
     "tags": [
-        "anubs",
+        "carrying",
         "bigguy",
         "transition"
     ]

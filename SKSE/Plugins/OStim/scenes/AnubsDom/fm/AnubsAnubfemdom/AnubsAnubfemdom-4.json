@@ -27,7 +27,7 @@
     "actors": [
         {
             "intendedSex": "male",
-            "sosBend": -1,
+            "sosBend": -3,
             "scale": 1,
             "feetOnGround": false,
             "tags": [
@@ -63,8 +63,7 @@
         }
     ],
     "tags": [
-        "anubs",
         "femdom",
-        "cowgirl"
+        "amazon"
     ]
 }

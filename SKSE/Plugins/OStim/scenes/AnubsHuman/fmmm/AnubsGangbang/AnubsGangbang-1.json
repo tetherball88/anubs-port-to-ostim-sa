@@ -6,7 +6,8 @@
         {
             "origin": "AnubsHumanFmmmHub",
             "description": "Anubs  MMMF Gangbang",
-            "icon": "OStim/symbols/placeholder"
+            "icon": "OStim/symbols/placeholder",
+            "priority": 600
         },
         {
             "destination": "AnubsGangbang-2",
@@ -89,6 +90,6 @@
         }
     ],
     "tags": [
-        "anubs"
+        "missionary"
     ]
 }

@@ -11,7 +11,8 @@
         {
             "origin": "OStim4PStandingMMFF",
             "description": "AnubsHumanFfmmHub",
-            "icon": "OStim/anub_pack"
+            "icon": "OStim/anub_pack",
+            "priority": -100
         },
         {
             "destination": "OStim4PStandingMMFF",

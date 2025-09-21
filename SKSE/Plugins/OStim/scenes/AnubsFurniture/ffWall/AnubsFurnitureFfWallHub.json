@@ -12,7 +12,8 @@
         {
             "origin": "OStimWall2PStandingLeaningFF",
             "description": "AnubsFurnitureFfWallHub",
-            "icon": "OStim/anub_pack"
+            "icon": "OStim/anub_pack",
+            "priority": -100
         },
         {
             "destination": "OStimWall2PStandingLeaningFF",

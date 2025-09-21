@@ -11,7 +11,7 @@
     "actors": [
         {
             "intendedSex": "male",
-            "sosBend": 1,
+            "sosBend": 0,
             "scale": 1,
             "feetOnGround": false,
             "tags": [
@@ -24,6 +24,7 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
+                "climaxing",
                 "suspended",
                 "lyingback",
                 "ontop"
@@ -34,6 +35,7 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
+                "climaxing",
                 "suspended",
                 "lyingback",
                 "onbottom"
@@ -70,7 +72,7 @@
     ],
     "noRandomSelection": true,
     "tags": [
-        "anubs",
+        "dp",
         "magic",
         "transition"
     ]

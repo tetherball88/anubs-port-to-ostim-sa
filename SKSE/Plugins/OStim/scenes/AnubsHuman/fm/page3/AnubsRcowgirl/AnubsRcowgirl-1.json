@@ -6,7 +6,8 @@
         {
             "origin": "AnubsHumanPage3",
             "description": "Anubs  Reverse Cowgirl",
-            "icon": "OStim/sexual/reversecowgirl_mf"
+            "icon": "OStim/sexual/reversecowgirl_mf",
+            "priority": 600
         },
         {
             "destination": "AnubsRcowgirl-2",
@@ -53,7 +54,6 @@
         }
     ],
     "tags": [
-        "anubs",
         "reversecowgirl"
     ]
 }

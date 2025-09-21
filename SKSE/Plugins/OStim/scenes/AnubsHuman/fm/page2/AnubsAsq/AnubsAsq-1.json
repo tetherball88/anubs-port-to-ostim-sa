@@ -6,7 +6,8 @@
         {
             "origin": "AnubsHumanPage2",
             "description": "Anubs Adult Standing Quicky",
-            "icon": "OStim/sexual/thighjob_mf"
+            "icon": "OStim/sexual/thighjob_mf",
+            "priority": 600
         },
         {
             "destination": "AnubsAsq-2",
@@ -51,7 +52,5 @@
             "target": 0
         }
     ],
-    "tags": [
-        "anubs"
-    ]
+    "tags": []
 }

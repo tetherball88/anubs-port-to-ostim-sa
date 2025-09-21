@@ -27,7 +27,7 @@
     "actors": [
         {
             "intendedSex": "male",
-            "sosBend": -5,
+            "sosBend": -6,
             "scale": 1,
             "feetOnGround": false,
             "tags": [
@@ -63,7 +63,5 @@
             "target": 0
         }
     ],
-    "tags": [
-        "anubs"
-    ]
+    "tags": []
 }

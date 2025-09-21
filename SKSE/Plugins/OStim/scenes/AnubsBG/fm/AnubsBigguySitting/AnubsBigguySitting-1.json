@@ -6,7 +6,8 @@
         {
             "origin": "AnubsBGFmHub",
             "description": "Anubs BigGuy Sitting(Basescale 1.15)",
-            "icon": "OStim/sexual/chair/cowgirl_mf"
+            "icon": "OStim/sexual/chair/cowgirl_mf",
+            "priority": 600
         },
         {
             "destination": "AnubsBigguySitting-2",
@@ -54,7 +55,6 @@
     ],
     "noRandomSelection": true,
     "tags": [
-        "anubs",
         "bigguy"
     ]
 }

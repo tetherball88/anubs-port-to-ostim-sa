@@ -1,8 +1,19 @@
 {
     "name": "Anubs Male Female Female Royal Bed 2",
     "modpack": "AnubsAnimations",
-    "length": 12,
-    "destination": "AnubsAfAdultRbed2-4",
+    "length": 2,
+    "navigations": [
+        {
+            "destination": "AnubsAfAdultRbed2-4",
+            "description": "Back",
+            "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "AnubsAdaptedFfmBedHub",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
     "speeds": [
         {
             "animation": "AnubsAfAdultRbed2_5"
@@ -49,7 +60,6 @@
         }
     ],
     "tags": [
-        "anubs",
         "cowgirl",
         "transition"
     ],

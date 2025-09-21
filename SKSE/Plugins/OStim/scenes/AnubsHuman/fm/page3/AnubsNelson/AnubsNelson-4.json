@@ -27,11 +27,12 @@
     "actors": [
         {
             "intendedSex": "male",
-            "sosBend": 8,
+            "sosBend": 5,
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "lyingback"
+                "lyingback",
+                "onbottom"
             ],
             "autoTransitions": {
                 "climax": "AnubsNelson-5"
@@ -63,7 +64,6 @@
         }
     ],
     "tags": [
-        "anubs",
-        "reversecowgirl"
+        "nelson"
     ]
 }

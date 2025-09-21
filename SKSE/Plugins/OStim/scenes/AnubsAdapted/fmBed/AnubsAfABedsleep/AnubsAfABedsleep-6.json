@@ -15,7 +15,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "kneeling"
+                "kneeling",
+                "climaxing"
             ]
         },
         {
@@ -43,7 +44,6 @@
         }
     ],
     "tags": [
-        "anubs",
         "transition"
     ],
     "furniture": "bed",

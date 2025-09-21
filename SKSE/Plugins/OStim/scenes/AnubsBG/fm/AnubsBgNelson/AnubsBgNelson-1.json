@@ -6,7 +6,8 @@
         {
             "origin": "AnubsBGFmHub",
             "description": "Anubs Big Guy Nelson (Basescale 1.15)",
-            "icon": "OStim/sexual/nelson_mf"
+            "icon": "OStim/sexual/nelson_mf",
+            "priority": 600
         },
         {
             "destination": "AnubsBgNelson-2",
@@ -53,7 +54,6 @@
     ],
     "noRandomSelection": true,
     "tags": [
-        "anubs",
         "bigguy"
     ]
 }

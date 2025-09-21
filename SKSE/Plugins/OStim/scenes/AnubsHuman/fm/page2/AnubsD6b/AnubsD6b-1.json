@@ -6,7 +6,8 @@
         {
             "origin": "AnubsHumanPage2",
             "description": "Anubs  D6 Breeding (HTB)",
-            "icon": "OStim/sexual/missionary_mf"
+            "icon": "OStim/sexual/missionary_mf",
+            "priority": 600
         },
         {
             "destination": "AnubsD6b-2",
@@ -27,7 +28,7 @@
     "actors": [
         {
             "intendedSex": "male",
-            "sosBend": -1,
+            "sosBend": -2,
             "scale": 1,
             "feetOnGround": false,
             "tags": [
@@ -57,7 +58,6 @@
         }
     ],
     "tags": [
-        "anubs",
-        "missionary"
+        "piledrive"
     ]
 }

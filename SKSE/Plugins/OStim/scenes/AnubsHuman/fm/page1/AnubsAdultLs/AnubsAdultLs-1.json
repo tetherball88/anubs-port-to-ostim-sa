@@ -6,7 +6,8 @@
         {
             "origin": "AnubsHumanPage1",
             "description": "Anubs Adult Lying Side",
-            "icon": "OStim/sexual/sideways_mf"
+            "icon": "OStim/sexual/sideways_mf",
+            "priority": 600
         },
         {
             "destination": "AnubsAdultLs-2",
@@ -55,6 +56,6 @@
         }
     ],
     "tags": [
-        "anubs"
+        "sideways"
     ]
 }

@@ -12,7 +12,8 @@
         {
             "origin": "AnubsFmBedPack",
             "description": "AnubsFurnitureFmBedHub",
-            "icon": "OStim/anub_pack"
+            "icon": "OStim/anub_pack",
+            "priority": -100
         },
         {
             "destination": "AnubsFmBedPack",

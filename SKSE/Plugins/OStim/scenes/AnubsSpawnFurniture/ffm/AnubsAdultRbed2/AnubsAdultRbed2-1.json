@@ -6,7 +6,8 @@
         {
             "origin": "AnubsSpawnFurnitureFfmHub",
             "description": "Anubs Male Female Female Royal Bed 2",
-            "icon": "OStim/symbols/placeholder"
+            "icon": "OStim/symbols/placeholder",
+            "priority": 600
         },
         {
             "destination": "AnubsAdultRbed2-2",
@@ -83,7 +84,5 @@
         }
     ],
     "noRandomSelection": true,
-    "tags": [
-        "anubs"
-    ]
+    "tags": []
 }

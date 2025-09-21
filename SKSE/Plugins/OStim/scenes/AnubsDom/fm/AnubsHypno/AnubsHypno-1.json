@@ -6,7 +6,8 @@
         {
             "origin": "AnubsDomFmHub",
             "description": "Anubs Amulet Hypnosis",
-            "icon": "OStim/sexual/bendover_standing_mf"
+            "icon": "OStim/sexual/bendover_standing_mf",
+            "priority": 600
         },
         {
             "destination": "AnubsHypno-2",
@@ -45,7 +46,5 @@
     ],
     "actions": [],
     "noRandomSelection": true,
-    "tags": [
-        "anubs"
-    ]
+    "tags": []
 }

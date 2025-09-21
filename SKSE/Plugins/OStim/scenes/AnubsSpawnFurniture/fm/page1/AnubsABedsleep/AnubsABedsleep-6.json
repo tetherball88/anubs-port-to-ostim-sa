@@ -15,7 +15,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "kneeling"
+                "kneeling",
+                "climaxing"
             ]
         },
         {
@@ -44,7 +45,6 @@
     ],
     "noRandomSelection": true,
     "tags": [
-        "anubs",
         "transition"
     ]
 }

@@ -24,6 +24,7 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
+                "climaxing",
                 "facingaway",
                 "standing"
             ]
@@ -39,7 +40,6 @@
     ],
     "noRandomSelection": true,
     "tags": [
-        "anubs",
         "reversecowgirl",
         "transition"
     ]

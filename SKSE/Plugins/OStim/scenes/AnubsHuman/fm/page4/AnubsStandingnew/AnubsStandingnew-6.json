@@ -27,7 +27,7 @@
     "actors": [
         {
             "intendedSex": "male",
-            "sosBend": -1,
+            "sosBend": -2,
             "scale": 1,
             "feetOnGround": true,
             "tags": [
@@ -35,6 +35,9 @@
             ],
             "autoTransitions": {
                 "climax": "AnubsStandingnew-7"
+            },
+            "offset": {
+                "y": 2
             }
         },
         {
@@ -59,7 +62,6 @@
         }
     ],
     "tags": [
-        "anubs",
         "doggystyle"
     ]
 }

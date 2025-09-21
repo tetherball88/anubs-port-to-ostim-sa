@@ -12,7 +12,8 @@
         {
             "origin": "OStimChair3PSittingStandingMFF",
             "description": "AnubsAdaptedFfmChairHub",
-            "icon": "OStim/anub_pack"
+            "icon": "OStim/anub_pack",
+            "priority": 0
         },
         {
             "destination": "OStimChair3PSittingStandingMFF",

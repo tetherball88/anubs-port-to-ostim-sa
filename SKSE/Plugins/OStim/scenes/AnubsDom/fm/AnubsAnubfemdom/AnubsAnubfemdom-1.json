@@ -6,7 +6,8 @@
         {
             "origin": "AnubsDomFmHub",
             "description": "Anubs  Femdom",
-            "icon": "OStim/symbols/placeholder"
+            "icon": "OStim/sexual/femdom/amazon_mf",
+            "priority": 600
         },
         {
             "destination": "AnubsAnubfemdom-2",
@@ -61,7 +62,6 @@
         }
     ],
     "tags": [
-        "anubs",
         "facesitting",
         "femdom"
     ]

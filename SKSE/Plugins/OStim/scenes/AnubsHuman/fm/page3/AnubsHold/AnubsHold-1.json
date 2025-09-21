@@ -6,7 +6,8 @@
         {
             "origin": "AnubsHumanPage3",
             "description": "Anubs  Holding Up",
-            "icon": "OStim/sexual/carryingsex_mf"
+            "icon": "OStim/sexual/carryingsex_mf",
+            "priority": 600
         },
         {
             "destination": "AnubsHold-2",
@@ -27,7 +28,7 @@
     "actors": [
         {
             "intendedSex": "male",
-            "sosBend": 5,
+            "sosBend": 4,
             "scale": 1,
             "feetOnGround": true,
             "tags": [
@@ -60,7 +61,5 @@
             "target": 0
         }
     ],
-    "tags": [
-        "anubs"
-    ]
+    "tags": []
 }

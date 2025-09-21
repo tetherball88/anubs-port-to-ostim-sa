@@ -11,7 +11,7 @@
     "actors": [
         {
             "intendedSex": "male",
-            "sosBend": 1,
+            "sosBend": 0,
             "scale": 1,
             "feetOnGround": true,
             "tags": [
@@ -56,7 +56,7 @@
         }
     ],
     "tags": [
-        "anubs",
+        "doggystyle",
         "transition"
     ],
     "furniture": "bed",

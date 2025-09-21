@@ -11,7 +11,7 @@
     "actors": [
         {
             "intendedSex": "male",
-            "sosBend": 4,
+            "sosBend": 2,
             "scale": 1,
             "feetOnGround": true,
             "tags": [
@@ -24,6 +24,7 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
+                "climaxing",
                 "facingaway",
                 "allfours"
             ]
@@ -42,7 +43,6 @@
         }
     ],
     "tags": [
-        "anubs",
         "doggystyle",
         "transition"
     ]

@@ -6,7 +6,8 @@
         {
             "origin": "AnubsFurnitureFmWallHub",
             "description": "Anubs  Wall Back",
-            "icon": "OStim/sexual/bendover_standing_mf"
+            "icon": "OStim/sexual/bendover_standing_mf",
+            "priority": 600
         },
         {
             "destination": "AnubsWallback-2",
@@ -27,7 +28,7 @@
     "actors": [
         {
             "intendedSex": "male",
-            "sosBend": 5,
+            "sosBend": 4,
             "scale": 1,
             "feetOnGround": true,
             "tags": [
@@ -51,9 +52,7 @@
             "target": 0
         }
     ],
-    "tags": [
-        "anubs"
-    ],
+    "tags": [],
     "furniture": "wall",
     "offset": {
         "y": 26,

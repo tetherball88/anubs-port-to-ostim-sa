@@ -11,7 +11,8 @@
         {
             "origin": "OStim2PStandingApartMF",
             "description": "AnubsFmPack",
-            "icon": "OStim/anub_pack"
+            "icon": "OStim/anub_pack",
+            "priority": 0
         },
         {
             "destination": "OStim2PStandingApartMF",

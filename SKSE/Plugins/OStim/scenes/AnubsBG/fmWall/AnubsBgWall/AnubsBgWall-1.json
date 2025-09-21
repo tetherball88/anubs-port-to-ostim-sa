@@ -6,7 +6,8 @@
         {
             "origin": "AnubsBGFmWallHub",
             "description": "Anubs BigGuy Wall(Basescale 1.15)",
-            "icon": "OStim/sexual/sexual/thighjob_mf"
+            "icon": "OStim/sexual/thighjob_mf",
+            "priority": 600
         },
         {
             "destination": "AnubsBgWall-2",
@@ -53,7 +54,6 @@
     ],
     "noRandomSelection": true,
     "tags": [
-        "anubs",
         "bigguy"
     ],
     "furniture": "wall",

@@ -6,7 +6,8 @@
         {
             "origin": "AnubsHumanFfmHub",
             "description": "Anubs FFM Magick Threesome",
-            "icon": "OStim/sexual/blowjob_mff"
+            "icon": "OStim/sexual/blowjob_mff",
+            "priority": 600
         },
         {
             "destination": "AnubsMagickFfm-2",
@@ -65,7 +66,6 @@
     ],
     "noRandomSelection": true,
     "tags": [
-        "anubs",
         "magic"
     ]
 }

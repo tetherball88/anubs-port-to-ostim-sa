@@ -6,7 +6,8 @@
         {
             "origin": "AnubsSpawnFurniturePage1",
             "description": "Anubs Adult Bath",
-            "icon": "OStim/sexual/blowjob_lying_mf"
+            "icon": "OStim/sexual/blowjob_lying_mf",
+            "priority": 400
         },
         {
             "destination": "AnubsAdultBath-2",
@@ -51,7 +52,5 @@
         }
     ],
     "noRandomSelection": true,
-    "tags": [
-        "anubs"
-    ]
+    "tags": []
 }

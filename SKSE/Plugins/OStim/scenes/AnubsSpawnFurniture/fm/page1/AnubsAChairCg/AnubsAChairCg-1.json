@@ -6,7 +6,8 @@
         {
             "origin": "AnubsSpawnFurniturePage1",
             "description": "Anubs  Adult Chair Cowgirl",
-            "icon": "OStim/sexual/chair/cowgirl_mf"
+            "icon": "OStim/sexual/chair/cowgirl_mf",
+            "priority": 600
         },
         {
             "destination": "AnubsAChairCg-2",
@@ -56,7 +57,5 @@
         }
     ],
     "noRandomSelection": true,
-    "tags": [
-        "anubs"
-    ]
+    "tags": []
 }

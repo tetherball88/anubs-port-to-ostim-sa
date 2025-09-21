@@ -6,7 +6,8 @@
         {
             "origin": "AnubsAdaptedFmHub",
             "description": "Anubs Caged",
-            "icon": "OStim/symbols/placeholder"
+            "icon": "OStim/symbols/placeholder",
+            "priority": 600
         },
         {
             "destination": "AnubsAfCaged-2",
@@ -46,7 +47,5 @@
     ],
     "actions": [],
     "noRandomSelection": true,
-    "tags": [
-        "anubs"
-    ]
+    "tags": []
 }
