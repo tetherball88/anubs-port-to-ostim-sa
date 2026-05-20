@@ -1,0 +1,65 @@
+{
+    "name": "Anubs Adult Bench 2",
+    "modpack": "Anubs",
+    "length": 2,
+    "navigations": [
+        {
+            "destination": "AnubsAfAdultBench2-4",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "AnubsAfAdultBench2-2",
+            "description": "Back",
+            "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "tt_fm_bench_regular_anubs",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "AnubsAfAdultBench2_3"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling",
+                "facingaway"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdingarm"
+        }
+    ],
+    "tags": [
+        "doggystyle"
+    ],
+    "furniture": "bench",
+    "offset": {
+        "z": 5
+    }
+}

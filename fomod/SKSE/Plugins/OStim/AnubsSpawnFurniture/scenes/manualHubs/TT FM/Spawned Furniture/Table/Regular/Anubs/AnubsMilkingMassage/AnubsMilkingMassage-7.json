@@ -1,0 +1,58 @@
+{
+    "name": "Anubs Milking Massage",
+    "modpack": "Anubs",
+    "length": 2,
+    "navigations": [
+        {
+            "destination": "AnubsMilkingMassage-8",
+            "description": "Next(climax)",
+            "icon": "OStim/symbols/climax"
+        },
+        {
+            "destination": "AnubsMilkingMassage-6",
+            "description": "Back",
+            "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "tt_fm_sf_table_regular_anubs",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "AnubsMilkingMassage_7"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1,
+            "sosBend": -2,
+            "feetOnGround": false,
+            "tags": [
+                "lyingfront"
+            ],
+            "autoTransitions": {
+                "climax": "AnubsMilkingMassage-8"
+            }
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "sitting"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "blowjob"
+        }
+    ],
+    "noRandomSelection": true,
+    "tags": []
+}

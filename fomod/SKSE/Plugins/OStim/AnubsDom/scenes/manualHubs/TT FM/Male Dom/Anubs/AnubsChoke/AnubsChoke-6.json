@@ -1,0 +1,44 @@
+{
+    "name": "Anubs Choke Anal",
+    "modpack": "Anubs",
+    "length": 6,
+    "destination": "AnubsChoke-5",
+    "speeds": [
+        {
+            "animation": "AnubsChoke_6"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "facingaway",
+                "bendover",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "analsex",
+            "actor": 0,
+            "target": 1
+        }
+    ],
+    "tags": [
+        "doggystyle",
+        "transition"
+    ]
+}

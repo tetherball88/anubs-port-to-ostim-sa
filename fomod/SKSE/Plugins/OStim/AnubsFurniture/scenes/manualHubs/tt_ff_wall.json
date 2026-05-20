@@ -1,0 +1,45 @@
+{
+    "name": "TT FF Wall",
+    "modpack": "Anubs",
+    "length": 2.0,
+    "furniture": "wall",
+    "speeds": [
+        {
+            "animation": "OStimWall2PStandingLeaningFF"
+        }
+    ],
+    "navigations": [
+        {
+            "origin": "OStimWall2PStandingLeaningFF",
+            "description": "TT FF Wall",
+            "icon": "OStim/tt_pack",
+            "priority": 0
+        },
+        {
+            "destination": "OStimWall2PStandingLeaningFF",
+            "description": "Return",
+            "icon": "OStim/symbols/return",
+            "priority": -1000
+        }
+    ],
+    "tags": [
+        "idle"
+    ],
+    "actors": [
+        {
+            "intendedSex": "female",
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": true
+        },
+        {
+            "intendedSex": "female",
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": true
+        }
+    ],
+    "noRandomSelection": true
+}

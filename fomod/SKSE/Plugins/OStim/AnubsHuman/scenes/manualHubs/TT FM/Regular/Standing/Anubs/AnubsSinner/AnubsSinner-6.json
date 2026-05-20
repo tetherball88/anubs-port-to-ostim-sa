@@ -1,0 +1,54 @@
+{
+    "name": "Anubs Kissing Standing",
+    "modpack": "Anubs",
+    "length": 12,
+    "destination": "AnubsSinner-5",
+    "speeds": [
+        {
+            "animation": "AnubsSinner_6"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 4,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "climaxing",
+                "standing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "climaxing",
+                "standing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "vaginalsex",
+            "actor": 0,
+            "target": 1
+        },
+        {
+            "type": "gropingbreast",
+            "actor": 0,
+            "target": 1
+        },
+        {
+            "type": "kissing",
+            "actor": 0,
+            "target": 1
+        }
+    ],
+    "tags": [
+        "transition",
+        "romantic",
+        "bodyguard"
+    ]
+}

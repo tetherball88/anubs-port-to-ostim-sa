@@ -1,0 +1,45 @@
+{
+    "name": "Anubs",
+    "modpack": "Anubs",
+    "length": 2.0,
+    "furniture": "wall",
+    "speeds": [
+        {
+            "animation": "OStimWall2PStandingLeaningFF"
+        }
+    ],
+    "navigations": [
+        {
+            "origin": "tt_ff_wall_regular",
+            "description": "Anubs",
+            "icon": "OStim/anub_pack",
+            "priority": 0
+        },
+        {
+            "destination": "tt_ff_wall_regular",
+            "description": "Return",
+            "icon": "OStim/symbols/return",
+            "priority": -1000
+        }
+    ],
+    "tags": [
+        "idle"
+    ],
+    "actors": [
+        {
+            "intendedSex": "female",
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": true
+        },
+        {
+            "intendedSex": "female",
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": true
+        }
+    ],
+    "noRandomSelection": true
+}

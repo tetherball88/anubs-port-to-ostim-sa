@@ -1,0 +1,43 @@
+{
+    "name": "TT F",
+    "modpack": "Anubs",
+    "length": 2.0,
+    "speeds": [
+        {
+            "animation": "OStim1PStandingF"
+        }
+    ],
+    "navigations": [
+        {
+            "origin": "OStim1PStandingF",
+            "description": "TT F",
+            "icon": "OStim/tt_pack",
+            "priority": 0
+        },
+        {
+            "origin": "OStim1PSittingF",
+            "description": "TT F",
+            "icon": "OStim/tt_pack",
+            "priority": 0
+        },
+        {
+            "destination": "OStim1PStandingF",
+            "description": "Return",
+            "icon": "OStim/symbols/return",
+            "priority": -1000
+        }
+    ],
+    "tags": [
+        "idle"
+    ],
+    "actors": [
+        {
+            "intendedSex": "female",
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": true
+        }
+    ],
+    "noRandomSelection": true
+}

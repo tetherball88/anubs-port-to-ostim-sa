@@ -1,0 +1,71 @@
+{
+    "name": "Anubs MMF Rape",
+    "modpack": "Anubs",
+    "length": 2,
+    "navigations": [
+        {
+            "destination": "AnubsMmfRape-5",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "AnubsMmfRape-3",
+            "description": "Back",
+            "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "tt_fmm_male_dom_anubs",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "AnubsMmfRape_4"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1.0,
+            "feetOnGround": true,
+            "tags": [
+                "standing"
+            ]
+        },
+        {
+            "intendedSex": "male",
+            "scale": 1.0,
+            "feetOnGround": true,
+            "tags": [
+                "standing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1.0,
+            "feetOnGround": false,
+            "tags": [
+                "suspended"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "vaginalsex",
+            "actor": 1,
+            "target": 2
+        },
+        {
+            "type": "holdingbody",
+            "actor": 0,
+            "target": 2
+        },
+        {
+            "type": "holdingleg",
+            "actor": 1,
+            "target": 2
+        }
+    ],
+    "tags": []
+}

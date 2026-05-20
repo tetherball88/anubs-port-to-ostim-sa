@@ -1,0 +1,51 @@
+{
+    "name": "Anubs Adult Arcane Enchanter",
+    "modpack": "Anubs",
+    "length": 12,
+    "destination": "AnubsAfArcanea-8",
+    "speeds": [
+        {
+            "animation": "AnubsAfArcanea_9"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1,
+            "sosBend": 2,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "facingaway",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "analtoying"
+        },
+        {
+            "actor": 0,
+            "type": "malemasturbation"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "cumonbutt"
+        }
+    ],
+    "tags": [],
+    "furniture": "table"
+}

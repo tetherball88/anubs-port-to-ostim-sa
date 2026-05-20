@@ -1,0 +1,62 @@
+{
+    "name": "TT FM Bed",
+    "modpack": "Anubs",
+    "length": 2.0,
+    "speeds": [
+        {
+            "animation": "OStim2PBothLyingMF"
+        }
+    ],
+    "navigations": [
+        {
+            "origin": "OStim2PBothLyingMF",
+            "description": "TT FM Bed",
+            "icon": "OStim/tt_pack",
+            "priority": 0
+        },
+        {
+            "origin": "OStim2PStandingApartMF",
+            "description": "TT FM Bed",
+            "icon": "OStim/tt_pack",
+            "priority": 0
+        },
+        {
+            "destination": "OStim2PBothLyingMF",
+            "description": "Return",
+            "icon": "OStim/symbols/return",
+            "priority": -1000
+        }
+    ],
+    "tags": [
+        "idle"
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 9,
+            "scale": 1.03,
+            "lookLeft": 50,
+            "tags": [
+                "lyingback"
+            ],
+            "feetOnGround": false
+        },
+        {
+            "intendedSex": "female",
+            "lookLeft": -50,
+            "tags": [
+                "lyingback"
+            ],
+            "feetOnGround": false
+        }
+    ],
+    "actions": [
+        {
+            "type": "holdinghand",
+            "actor": 0,
+            "target": 1
+        }
+    ],
+    "noRandomSelection": true,
+    "furniture": "bed"
+}

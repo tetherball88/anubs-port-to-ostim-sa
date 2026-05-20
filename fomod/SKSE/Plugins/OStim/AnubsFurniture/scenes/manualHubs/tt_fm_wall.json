@@ -1,0 +1,46 @@
+{
+    "name": "TT FM Wall",
+    "modpack": "Anubs",
+    "length": 2.0,
+    "furniture": "wall",
+    "speeds": [
+        {
+            "animation": "OStimWall2PStandingLeaningMF"
+        }
+    ],
+    "navigations": [
+        {
+            "origin": "OStimWall2PStandingLeaningMF",
+            "description": "TT FM Wall",
+            "icon": "OStim/tt_pack",
+            "priority": 0
+        },
+        {
+            "destination": "OStimWall2PStandingLeaningMF",
+            "description": "Return",
+            "icon": "OStim/symbols/return",
+            "priority": -1000
+        }
+    ],
+    "tags": [
+        "idle"
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1.0,
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": true
+        },
+        {
+            "intendedSex": "female",
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": true
+        }
+    ],
+    "noRandomSelection": true
+}

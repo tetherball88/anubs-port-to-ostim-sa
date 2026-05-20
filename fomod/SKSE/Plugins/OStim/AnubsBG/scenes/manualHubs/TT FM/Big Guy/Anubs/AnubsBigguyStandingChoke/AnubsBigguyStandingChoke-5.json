@@ -1,0 +1,52 @@
+{
+    "name": "Anubs Bigguy Standing Choke (Basescale 1.15)",
+    "modpack": "Anubs",
+    "length": 12,
+    "destination": "AnubsBigguyStandingChoke-4",
+    "speeds": [
+        {
+            "animation": "AnubsBigguyStandingChoke_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1.15,
+            "sosBend": 3,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "type": "malemasturbation"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "facial"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "pullinghair"
+        }
+    ],
+    "noRandomSelection": true,
+    "tags": [
+        "bigguy",
+        "dom"
+    ]
+}

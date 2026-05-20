@@ -1,0 +1,62 @@
+{
+    "name": "Anubs Adult Forcefull Missionary",
+    "modpack": "Anubs",
+    "length": 2,
+    "navigations": [
+        {
+            "destination": "AnubsAnubDomMissionary-6",
+            "description": "Next(climax)",
+            "icon": "OStim/symbols/climax"
+        },
+        {
+            "destination": "AnubsAnubDomMissionary-4",
+            "description": "Back",
+            "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "tt_fm_regular_missionary_anubs",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "AnubsAnubDomMissionary_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1,
+            "sosBend": 3,
+            "feetOnGround": true,
+            "tags": [
+                "allfours"
+            ],
+            "autoTransitions": {
+                "climax": "AnubsAnubDomMissionary-6"
+            }
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "lyingback"
+            ],
+            "autoTransitions": {
+                "climax": "AnubsAnubDomMissionary-6"
+            }
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "vaginalsex"
+        }
+    ],
+    "tags": [
+        "butterfly"
+    ]
+}

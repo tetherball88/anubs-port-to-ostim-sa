@@ -1,0 +1,59 @@
+{
+    "name": "TT FM Table",
+    "modpack": "Anubs",
+    "length": 2.0,
+    "furniture": "table",
+    "speeds": [
+        {
+            "animation": "OStimTable2PBehindMF"
+        }
+    ],
+    "navigations": [
+        {
+            "origin": "OStimTable2PBehindMF",
+            "description": "TT FM Table",
+            "icon": "OStim/tt_pack",
+            "priority": 0
+        },
+        {
+            "origin": "OStimTable2PStandingLeaningMF",
+            "description": "TT FM Table",
+            "icon": "OStim/tt_pack",
+            "priority": 0
+        },
+        {
+            "origin": "OStimTable2PStandingSittingMF",
+            "description": "TT FM Table",
+            "icon": "OStim/tt_pack",
+            "priority": 0
+        },
+        {
+            "destination": "OStimTable2PBehindMF",
+            "description": "Return",
+            "icon": "OStim/symbols/return",
+            "priority": -1000
+        }
+    ],
+    "tags": [
+        "idle"
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1.03,
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": true
+        },
+        {
+            "intendedSex": "female",
+            "tags": [
+                "facingaway",
+                "standing"
+            ],
+            "feetOnGround": true
+        }
+    ],
+    "noRandomSelection": true
+}

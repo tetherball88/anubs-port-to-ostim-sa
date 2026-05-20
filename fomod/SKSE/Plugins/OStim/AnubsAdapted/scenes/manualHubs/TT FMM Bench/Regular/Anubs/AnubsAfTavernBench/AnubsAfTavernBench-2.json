@@ -1,0 +1,89 @@
+{
+    "name": "Anubs MMF Tavern Bench",
+    "modpack": "Anubs",
+    "length": 2,
+    "navigations": [
+        {
+            "destination": "AnubsAfTavernBench-3",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "AnubsAfTavernBench-1",
+            "description": "Back",
+            "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "tt_fmm_bench_regular_anubs",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "AnubsAfTavernBench_2"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1,
+            "sosBend": 5,
+            "feetOnGround": true,
+            "tags": [
+                "sitting"
+            ]
+        },
+        {
+            "intendedSex": "male",
+            "scale": 1,
+            "sosBend": 2,
+            "feetOnGround": true,
+            "tags": [
+                "sitting"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "sitting"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 2,
+            "type": "gropingbreast"
+        },
+        {
+            "actor": 1,
+            "target": 2,
+            "type": "hugging"
+        },
+        {
+            "actor": 2,
+            "target": 0,
+            "type": "handjob"
+        },
+        {
+            "actor": 2,
+            "target": 1,
+            "performer": 1,
+            "type": "handjob"
+        },
+        {
+            "actor": 1,
+            "target": 2,
+            "type": "holdingarm"
+        }
+    ],
+    "tags": [],
+    "furniture": "bench",
+    "offset": {
+        "r": 180,
+        "y": 30
+    }
+}

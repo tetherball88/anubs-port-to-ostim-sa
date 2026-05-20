@@ -1,0 +1,55 @@
+{
+    "name": "Anubs Adult Bath",
+    "modpack": "Anubs",
+    "length": 6.666667,
+    "navigations": [
+        {
+            "origin": "tt_fm_sf_chair_regular_anubs",
+            "description": "Anubs Adult Bath",
+            "icon": "OStim/action/washing_fm"
+        },
+        {
+            "destination": "AnubsAdultBath-2",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "tt_fm_sf_chair_regular_anubs",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "AnubsAdultBath_1"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 0,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "sitting"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "washing",
+            "actor": 1,
+            "target": 0
+        }
+    ],
+    "noRandomSelection": true,
+    "tags": []
+}

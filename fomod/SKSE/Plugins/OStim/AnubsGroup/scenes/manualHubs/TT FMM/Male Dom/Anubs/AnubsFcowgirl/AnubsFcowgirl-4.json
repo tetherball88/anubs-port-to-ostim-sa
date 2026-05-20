@@ -1,0 +1,62 @@
+{
+    "name": "Anubs MMF Forced Cowgirl",
+    "modpack": "Anubs",
+    "length": 6.666667,
+    "destination": "AnubsFcowgirl-3",
+    "speeds": [
+        {
+            "animation": "AnubsFcowgirl_4"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing"
+            ]
+        },
+        {
+            "intendedSex": "male",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "lyingback",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "vaginalsex",
+            "actor": 1,
+            "target": 2,
+            "performer": 0
+        },
+        {
+            "type": "holdingarm",
+            "actor": 1,
+            "target": 2
+        },
+        {
+            "type": "holdinead",
+            "actor": 1,
+            "target": 2
+        }
+    ],
+    "noRandomSelection": true,
+    "tags": [
+        "transition",
+        "dom",
+        "cowgirl"
+    ]
+}

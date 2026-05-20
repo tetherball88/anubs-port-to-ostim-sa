@@ -1,0 +1,57 @@
+{
+    "name": "Anubs Delta Feet Worship",
+    "modpack": "Anubs",
+    "length": 2,
+    "navigations": [
+        {
+            "origin": "tt_fm_regular_missionary_anubs",
+            "description": "Anubs Delta Feet Worship",
+            "icon": "OStim/sexual/cowgirl_feetface_mf"
+        },
+        {
+            "destination": "AnubsDeltafeet-2",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "tt_fm_regular_missionary_anubs",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "AnubsDeltafeet_1"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 0,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "sitting"
+            ],
+            "offset": {
+                "y": -2
+            }
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "sitting"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "ticklingfeet",
+            "actor": 0,
+            "target": 1
+        }
+    ],
+    "tags": []
+}

@@ -1,0 +1,52 @@
+{
+    "name": "Anubs Caged",
+    "modpack": "Anubs",
+    "length": 2,
+    "navigations": [
+        {
+            "origin": "tt_fm_sf_other_regular_anubs",
+            "description": "Anubs Caged",
+            "icon": "OStim/objects/cage_f"
+        },
+        {
+            "destination": "AnubsAfCaged-2",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "tt_fm_sf_other_regular_anubs",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "AnubsAfCaged_1"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 0,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "facingaway"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing"
+            ]
+        }
+    ],
+    "actions": [],
+    "noRandomSelection": true,
+    "tags": [
+        "transactional"
+    ]
+}

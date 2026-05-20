@@ -1,0 +1,51 @@
+{
+    "name": "Male Dom",
+    "modpack": "Anubs",
+    "length": 2.0,
+    "speeds": [
+        {
+            "animation": "OStim3PStandingMFF"
+        }
+    ],
+    "navigations": [
+        {
+            "origin": "tt_ffm",
+            "description": "Male Dom",
+            "icon": "OStim/detail/holdinghead_mf",
+            "priority": 10
+        },
+        {
+            "destination": "tt_ffm",
+            "description": "Return",
+            "icon": "OStim/symbols/return",
+            "priority": -1000
+        }
+    ],
+    "tags": [
+        "idle"
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": true
+        },
+        {
+            "intendedSex": "female",
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": true
+        },
+        {
+            "intendedSex": "female",
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": true
+        }
+    ],
+    "noRandomSelection": true
+}

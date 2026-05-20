@@ -1,0 +1,72 @@
+{
+    "name": "Anubs FFM Royal Bed 2",
+    "modpack": "Anubs",
+    "length": 12,
+    "navigations": [
+        {
+            "destination": "AnubsAfAdultRbed2-4",
+            "description": "Back",
+            "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "tt_ffm_bed_regular_anubs",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "AnubsAfAdultRbed2_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": -2,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "lyingback"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "sitting"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "squatting"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "vaginalsex",
+            "actor": 0,
+            "target": 2,
+            "performer": 2
+        },
+        {
+            "type": "lickingnipples",
+            "actor": 0,
+            "target": 1
+        }
+    ],
+    "tags": [
+        "cowgirl",
+        "transition"
+    ],
+    "furniture": "bed",
+    "offset": {
+        "y": 7,
+        "z": -38,
+        "r": 180
+    }
+}

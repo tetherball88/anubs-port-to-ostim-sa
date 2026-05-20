@@ -1,0 +1,51 @@
+{
+    "name": "Regular",
+    "modpack": "Anubs",
+    "length": 2.0,
+    "speeds": [
+        {
+            "animation": "OStim3PStandingMFF"
+        }
+    ],
+    "navigations": [
+        {
+            "origin": "tt_ffm",
+            "description": "Regular",
+            "icon": "OStim/sensual/embrace_mf",
+            "priority": 0
+        },
+        {
+            "destination": "tt_ffm",
+            "description": "Return",
+            "icon": "OStim/symbols/return",
+            "priority": -1000
+        }
+    ],
+    "tags": [
+        "idle"
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": true
+        },
+        {
+            "intendedSex": "female",
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": true
+        },
+        {
+            "intendedSex": "female",
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": true
+        }
+    ],
+    "noRandomSelection": true
+}

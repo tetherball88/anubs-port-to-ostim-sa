@@ -1,0 +1,58 @@
+{
+    "name": "Anubs BigGuy Bendover(Basescale 1.15)",
+    "modpack": "Anubs",
+    "length": 12,
+    "navigations": [
+        {
+            "origin": "tt_fm_big_guy_anubs",
+            "description": "Anubs BigGuy Bendover(Basescale 1.15)",
+            "icon": "OStim/sexual/bendover_standing_mf"
+        },
+        {
+            "destination": "AnubsBigguyBendover-2",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "tt_fm_big_guy_anubs",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "AnubsBigguyBendover_1"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1.15,
+            "feetOnGround": true,
+            "tags": [
+                "standing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "bendover",
+                "facingaway"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "spank"
+        }
+    ],
+    "noRandomSelection": true,
+    "tags": [
+        "bigguy"
+    ]
+}

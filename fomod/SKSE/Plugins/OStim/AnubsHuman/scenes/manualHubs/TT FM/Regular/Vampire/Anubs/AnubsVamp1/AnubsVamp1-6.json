@@ -1,0 +1,55 @@
+{
+    "name": "Anubs Male Vampire Feeding (remake)",
+    "modpack": "Anubs",
+    "length": 9.333333,
+    "destination": "AnubsVamp1-5",
+    "speeds": [
+        {
+            "animation": "AnubsVamp1_6"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 5,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "climaxing",
+                "standing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "climaxing",
+                "facingaway",
+                "standing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "vaginalsex",
+            "actor": 0,
+            "target": 1
+        },
+        {
+            "type": "vampirebite",
+            "actor": 0,
+            "target": 1
+        },
+        {
+            "type": "holdinghead",
+            "actor": 0,
+            "target": 1
+        }
+    ],
+    "tags": [
+        "transition",
+        "lustful",
+        "bodyguard"
+    ]
+}

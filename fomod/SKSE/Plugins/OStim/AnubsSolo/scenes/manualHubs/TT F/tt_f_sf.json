@@ -1,0 +1,37 @@
+{
+    "name": "Spawned Furniture",
+    "modpack": "Anubs",
+    "length": 2.0,
+    "speeds": [
+        {
+            "animation": "OStim1PStandingF"
+        }
+    ],
+    "navigations": [
+        {
+            "origin": "tt_f",
+            "description": "Spawned Furniture",
+            "icon": "OStim/objects/barstool",
+            "priority": 40
+        },
+        {
+            "destination": "tt_f",
+            "description": "Return",
+            "icon": "OStim/symbols/return",
+            "priority": -1000
+        }
+    ],
+    "tags": [
+        "idle"
+    ],
+    "actors": [
+        {
+            "intendedSex": "female",
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": true
+        }
+    ],
+    "noRandomSelection": true
+}

@@ -1,0 +1,75 @@
+{
+    "name": "Anubs FFM Femdom Reversal",
+    "modpack": "Anubs",
+    "length": 2,
+    "navigations": [
+        {
+            "origin": "tt_ffm_male_dom_anubs",
+            "description": "Anubs FFM Femdom Reversal",
+            "icon": "OStim/sexual/prone_mf"
+        },
+        {
+            "destination": "AnubsFfmReversal-2",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "tt_ffm_male_dom_anubs",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "AnubsFfmReversal_1"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 8,
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "lyingback"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "footjob",
+            "actor": 1,
+            "target": 0
+        },
+        {
+            "type": "femalemasturbation",
+            "actor": 1
+        },
+        {
+            "type": "teasing",
+            "actor": 2,
+            "target": 0
+        }
+    ],
+    "tags": [
+        "anubs",
+        "femdom",
+        "dom"
+    ]
+}

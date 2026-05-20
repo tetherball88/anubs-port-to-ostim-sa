@@ -1,0 +1,67 @@
+{
+    "name": "Anubs FFM Throne Worship",
+    "modpack": "Anubs",
+    "length": 2,
+    "navigations": [
+        {
+            "origin": "tt_ffm_chair_regular_anubs",
+            "description": "Anubs FFM Throne Worship"
+        },
+        {
+            "destination": "AnubsAfTw-2",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "tt_ffm_chair_regular_anubs",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "AnubsAfTw_1"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 2,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "sitting"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "sitting"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "holdinghip",
+            "actor": 1,
+            "target": 0
+        },
+        {
+            "type": "holdinghip",
+            "actor": 2,
+            "target": 0
+        }
+    ],
+    "tags": [],
+    "furniture": "chair"
+}

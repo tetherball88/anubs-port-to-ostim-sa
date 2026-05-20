@@ -1,0 +1,53 @@
+{
+    "name": "TT FMM Bench",
+    "modpack": "Anubs",
+    "length": 2.0,
+    "furniture": "chair",
+    "speeds": [
+        {
+            "animation": "OStimBench3PSittingStandingMMF"
+        }
+    ],
+    "navigations": [
+        {
+            "origin": "OStimChair3PSittingStandingMMF",
+            "description": "TT FMM Bench",
+            "icon": "OStim/tt_pack",
+            "priority": 0
+        },
+        {
+            "destination": "OStimChair3PSittingStandingMMF",
+            "description": "Return",
+            "icon": "OStim/symbols/return",
+            "priority": -1000
+        }
+    ],
+    "tags": [
+        "idle"
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1.03,
+            "tags": [
+                "sitting"
+            ],
+            "feetOnGround": false
+        },
+        {
+            "intendedSex": "male",
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": true
+        },
+        {
+            "intendedSex": "female",
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": true
+        }
+    ],
+    "noRandomSelection": true
+}

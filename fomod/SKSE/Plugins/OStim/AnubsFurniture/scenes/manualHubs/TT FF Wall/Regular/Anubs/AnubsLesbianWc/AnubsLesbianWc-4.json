@@ -1,0 +1,50 @@
+{
+    "name": "Anubs Wall Lesbian Cunnilingus",
+    "modpack": "Anubs",
+    "length": 6,
+    "destination": "AnubsLesbianWc-5",
+    "speeds": [
+        {
+            "animation": "AnubsLesbianWc_4"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "cunnilingus",
+            "actor": 1,
+            "target": 0
+        },
+        {
+            "type": "vaginalfingering",
+            "actor": 1,
+            "target": 0
+        }
+    ],
+    "tags": [
+        "anubs",
+        "transition"
+    ],
+    "furniture": "wall",
+    "offset": {
+        "y": -17
+    }
+}

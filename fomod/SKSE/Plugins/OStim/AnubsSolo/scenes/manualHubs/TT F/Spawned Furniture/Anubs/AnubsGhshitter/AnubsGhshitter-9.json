@@ -1,0 +1,31 @@
+{
+    "name": "Anubs Glory Hole Solo",
+    "modpack": "Anubs",
+    "length": 12,
+    "destination": "AnubsGhshitter-8",
+    "speeds": [
+        {
+            "animation": "AnubsGhshitter_9"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "bendover",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "type": "vaginaltoying"
+        }
+    ],
+    "noRandomSelection": true,
+    "tags": []
+}

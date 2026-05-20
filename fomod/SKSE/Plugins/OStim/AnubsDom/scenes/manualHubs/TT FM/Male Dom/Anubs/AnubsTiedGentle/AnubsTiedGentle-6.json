@@ -1,0 +1,41 @@
+{
+    "name": "Anubs Tied Tease",
+    "modpack": "Anubs",
+    "length": 12,
+    "destination": "AnubsTiedGentle-7",
+    "speeds": [
+        {
+            "animation": "AnubsTiedGentle_6"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "kneeling"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "lyingback",
+                "spreadlegs",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "lickingpenis"
+        }
+    ],
+    "tags": [
+        "dom"
+    ]
+}

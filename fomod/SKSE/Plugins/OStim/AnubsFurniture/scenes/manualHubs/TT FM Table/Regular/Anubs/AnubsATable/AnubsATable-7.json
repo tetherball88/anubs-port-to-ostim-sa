@@ -1,0 +1,53 @@
+{
+    "name": "Anubs Adult Table (Invisible)",
+    "modpack": "Anubs",
+    "length": 12,
+    "destination": "AnubsATable-6",
+    "speeds": [
+        {
+            "animation": "AnubsATable_7"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 2,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "climaxing",
+                "standing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "climaxing",
+                "lyingback"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "vaginalsex",
+            "actor": 0,
+            "target": 1
+        },
+        {
+            "type": "holdingleg",
+            "actor": 0,
+            "target": 1
+        }
+    ],
+    "tags": [
+        "missionary",
+        "transition",
+        "anvil"
+    ],
+    "furniture": "table",
+    "offset": {
+        "y": 20
+    }
+}

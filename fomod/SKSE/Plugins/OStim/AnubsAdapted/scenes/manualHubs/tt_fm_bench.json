@@ -1,0 +1,48 @@
+{
+    "name": "TT FM Bench",
+    "modpack": "Anubs",
+    "length": 2.0,
+    "furniture": "bench",
+    "speeds": [
+        {
+            "animation": "OStimBench2PBothSittingMF"
+        }
+    ],
+    "navigations": [
+        {
+            "origin": "OStimBench2PBothSittingMF",
+            "description": "TT FM Bench",
+            "icon": "OStim/tt_pack",
+            "priority": 0
+        },
+        {
+            "destination": "OStimBench2PBothSittingMF",
+            "description": "Return",
+            "icon": "OStim/symbols/return",
+            "priority": -1000
+        }
+    ],
+    "tags": [
+        "idle"
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1.03,
+            "lookLeft": -25,
+            "tags": [
+                "sitting"
+            ],
+            "feetOnGround": false
+        },
+        {
+            "intendedSex": "female",
+            "lookLeft": 35,
+            "tags": [
+                "sitting"
+            ],
+            "feetOnGround": false
+        }
+    ],
+    "noRandomSelection": true
+}

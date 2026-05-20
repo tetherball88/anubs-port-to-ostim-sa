@@ -1,0 +1,46 @@
+{
+    "name": "Female Dom",
+    "modpack": "Anubs",
+    "length": 2.0,
+    "furniture": "chair",
+    "speeds": [
+        {
+            "animation": "OStimBench2PSittingStandingMF"
+        }
+    ],
+    "navigations": [
+        {
+            "origin": "tt_fm_chair",
+            "description": "Female Dom",
+            "icon": "OStim/detail/holdingneck_fm",
+            "priority": 5
+        },
+        {
+            "destination": "tt_fm_chair",
+            "description": "Return",
+            "icon": "OStim/symbols/return",
+            "priority": -1000
+        }
+    ],
+    "tags": [
+        "idle"
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1.03,
+            "tags": [
+                "sitting"
+            ],
+            "feetOnGround": false
+        },
+        {
+            "intendedSex": "female",
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": true
+        }
+    ],
+    "noRandomSelection": true
+}

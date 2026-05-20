@@ -1,0 +1,47 @@
+{
+    "name": "Regular",
+    "modpack": "Anubs",
+    "length": 2.0,
+    "furniture": "table",
+    "speeds": [
+        {
+            "animation": "OStimTable2PBehindMF"
+        }
+    ],
+    "navigations": [
+        {
+            "origin": "tt_fm_table",
+            "description": "Regular",
+            "icon": "OStim/sensual/embrace_mf",
+            "priority": 0
+        },
+        {
+            "destination": "tt_fm_table",
+            "description": "Return",
+            "icon": "OStim/symbols/return",
+            "priority": -1000
+        }
+    ],
+    "tags": [
+        "idle"
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1.03,
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": true
+        },
+        {
+            "intendedSex": "female",
+            "tags": [
+                "facingaway",
+                "standing"
+            ],
+            "feetOnGround": true
+        }
+    ],
+    "noRandomSelection": true
+}

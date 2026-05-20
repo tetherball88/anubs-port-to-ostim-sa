@@ -1,0 +1,58 @@
+{
+    "name": "Anubs Adult Curled Up",
+    "modpack": "Anubs",
+    "length": 2,
+    "navigations": [
+        {
+            "origin": "tt_fm_regular_missionary_anubs",
+            "description": "Anubs Adult Curled Up",
+            "icon": "OStim/sexual/matingpress_mf"
+        },
+        {
+            "destination": "AnubsACurledup-2",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "tt_fm_regular_missionary_anubs",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "AnubsACurledup_1"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "lyingback"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "lickingvagina"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "analfingering"
+        }
+    ],
+    "tags": []
+}

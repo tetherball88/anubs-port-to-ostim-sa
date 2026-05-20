@@ -1,0 +1,78 @@
+{
+    "name": "Anubs Wall BDSM",
+    "modpack": "Anubs",
+    "length": 2,
+    "navigations": [
+        {
+            "destination": "AnubsWallBdsm-6",
+            "description": "Next(climax)",
+            "icon": "OStim/symbols/climax"
+        },
+        {
+            "destination": "AnubsWallBdsm-4",
+            "description": "Back",
+            "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "tt_fm_wall_male_dom_anubs",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "AnubsWallBdsm_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1,
+            "sosBend": -1,
+            "feetOnGround": true,
+            "tags": [
+                "standing"
+            ],
+            "autoTransitions": {
+                "climax": "AnubsWallBdsm-6"
+            }
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "suspended",
+                "spreadlegs"
+            ],
+            "autoTransitions": {
+                "climax": "AnubsWallBdsm-6"
+            }
+        }
+    ],
+    "actions": [
+        {
+            "actor": 1,
+            "target": 1,
+            "type": "analtoying"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdingleg"
+        }
+    ],
+    "tags": [
+        "dom"
+    ],
+    "furniture": "wall",
+    "offset": {
+        "r": 180,
+        "y": -15
+    }
+}

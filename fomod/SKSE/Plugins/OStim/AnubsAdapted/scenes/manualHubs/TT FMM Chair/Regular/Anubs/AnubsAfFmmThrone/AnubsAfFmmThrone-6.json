@@ -1,0 +1,66 @@
+{
+    "name": "Anubs MMF Queen Throne",
+    "modpack": "Anubs",
+    "length": 9.333333,
+    "destination": "AnubsAfFmmThrone-5",
+    "speeds": [
+        {
+            "animation": "AnubsAfFmmThrone_6"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "male",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "sitting",
+                "onbottom",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling",
+                "ontop",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 2,
+            "type": "analsex"
+        },
+        {
+            "actor": 1,
+            "target": 2,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 1,
+            "target": 2,
+            "type": "holdinghand"
+        }
+    ],
+    "tags": [
+        "cowgirl"
+    ],
+    "furniture": "chair",
+    "offset": {
+        "y": 15
+    }
+}

@@ -1,0 +1,57 @@
+{
+    "name": "Anubs Wall BDSM",
+    "modpack": "Anubs",
+    "length": 10,
+    "destination": "AnubsWallBdsm-4",
+    "speeds": [
+        {
+            "animation": "AnubsWallBdsm_3"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1,
+            "sosBend": -6,
+            "feetOnGround": true,
+            "tags": [
+                "standing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "spreadlegs",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "vaginaltoying"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdingneck"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdingleg"
+        }
+    ],
+    "tags": [
+        "dom"
+    ],
+    "furniture": "wall",
+    "offset": {
+        "r": 180,
+        "y": -15
+    }
+}

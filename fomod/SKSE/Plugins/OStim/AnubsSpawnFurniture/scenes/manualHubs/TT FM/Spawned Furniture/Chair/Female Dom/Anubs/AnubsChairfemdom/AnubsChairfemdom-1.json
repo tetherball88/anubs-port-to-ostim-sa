@@ -1,0 +1,62 @@
+{
+    "name": "Anubs Chair Tied Femdom",
+    "modpack": "Anubs",
+    "length": 2,
+    "navigations": [
+        {
+            "origin": "tt_fm_sf_chair_female_dom_anubs",
+            "description": "Anubs Chair Tied Femdom",
+            "icon": "OStim/sexual/chair/reversecowgirl_mf"
+        },
+        {
+            "destination": "AnubsChairfemdom-2",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "tt_fm_sf_chair_female_dom_anubs",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "AnubsChairfemdom_1"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 0,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "sitting"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "femalemasturbation",
+            "actor": 1
+        },
+        {
+            "type": "holdingchin",
+            "actor": 1,
+            "target": 0
+        }
+    ],
+    "noRandomSelection": true,
+    "tags": [
+        "femdom",
+        "dom"
+    ]
+}

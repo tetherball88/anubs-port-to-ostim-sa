@@ -1,0 +1,107 @@
+{
+    "name": "Anubs MMMF Cowgirl",
+    "modpack": "Anubs",
+    "length": 2,
+    "navigations": [
+        {
+            "destination": "AnubsMmmf-5",
+            "description": "Next(climax)",
+            "icon": "OStim/symbols/climax"
+        },
+        {
+            "destination": "AnubsMmmf-3",
+            "description": "Back",
+            "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "tt_fmmm_regular_anubs",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "AnubsMmmf_4"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1,
+            "sosBend": -2,
+            "feetOnGround": true,
+            "tags": [
+                "standing"
+            ],
+            "autoTransitions": {
+                "climax": "AnubsMmmf-5"
+            }
+        },
+        {
+            "intendedSex": "male",
+            "scale": 1,
+            "sosBend": -3,
+            "feetOnGround": true,
+            "tags": [
+                "squatting"
+            ],
+            "autoTransitions": {
+                "climax": "AnubsMmmf-5"
+            }
+        },
+        {
+            "intendedSex": "male",
+            "scale": 1,
+            "sosBend": 2,
+            "feetOnGround": false,
+            "tags": [
+                "lyingback"
+            ],
+            "autoTransitions": {
+                "climax": "AnubsMmmf-5"
+            }
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling"
+            ],
+            "autoTransitions": {
+                "climax": "AnubsMmmf-5"
+            }
+        }
+    ],
+    "actions": [
+        {
+            "actor": 2,
+            "target": 3,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 3,
+            "target": 0,
+            "performer": 0,
+            "type": "lickingpenis"
+        },
+        {
+            "actor": 1,
+            "target": 3,
+            "type": "analsex"
+        },
+        {
+            "actor": 0,
+            "target": 3,
+            "type": "holdinghead"
+        },
+        {
+            "actor": 1,
+            "target": 3,
+            "type": "holdingarm"
+        }
+    ],
+    "tags": [
+        "cowgirl"
+    ]
+}

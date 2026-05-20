@@ -1,0 +1,61 @@
+{
+    "name": "Anubs Squating Blowjob",
+    "modpack": "Anubs",
+    "length": 2,
+    "navigations": [
+        {
+            "origin": "tt_fm_regular_blowjob_anubs",
+            "description": "Anubs Squating Blowjob",
+            "icon": "OStim/sexual/blowjob_mf"
+        },
+        {
+            "destination": "AnubsSquatingbj-2",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "tt_fm_regular_blowjob_anubs",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "AnubsSquatingbj_1"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 0,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "squatting"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "pattinghead",
+            "actor": 0,
+            "target": 1
+        },
+        {
+            "type": "teasing",
+            "actor": 1,
+            "target": 0
+        }
+    ],
+    "tags": [
+        "romantic"
+    ]
+}

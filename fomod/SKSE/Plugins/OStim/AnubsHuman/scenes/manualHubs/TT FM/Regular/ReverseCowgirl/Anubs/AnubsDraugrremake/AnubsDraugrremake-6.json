@@ -1,0 +1,43 @@
+{
+    "name": "Anubs Reverse Cowgirl (Draugr remake)",
+    "modpack": "Anubs",
+    "length": 5,
+    "destination": "AnubsDraugrremake-5",
+    "speeds": [
+        {
+            "animation": "AnubsDraugrremake_6"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "lyingback",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "squatting",
+                "facingaway",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "performer": 1,
+            "type": "vaginalsex"
+        }
+    ],
+    "tags": [
+        "reversecowgirl"
+    ]
+}

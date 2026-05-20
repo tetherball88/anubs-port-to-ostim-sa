@@ -1,0 +1,47 @@
+{
+    "name": "Anubs Lesbian Foot Fetish",
+    "modpack": "Anubs",
+    "length": 5.6,
+    "destination": "AnubsLesbianFf-5",
+    "speeds": [
+        {
+            "animation": "AnubsLesbianFf_6"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "climaxing",
+                "kneeling"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "climaxing",
+                "lyingback"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "kissing",
+            "actor": 0,
+            "target": 1
+        },
+        {
+            "type": "grindingthigh",
+            "actor": 0,
+            "target": 1
+        }
+    ],
+    "tags": [
+        "transition",
+        "romantic"
+    ]
+}

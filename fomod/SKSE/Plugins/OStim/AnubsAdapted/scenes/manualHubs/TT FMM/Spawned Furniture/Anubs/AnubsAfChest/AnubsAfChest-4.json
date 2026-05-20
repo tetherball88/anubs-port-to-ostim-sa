@@ -1,0 +1,72 @@
+{
+    "name": "Anubs MMF Chest",
+    "modpack": "Anubs",
+    "length": 13.333333,
+    "destination": "AnubsAfChest-3",
+    "speeds": [
+        {
+            "animation": "AnubsAfChest_4"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "male",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "lyingback"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "vaginalsex",
+            "actor": 0,
+            "target": 2
+        },
+        {
+            "type": "holdingleg",
+            "actor": 0,
+            "target": 2
+        },
+        {
+            "type": "deepthroat",
+            "actor": 2,
+            "target": 1
+        },
+        {
+            "type": "holdingarm",
+            "actor": 1,
+            "target": 2
+        },
+        {
+            "type": "holdingneck",
+            "actor": 1,
+            "target": 2
+        }
+    ],
+    "noRandomSelection": true,
+    "tags": [
+        "transition",
+        "anvil",
+        "spitroast"
+    ]
+}

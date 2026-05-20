@@ -1,0 +1,42 @@
+{
+    "name": "Anubs Adult Curled Up",
+    "modpack": "Anubs",
+    "length": 12,
+    "destination": "AnubsACurledup-5",
+    "speeds": [
+        {
+            "animation": "AnubsACurledup_6"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1,
+            "sosBend": -3,
+            "feetOnGround": false,
+            "tags": [
+                "squatting",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "lyingback",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "vaginalsex"
+        }
+    ],
+    "tags": [
+        "piledriver"
+    ]
+}

@@ -1,0 +1,55 @@
+{
+    "name": "Anubs FFM Big Guy Blowjob Rimjob (Base Scale 1.15)",
+    "modpack": "Anubs",
+    "length": 12,
+    "destination": "AnubsAfBgFfmRimjob-5",
+    "speeds": [
+        {
+            "animation": "AnubsAfBgFfmRimjob_6"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1.15,
+            "sosBend": -5,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "lyingfront"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "blowjob"
+        },
+        {
+            "actor": 2,
+            "target": 0,
+            "type": "rimjob"
+        }
+    ],
+    "noRandomSelection": true,
+    "tags": [
+        "bigguy"
+    ]
+}

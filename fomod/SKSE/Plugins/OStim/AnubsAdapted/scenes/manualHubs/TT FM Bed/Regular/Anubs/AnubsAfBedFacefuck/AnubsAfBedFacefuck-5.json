@@ -1,0 +1,46 @@
+{
+    "name": "Anubs Bed Facefuck (PA GroundObjectR)",
+    "modpack": "Anubs",
+    "length": 12,
+    "destination": "AnubsAfBedFacefuck-4",
+    "speeds": [
+        {
+            "animation": "AnubsAfBedFacefuck_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1,
+            "sosBend": -3,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "lyingfront"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 1,
+            "target": 0,
+            "performer": 0,
+            "type": "deepthroat"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdinghead"
+        }
+    ],
+    "tags": [],
+    "furniture": "bed"
+}

@@ -1,0 +1,77 @@
+{
+    "name": "Anubs MMF Tavern Bench",
+    "modpack": "Anubs",
+    "length": 2,
+    "navigations": [
+        {
+            "origin": "tt_fmm_bench_regular_anubs",
+            "description": "Anubs MMF Tavern Bench",
+            "icon": "OStim/sexual/doggystyle_mf"
+        },
+        {
+            "destination": "AnubsAfTavernBench-2",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "tt_fmm_bench_regular_anubs",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "AnubsAfTavernBench_1"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1,
+            "sosBend": 5,
+            "feetOnGround": true,
+            "tags": [
+                "sitting"
+            ]
+        },
+        {
+            "intendedSex": "male",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "sitting"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "sitting"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 2,
+            "type": "hugging"
+        },
+        {
+            "actor": 1,
+            "target": 2,
+            "type": "hugging"
+        },
+        {
+            "actor": 0,
+            "target": 2,
+            "type": "holdingthigh"
+        }
+    ],
+    "tags": [],
+    "furniture": "bench",
+    "offset": {
+        "r": 180,
+        "y": 30
+    }
+}

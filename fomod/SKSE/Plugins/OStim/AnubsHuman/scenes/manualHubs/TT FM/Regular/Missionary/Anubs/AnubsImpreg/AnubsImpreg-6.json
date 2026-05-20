@@ -1,0 +1,55 @@
+{
+    "name": "Anubs Impregnation Missionary",
+    "modpack": "Anubs",
+    "length": 9.066667,
+    "destination": "AnubsImpreg-5",
+    "speeds": [
+        {
+            "animation": "AnubsImpreg_6"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 0,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "climaxing",
+                "lyingfront",
+                "ontop"
+            ],
+            "offset": {
+                "y": 1
+            }
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "climaxing",
+                "spreadlegs",
+                "lyingback",
+                "onbottom"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "vaginalsex",
+            "actor": 0,
+            "target": 1
+        },
+        {
+            "type": "gropingbutt",
+            "actor": 1,
+            "target": 0
+        }
+    ],
+    "tags": [
+        "missionary",
+        "transition",
+        "romantic"
+    ]
+}

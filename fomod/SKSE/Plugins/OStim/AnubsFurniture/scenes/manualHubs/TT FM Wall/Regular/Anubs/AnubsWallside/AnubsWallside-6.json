@@ -1,0 +1,50 @@
+{
+    "name": "Anubs Wall Side (Remake)",
+    "modpack": "Anubs",
+    "length": 12,
+    "destination": "AnubsWallside-5",
+    "speeds": [
+        {
+            "animation": "AnubsWallside_6"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 3,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "spreadlegs",
+                "bendover",
+                "facingaway",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "vaginalsex",
+            "actor": 0,
+            "target": 1
+        }
+    ],
+    "tags": [
+        "transition",
+        "standing"
+    ],
+    "furniture": "wall",
+    "offset": {
+        "r": 180
+    }
+}

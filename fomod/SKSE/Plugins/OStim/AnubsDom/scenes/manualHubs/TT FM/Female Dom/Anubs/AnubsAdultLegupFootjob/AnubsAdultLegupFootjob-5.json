@@ -1,0 +1,47 @@
+{
+    "name": "Anubs Legup femdom footjob",
+    "modpack": "Anubs",
+    "length": 12,
+    "destination": "AnubsAdultLegupFootjob-4",
+    "speeds": [
+        {
+            "animation": "AnubsAdultLegupFootjob_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1,
+            "sosBend": 9,
+            "feetOnGround": false,
+            "tags": [
+                "lyingback",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "footjob"
+        },
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "holdingleg"
+        }
+    ],
+    "tags": [
+        "femdom",
+        "dom"
+    ]
+}

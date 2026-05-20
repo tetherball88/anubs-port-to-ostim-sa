@@ -1,0 +1,50 @@
+{
+    "name": "Anubs Standing Boobjob (HTB)",
+    "modpack": "Anubs",
+    "length": 12,
+    "destination": "AnubsAdultBoobjob-6",
+    "speeds": [
+        {
+            "animation": "AnubsAdultBoobjob_7"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1,
+            "sosBend": 2,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "lyingback"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 1,
+            "target": 0,
+            "performer": 0,
+            "type": "boobjob"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "facial"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "mounting"
+        }
+    ],
+    "tags": []
+}

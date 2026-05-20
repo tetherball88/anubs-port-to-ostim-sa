@@ -1,0 +1,491 @@
+b -o AnubsAfBgFfmRimjob_1_1 ..\AnubsAdapted\AnubsAfBgFfmRimjob\AnubsAfBgFfmRimjob_1_1.hkx AnubBarStoolA3
+b -o AnubsAfBgFfmRimjob_2_1 ..\AnubsAdapted\AnubsAfBgFfmRimjob\AnubsAfBgFfmRimjob_2_1.hkx AnubBarStoolA3
+b -o AnubsAfBgFfmRimjob_3_1 ..\AnubsAdapted\AnubsAfBgFfmRimjob\AnubsAfBgFfmRimjob_3_1.hkx AnubBarStoolA3
+b -o AnubsAfBgFfmRimjob_4_1 ..\AnubsAdapted\AnubsAfBgFfmRimjob\AnubsAfBgFfmRimjob_4_1.hkx AnubBarStoolA3
+b -o AnubsAfBgFfmRimjob_5_1 ..\AnubsAdapted\AnubsAfBgFfmRimjob\AnubsAfBgFfmRimjob_5_1.hkx AnubBarStoolA3
+b -o AnubsAfBgFfmRimjob_6_1 ..\AnubsAdapted\AnubsAfBgFfmRimjob\AnubsAfBgFfmRimjob_6_1.hkx AnubBarStoolA3
+b -Tn AnubsAfBgFfmRimjob_1_2 ..\AnubsAdapted\AnubsAfBgFfmRimjob\AnubsAfBgFfmRimjob_1_2.hkx
+b -Tn AnubsAfBgFfmRimjob_2_2 ..\AnubsAdapted\AnubsAfBgFfmRimjob\AnubsAfBgFfmRimjob_2_2.hkx
+b -Tn AnubsAfBgFfmRimjob_3_2 ..\AnubsAdapted\AnubsAfBgFfmRimjob\AnubsAfBgFfmRimjob_3_2.hkx
+b -Tn AnubsAfBgFfmRimjob_4_2 ..\AnubsAdapted\AnubsAfBgFfmRimjob\AnubsAfBgFfmRimjob_4_2.hkx
+b -Tn AnubsAfBgFfmRimjob_5_2 ..\AnubsAdapted\AnubsAfBgFfmRimjob\AnubsAfBgFfmRimjob_5_2.hkx
+b -Tn AnubsAfBgFfmRimjob_6_2 ..\AnubsAdapted\AnubsAfBgFfmRimjob\AnubsAfBgFfmRimjob_6_2.hkx
+b -Tn AnubsAfBgFfmRimjob_1_0 ..\AnubsAdapted\AnubsAfBgFfmRimjob\AnubsAfBgFfmRimjob_1_0.hkx
+b -Tn AnubsAfBgFfmRimjob_2_0 ..\AnubsAdapted\AnubsAfBgFfmRimjob\AnubsAfBgFfmRimjob_2_0.hkx
+b -Tn AnubsAfBgFfmRimjob_3_0 ..\AnubsAdapted\AnubsAfBgFfmRimjob\AnubsAfBgFfmRimjob_3_0.hkx
+b -Tn AnubsAfBgFfmRimjob_4_0 ..\AnubsAdapted\AnubsAfBgFfmRimjob\AnubsAfBgFfmRimjob_4_0.hkx
+b -Tn AnubsAfBgFfmRimjob_5_0 ..\AnubsAdapted\AnubsAfBgFfmRimjob\AnubsAfBgFfmRimjob_5_0.hkx
+b -Tn AnubsAfBgFfmRimjob_6_0 ..\AnubsAdapted\AnubsAfBgFfmRimjob\AnubsAfBgFfmRimjob_6_0.hkx
+b -Tn AnubsAfBigguyBallsuck_1_1 ..\AnubsAdapted\AnubsAfBigguyBallsuck\AnubsAfBigguyBallsuck_1_1.hkx
+b -Tn AnubsAfBigguyBallsuck_2_1 ..\AnubsAdapted\AnubsAfBigguyBallsuck\AnubsAfBigguyBallsuck_2_1.hkx
+b -Tn AnubsAfBigguyBallsuck_3_1 ..\AnubsAdapted\AnubsAfBigguyBallsuck\AnubsAfBigguyBallsuck_3_1.hkx
+b -Tn AnubsAfBigguyBallsuck_4_1 ..\AnubsAdapted\AnubsAfBigguyBallsuck\AnubsAfBigguyBallsuck_4_1.hkx
+b -Tn AnubsAfBigguyBallsuck_5_1 ..\AnubsAdapted\AnubsAfBigguyBallsuck\AnubsAfBigguyBallsuck_5_1.hkx
+b -Tn AnubsAfBigguyBallsuck_6_1 ..\AnubsAdapted\AnubsAfBigguyBallsuck\AnubsAfBigguyBallsuck_6_1.hkx
+b -Tn AnubsAfBigguyBallsuck_1_0 ..\AnubsAdapted\AnubsAfBigguyBallsuck\AnubsAfBigguyBallsuck_1_0.hkx
+b -Tn AnubsAfBigguyBallsuck_2_0 ..\AnubsAdapted\AnubsAfBigguyBallsuck\AnubsAfBigguyBallsuck_2_0.hkx
+b -Tn AnubsAfBigguyBallsuck_3_0 ..\AnubsAdapted\AnubsAfBigguyBallsuck\AnubsAfBigguyBallsuck_3_0.hkx
+b -Tn AnubsAfBigguyBallsuck_4_0 ..\AnubsAdapted\AnubsAfBigguyBallsuck\AnubsAfBigguyBallsuck_4_0.hkx
+b -Tn AnubsAfBigguyBallsuck_5_0 ..\AnubsAdapted\AnubsAfBigguyBallsuck\AnubsAfBigguyBallsuck_5_0.hkx
+b -Tn AnubsAfBigguyBallsuck_6_0 ..\AnubsAdapted\AnubsAfBigguyBallsuck\AnubsAfBigguyBallsuck_6_0.hkx
+b -Tn AnubsAfBigguySitting_1_1 ..\AnubsAdapted\AnubsAfBigguySitting\AnubsAfBigguySitting_1_1.hkx
+b -Tn AnubsAfBigguySitting_2_1 ..\AnubsAdapted\AnubsAfBigguySitting\AnubsAfBigguySitting_2_1.hkx
+b -Tn AnubsAfBigguySitting_3_1 ..\AnubsAdapted\AnubsAfBigguySitting\AnubsAfBigguySitting_3_1.hkx
+b -Tn AnubsAfBigguySitting_4_1 ..\AnubsAdapted\AnubsAfBigguySitting\AnubsAfBigguySitting_4_1.hkx
+b -Tn AnubsAfBigguySitting_5_1 ..\AnubsAdapted\AnubsAfBigguySitting\AnubsAfBigguySitting_5_1.hkx
+b -Tn AnubsAfBigguySitting_6_1 ..\AnubsAdapted\AnubsAfBigguySitting\AnubsAfBigguySitting_6_1.hkx
+b -Tn AnubsAfBigguySitting_7_1 ..\AnubsAdapted\AnubsAfBigguySitting\AnubsAfBigguySitting_7_1.hkx
+b -Tn AnubsAfBigguySitting_1_0 ..\AnubsAdapted\AnubsAfBigguySitting\AnubsAfBigguySitting_1_0.hkx
+b -Tn AnubsAfBigguySitting_2_0 ..\AnubsAdapted\AnubsAfBigguySitting\AnubsAfBigguySitting_2_0.hkx
+b -Tn AnubsAfBigguySitting_3_0 ..\AnubsAdapted\AnubsAfBigguySitting\AnubsAfBigguySitting_3_0.hkx
+b -Tn AnubsAfBigguySitting_4_0 ..\AnubsAdapted\AnubsAfBigguySitting\AnubsAfBigguySitting_4_0.hkx
+b -Tn AnubsAfBigguySitting_5_0 ..\AnubsAdapted\AnubsAfBigguySitting\AnubsAfBigguySitting_5_0.hkx
+b -Tn AnubsAfBigguySitting_6_0 ..\AnubsAdapted\AnubsAfBigguySitting\AnubsAfBigguySitting_6_0.hkx
+b -Tn AnubsAfBigguySitting_7_0 ..\AnubsAdapted\AnubsAfBigguySitting\AnubsAfBigguySitting_7_0.hkx
+b -Tn AnubsAfAdultBarTable_1_1 ..\AnubsAdapted\AnubsAfAdultBarTable\AnubsAfAdultBarTable_1_1.hkx
+b -Tn AnubsAfAdultBarTable_2_1 ..\AnubsAdapted\AnubsAfAdultBarTable\AnubsAfAdultBarTable_2_1.hkx
+b -Tn AnubsAfAdultBarTable_3_1 ..\AnubsAdapted\AnubsAfAdultBarTable\AnubsAfAdultBarTable_3_1.hkx
+b -Tn AnubsAfAdultBarTable_4_1 ..\AnubsAdapted\AnubsAfAdultBarTable\AnubsAfAdultBarTable_4_1.hkx
+b -Tn AnubsAfAdultBarTable_5_1 ..\AnubsAdapted\AnubsAfAdultBarTable\AnubsAfAdultBarTable_5_1.hkx
+b -Tn AnubsAfAdultBarTable_1_0 ..\AnubsAdapted\AnubsAfAdultBarTable\AnubsAfAdultBarTable_1_0.hkx
+b -Tn AnubsAfAdultBarTable_2_0 ..\AnubsAdapted\AnubsAfAdultBarTable\AnubsAfAdultBarTable_2_0.hkx
+b -Tn AnubsAfAdultBarTable_3_0 ..\AnubsAdapted\AnubsAfAdultBarTable\AnubsAfAdultBarTable_3_0.hkx
+b -Tn AnubsAfAdultBarTable_4_0 ..\AnubsAdapted\AnubsAfAdultBarTable\AnubsAfAdultBarTable_4_0.hkx
+b -Tn AnubsAfAdultBarTable_5_0 ..\AnubsAdapted\AnubsAfAdultBarTable\AnubsAfAdultBarTable_5_0.hkx
+b -o AnubsAfAdultBath_1_1 ..\AnubsAdapted\AnubsAfAdultBath\AnubsAfAdultBath_1_1.hkx AOsmallstool AObucket AOrag
+b -o AnubsAfAdultBath_2_1 ..\AnubsAdapted\AnubsAfAdultBath\AnubsAfAdultBath_2_1.hkx AOsmallstool AObucket AOrag
+b -o AnubsAfAdultBath_3_1 ..\AnubsAdapted\AnubsAfAdultBath\AnubsAfAdultBath_3_1.hkx AOsmallstool AObucket aoragbend3
+b -o AnubsAfAdultBath_4_1 ..\AnubsAdapted\AnubsAfAdultBath\AnubsAfAdultBath_4_1.hkx AOsmallstool AObucket
+b -o AnubsAfAdultBath_5_1 ..\AnubsAdapted\AnubsAfAdultBath\AnubsAfAdultBath_5_1.hkx AOsmallstool AObucket aoragbend3
+b -o AnubsAfAdultBath_6_1 ..\AnubsAdapted\AnubsAfAdultBath\AnubsAfAdultBath_6_1.hkx AOsmallstool AObucket aoragbend2
+b -o AnubsAfAdultBath_7_1 ..\AnubsAdapted\AnubsAfAdultBath\AnubsAfAdultBath_7_1.hkx AOsmallstool AObucket
+b -o AnubsAfAdultBath_8_1 ..\AnubsAdapted\AnubsAfAdultBath\AnubsAfAdultBath_8_1.hkx AOsmallstool AObucket
+b -o AnubsAfAdultBath_9_1 ..\AnubsAdapted\AnubsAfAdultBath\AnubsAfAdultBath_9_1.hkx AOsmallstool AObucket
+b -Tn AnubsAfAdultBath_1_0 ..\AnubsAdapted\AnubsAfAdultBath\AnubsAfAdultBath_1_0.hkx
+b -Tn AnubsAfAdultBath_2_0 ..\AnubsAdapted\AnubsAfAdultBath\AnubsAfAdultBath_2_0.hkx
+b -Tn AnubsAfAdultBath_3_0 ..\AnubsAdapted\AnubsAfAdultBath\AnubsAfAdultBath_3_0.hkx
+b -Tn AnubsAfAdultBath_4_0 ..\AnubsAdapted\AnubsAfAdultBath\AnubsAfAdultBath_4_0.hkx
+b -Tn AnubsAfAdultBath_5_0 ..\AnubsAdapted\AnubsAfAdultBath\AnubsAfAdultBath_5_0.hkx
+b -Tn AnubsAfAdultBath_6_0 ..\AnubsAdapted\AnubsAfAdultBath\AnubsAfAdultBath_6_0.hkx
+b -Tn AnubsAfAdultBath_7_0 ..\AnubsAdapted\AnubsAfAdultBath\AnubsAfAdultBath_7_0.hkx
+b -Tn AnubsAfAdultBath_8_0 ..\AnubsAdapted\AnubsAfAdultBath\AnubsAfAdultBath_8_0.hkx
+b -Tn AnubsAfAdultBath_9_0 ..\AnubsAdapted\AnubsAfAdultBath\AnubsAfAdultBath_9_0.hkx
+b -Tn AnubsAfAdultBench2_1_1 ..\AnubsAdapted\AnubsAfAdultBench2\AnubsAfAdultBench2_1_1.hkx
+b -Tn AnubsAfAdultBench2_2_1 ..\AnubsAdapted\AnubsAfAdultBench2\AnubsAfAdultBench2_2_1.hkx
+b -Tn AnubsAfAdultBench2_3_1 ..\AnubsAdapted\AnubsAfAdultBench2\AnubsAfAdultBench2_3_1.hkx
+b -Tn AnubsAfAdultBench2_4_1 ..\AnubsAdapted\AnubsAfAdultBench2\AnubsAfAdultBench2_4_1.hkx
+b -Tn AnubsAfAdultBench2_5_1 ..\AnubsAdapted\AnubsAfAdultBench2\AnubsAfAdultBench2_5_1.hkx
+b -Tn AnubsAfAdultBench2_6_1 ..\AnubsAdapted\AnubsAfAdultBench2\AnubsAfAdultBench2_6_1.hkx
+b -Tn AnubsAfAdultBench2_7_1 ..\AnubsAdapted\AnubsAfAdultBench2\AnubsAfAdultBench2_7_1.hkx
+b -Tn AnubsAfAdultBench2_1_0 ..\AnubsAdapted\AnubsAfAdultBench2\AnubsAfAdultBench2_1_0.hkx
+b -Tn AnubsAfAdultBench2_2_0 ..\AnubsAdapted\AnubsAfAdultBench2\AnubsAfAdultBench2_2_0.hkx
+b -Tn AnubsAfAdultBench2_3_0 ..\AnubsAdapted\AnubsAfAdultBench2\AnubsAfAdultBench2_3_0.hkx
+b -Tn AnubsAfAdultBench2_4_0 ..\AnubsAdapted\AnubsAfAdultBench2\AnubsAfAdultBench2_4_0.hkx
+b -Tn AnubsAfAdultBench2_5_0 ..\AnubsAdapted\AnubsAfAdultBench2\AnubsAfAdultBench2_5_0.hkx
+b -Tn AnubsAfAdultBench2_6_0 ..\AnubsAdapted\AnubsAfAdultBench2\AnubsAfAdultBench2_6_0.hkx
+b -Tn AnubsAfAdultBench2_7_0 ..\AnubsAdapted\AnubsAfAdultBench2\AnubsAfAdultBench2_7_0.hkx
+b -Tn AnubsAfAdultBench_1_1 ..\AnubsAdapted\AnubsAfAdultBench\AnubsAfAdultBench_1_1.hkx
+b -Tn AnubsAfAdultBench_2_1 ..\AnubsAdapted\AnubsAfAdultBench\AnubsAfAdultBench_2_1.hkx
+b -Tn AnubsAfAdultBench_3_1 ..\AnubsAdapted\AnubsAfAdultBench\AnubsAfAdultBench_3_1.hkx
+b -Tn AnubsAfAdultBench_4_1 ..\AnubsAdapted\AnubsAfAdultBench\AnubsAfAdultBench_4_1.hkx
+b -Tn AnubsAfAdultBench_5_1 ..\AnubsAdapted\AnubsAfAdultBench\AnubsAfAdultBench_5_1.hkx
+b -Tn AnubsAfAdultBench_1_0 ..\AnubsAdapted\AnubsAfAdultBench\AnubsAfAdultBench_1_0.hkx
+b -Tn AnubsAfAdultBench_2_0 ..\AnubsAdapted\AnubsAfAdultBench\AnubsAfAdultBench_2_0.hkx
+b -Tn AnubsAfAdultBench_3_0 ..\AnubsAdapted\AnubsAfAdultBench\AnubsAfAdultBench_3_0.hkx
+b -Tn AnubsAfAdultBench_4_0 ..\AnubsAdapted\AnubsAfAdultBench\AnubsAfAdultBench_4_0.hkx
+b -Tn AnubsAfAdultBench_5_0 ..\AnubsAdapted\AnubsAfAdultBench\AnubsAfAdultBench_5_0.hkx
+b -o AnubsAfAdultStool_1_1 ..\AnubsAdapted\AnubsAfAdultStool\AnubsAfAdultStool_1_1.hkx AnubBarStoolA3
+b -o AnubsAfAdultStool_2_1 ..\AnubsAdapted\AnubsAfAdultStool\AnubsAfAdultStool_2_1.hkx AnubBarStoolA3
+b -o AnubsAfAdultStool_3_1 ..\AnubsAdapted\AnubsAfAdultStool\AnubsAfAdultStool_3_1.hkx AnubBarStoolA3
+b -o AnubsAfAdultStool_4_1 ..\AnubsAdapted\AnubsAfAdultStool\AnubsAfAdultStool_4_1.hkx AnubBarStoolA3
+b -o AnubsAfAdultStool_5_1 ..\AnubsAdapted\AnubsAfAdultStool\AnubsAfAdultStool_5_1.hkx AnubBarStoolA3
+b -o AnubsAfAdultStool_6_1 ..\AnubsAdapted\AnubsAfAdultStool\AnubsAfAdultStool_6_1.hkx AnubBarStoolA3
+b -Tn AnubsAfAdultStool_1_0 ..\AnubsAdapted\AnubsAfAdultStool\AnubsAfAdultStool_1_0.hkx
+b -Tn AnubsAfAdultStool_2_0 ..\AnubsAdapted\AnubsAfAdultStool\AnubsAfAdultStool_2_0.hkx
+b -Tn AnubsAfAdultStool_3_0 ..\AnubsAdapted\AnubsAfAdultStool\AnubsAfAdultStool_3_0.hkx
+b -Tn AnubsAfAdultStool_4_0 ..\AnubsAdapted\AnubsAfAdultStool\AnubsAfAdultStool_4_0.hkx
+b -Tn AnubsAfAdultStool_5_0 ..\AnubsAdapted\AnubsAfAdultStool\AnubsAfAdultStool_5_0.hkx
+b -Tn AnubsAfAdultStool_6_0 ..\AnubsAdapted\AnubsAfAdultStool\AnubsAfAdultStool_6_0.hkx
+b -o AnubsAfArcanea_1_1 ..\AnubsAdapted\AnubsAfArcanea\AnubsAfArcanea_1_1.hkx RuneSoulgemBIG RuneSoulgemSMALL
+b -o AnubsAfArcanea_2_1 ..\AnubsAdapted\AnubsAfArcanea\AnubsAfArcanea_2_1.hkx RuneSoulgemBIG RuneSoulgemSMALL
+b -o AnubsAfArcanea_3_1 ..\AnubsAdapted\AnubsAfArcanea\AnubsAfArcanea_3_1.hkx RuneSoulgemBIG RuneSoulgemSMALL
+b -o AnubsAfArcanea_4_1 ..\AnubsAdapted\AnubsAfArcanea\AnubsAfArcanea_4_1.hkx RuneSoulgemBIG RuneSoulgemSMALL
+b -o AnubsAfArcanea_5_1 ..\AnubsAdapted\AnubsAfArcanea\AnubsAfArcanea_5_1.hkx RuneSoulgemBIG RuneSoulgemSMALL
+b -o AnubsAfArcanea_6_1 ..\AnubsAdapted\AnubsAfArcanea\AnubsAfArcanea_6_1.hkx RuneSoulgemBIG RuneSoulgemSMALL
+b -o AnubsAfArcanea_7_1 ..\AnubsAdapted\AnubsAfArcanea\AnubsAfArcanea_7_1.hkx RuneSoulgemBIG RuneSoulgemSMALL
+b -o AnubsAfArcanea_8_1 ..\AnubsAdapted\AnubsAfArcanea\AnubsAfArcanea_8_1.hkx RuneSoulgemBIG RuneSoulgemSMALL
+b -o AnubsAfArcanea_9_1 ..\AnubsAdapted\AnubsAfArcanea\AnubsAfArcanea_9_1.hkx RuneSoulgemBIG RuneSoulgemSMALL
+b -o AnubsAfArcanea_1_0 ..\AnubsAdapted\AnubsAfArcanea\AnubsAfArcanea_1_0.hkx asssoulgem
+b -o AnubsAfArcanea_2_0 ..\AnubsAdapted\AnubsAfArcanea\AnubsAfArcanea_2_0.hkx asssoulgem
+b -o AnubsAfArcanea_3_0 ..\AnubsAdapted\AnubsAfArcanea\AnubsAfArcanea_3_0.hkx asssoulgem
+b -o AnubsAfArcanea_4_0 ..\AnubsAdapted\AnubsAfArcanea\AnubsAfArcanea_4_0.hkx asssoulgemG
+b -o AnubsAfArcanea_5_0 ..\AnubsAdapted\AnubsAfArcanea\AnubsAfArcanea_5_0.hkx asssoulgemG
+b -o AnubsAfArcanea_6_0 ..\AnubsAdapted\AnubsAfArcanea\AnubsAfArcanea_6_0.hkx asssoulgemG
+b -o AnubsAfArcanea_7_0 ..\AnubsAdapted\AnubsAfArcanea\AnubsAfArcanea_7_0.hkx asssoulgemG
+b -o AnubsAfArcanea_8_0 ..\AnubsAdapted\AnubsAfArcanea\AnubsAfArcanea_8_0.hkx asssoulgemG
+b -o AnubsAfArcanea_9_0 ..\AnubsAdapted\AnubsAfArcanea\AnubsAfArcanea_9_0.hkx asssoulgemG
+b -Tn AnubsAfABedsleep_1_1 ..\AnubsAdapted\AnubsAfABedsleep\AnubsAfABedsleep_1_1.hkx
+b -Tn AnubsAfABedsleep_2_1 ..\AnubsAdapted\AnubsAfABedsleep\AnubsAfABedsleep_2_1.hkx
+b -Tn AnubsAfABedsleep_3_1 ..\AnubsAdapted\AnubsAfABedsleep\AnubsAfABedsleep_3_1.hkx
+b -Tn AnubsAfABedsleep_4_1 ..\AnubsAdapted\AnubsAfABedsleep\AnubsAfABedsleep_4_1.hkx
+b -Tn AnubsAfABedsleep_5_1 ..\AnubsAdapted\AnubsAfABedsleep\AnubsAfABedsleep_5_1.hkx
+b -Tn AnubsAfABedsleep_6_1 ..\AnubsAdapted\AnubsAfABedsleep\AnubsAfABedsleep_6_1.hkx
+b -Tn AnubsAfABedsleep_1_0 ..\AnubsAdapted\AnubsAfABedsleep\AnubsAfABedsleep_1_0.hkx
+b -Tn AnubsAfABedsleep_2_0 ..\AnubsAdapted\AnubsAfABedsleep\AnubsAfABedsleep_2_0.hkx
+b -Tn AnubsAfABedsleep_3_0 ..\AnubsAdapted\AnubsAfABedsleep\AnubsAfABedsleep_3_0.hkx
+b -Tn AnubsAfABedsleep_4_0 ..\AnubsAdapted\AnubsAfABedsleep\AnubsAfABedsleep_4_0.hkx
+b -Tn AnubsAfABedsleep_5_0 ..\AnubsAdapted\AnubsAfABedsleep\AnubsAfABedsleep_5_0.hkx
+b -Tn AnubsAfABedsleep_6_0 ..\AnubsAdapted\AnubsAfABedsleep\AnubsAfABedsleep_6_0.hkx
+b -Tn AnubsAfAChairCg_1_1 ..\AnubsAdapted\AnubsAfAChairCg\AnubsAfAChairCg_1_1.hkx
+b -Tn AnubsAfAChairCg_2_1 ..\AnubsAdapted\AnubsAfAChairCg\AnubsAfAChairCg_2_1.hkx
+b -Tn AnubsAfAChairCg_3_1 ..\AnubsAdapted\AnubsAfAChairCg\AnubsAfAChairCg_3_1.hkx
+b -Tn AnubsAfAChairCg_4_1 ..\AnubsAdapted\AnubsAfAChairCg\AnubsAfAChairCg_4_1.hkx
+b -Tn AnubsAfAChairCg_5_1 ..\AnubsAdapted\AnubsAfAChairCg\AnubsAfAChairCg_5_1.hkx
+b -Tn AnubsAfAChairCg_6_1 ..\AnubsAdapted\AnubsAfAChairCg\AnubsAfAChairCg_6_1.hkx
+b -Tn AnubsAfAChairCg_1_0 ..\AnubsAdapted\AnubsAfAChairCg\AnubsAfAChairCg_1_0.hkx
+b -Tn AnubsAfAChairCg_2_0 ..\AnubsAdapted\AnubsAfAChairCg\AnubsAfAChairCg_2_0.hkx
+b -Tn AnubsAfAChairCg_3_0 ..\AnubsAdapted\AnubsAfAChairCg\AnubsAfAChairCg_3_0.hkx
+b -Tn AnubsAfAChairCg_4_0 ..\AnubsAdapted\AnubsAfAChairCg\AnubsAfAChairCg_4_0.hkx
+b -Tn AnubsAfAChairCg_5_0 ..\AnubsAdapted\AnubsAfAChairCg\AnubsAfAChairCg_5_0.hkx
+b -Tn AnubsAfAChairCg_6_0 ..\AnubsAdapted\AnubsAfAChairCg\AnubsAfAChairCg_6_0.hkx
+b -Tn AnubsAfARoundtable_1_1 ..\AnubsAdapted\AnubsAfARoundtable\AnubsAfARoundtable_1_1.hkx
+b -Tn AnubsAfARoundtable_2_1 ..\AnubsAdapted\AnubsAfARoundtable\AnubsAfARoundtable_2_1.hkx
+b -Tn AnubsAfARoundtable_3_1 ..\AnubsAdapted\AnubsAfARoundtable\AnubsAfARoundtable_3_1.hkx
+b -Tn AnubsAfARoundtable_4_1 ..\AnubsAdapted\AnubsAfARoundtable\AnubsAfARoundtable_4_1.hkx
+b -Tn AnubsAfARoundtable_5_1 ..\AnubsAdapted\AnubsAfARoundtable\AnubsAfARoundtable_5_1.hkx
+b -Tn AnubsAfARoundtable_1_0 ..\AnubsAdapted\AnubsAfARoundtable\AnubsAfARoundtable_1_0.hkx
+b -Tn AnubsAfARoundtable_2_0 ..\AnubsAdapted\AnubsAfARoundtable\AnubsAfARoundtable_2_0.hkx
+b -Tn AnubsAfARoundtable_3_0 ..\AnubsAdapted\AnubsAfARoundtable\AnubsAfARoundtable_3_0.hkx
+b -Tn AnubsAfARoundtable_4_0 ..\AnubsAdapted\AnubsAfARoundtable\AnubsAfARoundtable_4_0.hkx
+b -Tn AnubsAfARoundtable_5_0 ..\AnubsAdapted\AnubsAfARoundtable\AnubsAfARoundtable_5_0.hkx
+b -Tn AnubsAfARoundtableMissionary_1_1 ..\AnubsAdapted\AnubsAfARoundtableMissionary\AnubsAfARoundtableMissionary_1_1.hkx
+b -Tn AnubsAfARoundtableMissionary_2_1 ..\AnubsAdapted\AnubsAfARoundtableMissionary\AnubsAfARoundtableMissionary_2_1.hkx
+b -Tn AnubsAfARoundtableMissionary_3_1 ..\AnubsAdapted\AnubsAfARoundtableMissionary\AnubsAfARoundtableMissionary_3_1.hkx
+b -Tn AnubsAfARoundtableMissionary_4_1 ..\AnubsAdapted\AnubsAfARoundtableMissionary\AnubsAfARoundtableMissionary_4_1.hkx
+b -Tn AnubsAfARoundtableMissionary_5_1 ..\AnubsAdapted\AnubsAfARoundtableMissionary\AnubsAfARoundtableMissionary_5_1.hkx
+b -Tn AnubsAfARoundtableMissionary_6_1 ..\AnubsAdapted\AnubsAfARoundtableMissionary\AnubsAfARoundtableMissionary_6_1.hkx
+b -Tn AnubsAfARoundtableMissionary_1_0 ..\AnubsAdapted\AnubsAfARoundtableMissionary\AnubsAfARoundtableMissionary_1_0.hkx
+b -Tn AnubsAfARoundtableMissionary_2_0 ..\AnubsAdapted\AnubsAfARoundtableMissionary\AnubsAfARoundtableMissionary_2_0.hkx
+b -Tn AnubsAfARoundtableMissionary_3_0 ..\AnubsAdapted\AnubsAfARoundtableMissionary\AnubsAfARoundtableMissionary_3_0.hkx
+b -Tn AnubsAfARoundtableMissionary_4_0 ..\AnubsAdapted\AnubsAfARoundtableMissionary\AnubsAfARoundtableMissionary_4_0.hkx
+b -Tn AnubsAfARoundtableMissionary_5_0 ..\AnubsAdapted\AnubsAfARoundtableMissionary\AnubsAfARoundtableMissionary_5_0.hkx
+b -Tn AnubsAfARoundtableMissionary_6_0 ..\AnubsAdapted\AnubsAfARoundtableMissionary\AnubsAfARoundtableMissionary_6_0.hkx
+b -o AnubsAfASide_1_1 ..\AnubsAdapted\AnubsAfASide\AnubsAfASide_1_1.hkx AnubbuttchairB
+b -o AnubsAfASide_2_1 ..\AnubsAdapted\AnubsAfASide\AnubsAfASide_2_1.hkx AnubbuttchairB
+b -o AnubsAfASide_3_1 ..\AnubsAdapted\AnubsAfASide\AnubsAfASide_3_1.hkx AnubbuttchairB
+b -o AnubsAfASide_4_1 ..\AnubsAdapted\AnubsAfASide\AnubsAfASide_4_1.hkx AnubbuttchairB
+b -o AnubsAfASide_5_1 ..\AnubsAdapted\AnubsAfASide\AnubsAfASide_5_1.hkx AnubbuttchairB
+b -o AnubsAfASide_6_1 ..\AnubsAdapted\AnubsAfASide\AnubsAfASide_6_1.hkx AnubbuttchairB
+b -o AnubsAfASide_7_1 ..\AnubsAdapted\AnubsAfASide\AnubsAfASide_7_1.hkx AnubbuttchairB
+b -Tn AnubsAfASide_1_0 ..\AnubsAdapted\AnubsAfASide\AnubsAfASide_1_0.hkx
+b -Tn AnubsAfASide_2_0 ..\AnubsAdapted\AnubsAfASide\AnubsAfASide_2_0.hkx
+b -Tn AnubsAfASide_3_0 ..\AnubsAdapted\AnubsAfASide\AnubsAfASide_3_0.hkx
+b -Tn AnubsAfASide_4_0 ..\AnubsAdapted\AnubsAfASide\AnubsAfASide_4_0.hkx
+b -Tn AnubsAfASide_5_0 ..\AnubsAdapted\AnubsAfASide\AnubsAfASide_5_0.hkx
+b -Tn AnubsAfASide_6_0 ..\AnubsAdapted\AnubsAfASide\AnubsAfASide_6_0.hkx
+b -Tn AnubsAfASide_7_0 ..\AnubsAdapted\AnubsAfASide\AnubsAfASide_7_0.hkx
+b -Tn AnubsAfASofa_1_1 ..\AnubsAdapted\AnubsAfASofa\AnubsAfASofa_1_1.hkx
+b -Tn AnubsAfASofa_2_1 ..\AnubsAdapted\AnubsAfASofa\AnubsAfASofa_2_1.hkx
+b -Tn AnubsAfASofa_3_1 ..\AnubsAdapted\AnubsAfASofa\AnubsAfASofa_3_1.hkx
+b -Tn AnubsAfASofa_4_1 ..\AnubsAdapted\AnubsAfASofa\AnubsAfASofa_4_1.hkx
+b -Tn AnubsAfASofa_5_1 ..\AnubsAdapted\AnubsAfASofa\AnubsAfASofa_5_1.hkx
+b -Tn AnubsAfASofa_6_1 ..\AnubsAdapted\AnubsAfASofa\AnubsAfASofa_6_1.hkx
+b -Tn AnubsAfASofa_7_1 ..\AnubsAdapted\AnubsAfASofa\AnubsAfASofa_7_1.hkx
+b -Tn AnubsAfASofa_8_1 ..\AnubsAdapted\AnubsAfASofa\AnubsAfASofa_8_1.hkx
+b -Tn AnubsAfASofa_1_0 ..\AnubsAdapted\AnubsAfASofa\AnubsAfASofa_1_0.hkx
+b -Tn AnubsAfASofa_2_0 ..\AnubsAdapted\AnubsAfASofa\AnubsAfASofa_2_0.hkx
+b -Tn AnubsAfASofa_3_0 ..\AnubsAdapted\AnubsAfASofa\AnubsAfASofa_3_0.hkx
+b -Tn AnubsAfASofa_4_0 ..\AnubsAdapted\AnubsAfASofa\AnubsAfASofa_4_0.hkx
+b -Tn AnubsAfASofa_5_0 ..\AnubsAdapted\AnubsAfASofa\AnubsAfASofa_5_0.hkx
+b -Tn AnubsAfASofa_6_0 ..\AnubsAdapted\AnubsAfASofa\AnubsAfASofa_6_0.hkx
+b -Tn AnubsAfASofa_7_0 ..\AnubsAdapted\AnubsAfASofa\AnubsAfASofa_7_0.hkx
+b -Tn AnubsAfASofa_8_0 ..\AnubsAdapted\AnubsAfASofa\AnubsAfASofa_8_0.hkx
+b -Tn AnubsAfBedFacefuck_1_1 ..\AnubsAdapted\AnubsAfBedFacefuck\AnubsAfBedFacefuck_1_1.hkx
+b -Tn AnubsAfBedFacefuck_2_1 ..\AnubsAdapted\AnubsAfBedFacefuck\AnubsAfBedFacefuck_2_1.hkx
+b -Tn AnubsAfBedFacefuck_3_1 ..\AnubsAdapted\AnubsAfBedFacefuck\AnubsAfBedFacefuck_3_1.hkx
+b -Tn AnubsAfBedFacefuck_4_1 ..\AnubsAdapted\AnubsAfBedFacefuck\AnubsAfBedFacefuck_4_1.hkx
+b -Tn AnubsAfBedFacefuck_5_1 ..\AnubsAdapted\AnubsAfBedFacefuck\AnubsAfBedFacefuck_5_1.hkx
+b -Tn AnubsAfBedFacefuck_1_0 ..\AnubsAdapted\AnubsAfBedFacefuck\AnubsAfBedFacefuck_1_0.hkx
+b -Tn AnubsAfBedFacefuck_2_0 ..\AnubsAdapted\AnubsAfBedFacefuck\AnubsAfBedFacefuck_2_0.hkx
+b -Tn AnubsAfBedFacefuck_3_0 ..\AnubsAdapted\AnubsAfBedFacefuck\AnubsAfBedFacefuck_3_0.hkx
+b -Tn AnubsAfBedFacefuck_4_0 ..\AnubsAdapted\AnubsAfBedFacefuck\AnubsAfBedFacefuck_4_0.hkx
+b -Tn AnubsAfBedFacefuck_5_0 ..\AnubsAdapted\AnubsAfBedFacefuck\AnubsAfBedFacefuck_5_0.hkx
+b -Tn AnubsAfBedP_1_1 ..\AnubsAdapted\AnubsAfBedP\AnubsAfBedP_1_1.hkx
+b -Tn AnubsAfBedP_2_1 ..\AnubsAdapted\AnubsAfBedP\AnubsAfBedP_2_1.hkx
+b -Tn AnubsAfBedP_3_1 ..\AnubsAdapted\AnubsAfBedP\AnubsAfBedP_3_1.hkx
+b -Tn AnubsAfBedP_4_1 ..\AnubsAdapted\AnubsAfBedP\AnubsAfBedP_4_1.hkx
+b -Tn AnubsAfBedP_5_1 ..\AnubsAdapted\AnubsAfBedP\AnubsAfBedP_5_1.hkx
+b -Tn AnubsAfBedP_6_1 ..\AnubsAdapted\AnubsAfBedP\AnubsAfBedP_6_1.hkx
+b -Tn AnubsAfBedP_7_1 ..\AnubsAdapted\AnubsAfBedP\AnubsAfBedP_7_1.hkx
+b -o AnubsAfBedP_1_0 ..\AnubsAdapted\AnubsAfBedP\AnubsAfBedP_1_0.hkx AOcoinpurse
+b -Tn AnubsAfBedP_2_0 ..\AnubsAdapted\AnubsAfBedP\AnubsAfBedP_2_0.hkx
+b -Tn AnubsAfBedP_3_0 ..\AnubsAdapted\AnubsAfBedP\AnubsAfBedP_3_0.hkx
+b -Tn AnubsAfBedP_4_0 ..\AnubsAdapted\AnubsAfBedP\AnubsAfBedP_4_0.hkx
+b -Tn AnubsAfBedP_5_0 ..\AnubsAdapted\AnubsAfBedP\AnubsAfBedP_5_0.hkx
+b -Tn AnubsAfBedP_6_0 ..\AnubsAdapted\AnubsAfBedP\AnubsAfBedP_6_0.hkx
+b -Tn AnubsAfBedP_7_0 ..\AnubsAdapted\AnubsAfBedP\AnubsAfBedP_7_0.hkx
+b -o AnubsAfBoundtable_1_1 ..\AnubsAdapted\AnubsAfBoundtable\AnubsAfBoundtable_1_1.hkx AOIronA AOIronB
+b -o AnubsAfBoundtable_2_1 ..\AnubsAdapted\AnubsAfBoundtable\AnubsAfBoundtable_2_1.hkx AOIronA AOIronB
+b -o AnubsAfBoundtable_3_1 ..\AnubsAdapted\AnubsAfBoundtable\AnubsAfBoundtable_3_1.hkx AOIronA AOIronB
+b -o AnubsAfBoundtable_4_1 ..\AnubsAdapted\AnubsAfBoundtable\AnubsAfBoundtable_4_1.hkx AOIronA AOIronB
+b -o AnubsAfBoundtable_1_0 ..\AnubsAdapted\AnubsAfBoundtable\AnubsAfBoundtable_1_0.hkx AOtable
+b -o AnubsAfBoundtable_2_0 ..\AnubsAdapted\AnubsAfBoundtable\AnubsAfBoundtable_2_0.hkx AOtable
+b -o AnubsAfBoundtable_3_0 ..\AnubsAdapted\AnubsAfBoundtable\AnubsAfBoundtable_3_0.hkx AOtable
+b -o AnubsAfBoundtable_4_0 ..\AnubsAdapted\AnubsAfBoundtable\AnubsAfBoundtable_4_0.hkx AOtable
+b -Tn AnubsAfCaged_1_1 ..\AnubsAdapted\AnubsAfCaged\AnubsAfCaged_1_1.hkx
+b -o AnubsAfCaged_10_1 ..\AnubsAdapted\AnubsAfCaged\AnubsAfCaged_10_1.hkx AnubKey2 BillyyLeak
+b -Tn AnubsAfCaged_2_1 ..\AnubsAdapted\AnubsAfCaged\AnubsAfCaged_2_1.hkx
+b -Tn AnubsAfCaged_3_1 ..\AnubsAdapted\AnubsAfCaged\AnubsAfCaged_3_1.hkx
+b -Tn AnubsAfCaged_4_1 ..\AnubsAdapted\AnubsAfCaged\AnubsAfCaged_4_1.hkx
+b -Tn AnubsAfCaged_5_1 ..\AnubsAdapted\AnubsAfCaged\AnubsAfCaged_5_1.hkx
+b -Tn AnubsAfCaged_6_1 ..\AnubsAdapted\AnubsAfCaged\AnubsAfCaged_6_1.hkx
+b -Tn AnubsAfCaged_7_1 ..\AnubsAdapted\AnubsAfCaged\AnubsAfCaged_7_1.hkx
+b -Tn AnubsAfCaged_8_1 ..\AnubsAdapted\AnubsAfCaged\AnubsAfCaged_8_1.hkx
+b -Tn AnubsAfCaged_9_1 ..\AnubsAdapted\AnubsAfCaged\AnubsAfCaged_9_1.hkx
+b -o AnubsAfCaged_1_0 ..\AnubsAdapted\AnubsAfCaged\AnubsAfCaged_1_0.hkx AnubKenel AnubKenelDoor1 AnubPadlock
+b -o AnubsAfCaged_10_0 ..\AnubsAdapted\AnubsAfCaged\AnubsAfCaged_10_0.hkx AnubKenel AnubKenelDoor1 AnubPadlock
+b -o AnubsAfCaged_2_0 ..\AnubsAdapted\AnubsAfCaged\AnubsAfCaged_2_0.hkx AnubKenel AnubKenelDoor1 AnubPadlock
+b -o AnubsAfCaged_3_0 ..\AnubsAdapted\AnubsAfCaged\AnubsAfCaged_3_0.hkx AnubKenel AnubKenelDoor1 AnubPadlock
+b -o AnubsAfCaged_4_0 ..\AnubsAdapted\AnubsAfCaged\AnubsAfCaged_4_0.hkx AnubKenel AnubKenelDoor1 AnubPadlock
+b -o AnubsAfCaged_5_0 ..\AnubsAdapted\AnubsAfCaged\AnubsAfCaged_5_0.hkx AnubKenel AnubKenelDoor1 AnubPadlock
+b -o AnubsAfCaged_6_0 ..\AnubsAdapted\AnubsAfCaged\AnubsAfCaged_6_0.hkx AnubKenel AnubKenelDoor1 AnubPadlockH AnubKey1
+b -o AnubsAfCaged_7_0 ..\AnubsAdapted\AnubsAfCaged\AnubsAfCaged_7_0.hkx AnubKenel AnubKenelDoor2
+b -o AnubsAfCaged_8_0 ..\AnubsAdapted\AnubsAfCaged\AnubsAfCaged_8_0.hkx AnubKenel AnubKenelDoor2
+b -o AnubsAfCaged_9_0 ..\AnubsAdapted\AnubsAfCaged\AnubsAfCaged_9_0.hkx AnubKenel AnubKenelDoor2
+b -Tn AnubsAfChairfemdom_1_1 ..\AnubsAdapted\AnubsAfChairfemdom\AnubsAfChairfemdom_1_1.hkx
+b -Tn AnubsAfChairfemdom_2_1 ..\AnubsAdapted\AnubsAfChairfemdom\AnubsAfChairfemdom_2_1.hkx
+b -Tn AnubsAfChairfemdom_3_1 ..\AnubsAdapted\AnubsAfChairfemdom\AnubsAfChairfemdom_3_1.hkx
+b -Tn AnubsAfChairfemdom_4_1 ..\AnubsAdapted\AnubsAfChairfemdom\AnubsAfChairfemdom_4_1.hkx
+b -Tn AnubsAfChairfemdom_5_1 ..\AnubsAdapted\AnubsAfChairfemdom\AnubsAfChairfemdom_5_1.hkx
+b -Tn AnubsAfChairfemdom_6_1 ..\AnubsAdapted\AnubsAfChairfemdom\AnubsAfChairfemdom_6_1.hkx
+b -Tn AnubsAfChairfemdom_7_1 ..\AnubsAdapted\AnubsAfChairfemdom\AnubsAfChairfemdom_7_1.hkx
+b -o AnubsAfChairfemdom_1_0 ..\AnubsAdapted\AnubsAfChairfemdom\AnubsAfChairfemdom_1_0.hkx AOcuffR2 AOcuffL2
+b -o AnubsAfChairfemdom_2_0 ..\AnubsAdapted\AnubsAfChairfemdom\AnubsAfChairfemdom_2_0.hkx AOcuffR2 AOcuffL2
+b -o AnubsAfChairfemdom_3_0 ..\AnubsAdapted\AnubsAfChairfemdom\AnubsAfChairfemdom_3_0.hkx AOcuffR2 AOcuffL2
+b -o AnubsAfChairfemdom_4_0 ..\AnubsAdapted\AnubsAfChairfemdom\AnubsAfChairfemdom_4_0.hkx AOcuffR2 AOcuffL2
+b -o AnubsAfChairfemdom_5_0 ..\AnubsAdapted\AnubsAfChairfemdom\AnubsAfChairfemdom_5_0.hkx AOcuffR2 AOcuffL2
+b -o AnubsAfChairfemdom_6_0 ..\AnubsAdapted\AnubsAfChairfemdom\AnubsAfChairfemdom_6_0.hkx AOcuffR2 AOcuffL2
+b -o AnubsAfChairfemdom_7_0 ..\AnubsAdapted\AnubsAfChairfemdom\AnubsAfChairfemdom_7_0.hkx AOcuffR2 AOcuffL2
+b -Tn AnubsAfChairDoggy_1_1 ..\AnubsAdapted\AnubsAfChairDoggy\AnubsAfChairDoggy_1_1.hkx
+b -Tn AnubsAfChairDoggy_2_1 ..\AnubsAdapted\AnubsAfChairDoggy\AnubsAfChairDoggy_2_1.hkx
+b -Tn AnubsAfChairDoggy_3_1 ..\AnubsAdapted\AnubsAfChairDoggy\AnubsAfChairDoggy_3_1.hkx
+b -Tn AnubsAfChairDoggy_4_1 ..\AnubsAdapted\AnubsAfChairDoggy\AnubsAfChairDoggy_4_1.hkx
+b -Tn AnubsAfChairDoggy_5_1 ..\AnubsAdapted\AnubsAfChairDoggy\AnubsAfChairDoggy_5_1.hkx
+b -Tn AnubsAfChairDoggy_6_1 ..\AnubsAdapted\AnubsAfChairDoggy\AnubsAfChairDoggy_6_1.hkx
+b -Tn AnubsAfChairDoggy_1_0 ..\AnubsAdapted\AnubsAfChairDoggy\AnubsAfChairDoggy_1_0.hkx
+b -Tn AnubsAfChairDoggy_2_0 ..\AnubsAdapted\AnubsAfChairDoggy\AnubsAfChairDoggy_2_0.hkx
+b -Tn AnubsAfChairDoggy_3_0 ..\AnubsAdapted\AnubsAfChairDoggy\AnubsAfChairDoggy_3_0.hkx
+b -Tn AnubsAfChairDoggy_4_0 ..\AnubsAdapted\AnubsAfChairDoggy\AnubsAfChairDoggy_4_0.hkx
+b -Tn AnubsAfChairDoggy_5_0 ..\AnubsAdapted\AnubsAfChairDoggy\AnubsAfChairDoggy_5_0.hkx
+b -Tn AnubsAfChairDoggy_6_0 ..\AnubsAdapted\AnubsAfChairDoggy\AnubsAfChairDoggy_6_0.hkx
+b -Tn AnubsAfChairHypno_1_1 ..\AnubsAdapted\AnubsAfChairHypno\AnubsAfChairHypno_1_1.hkx
+b -o AnubsAfChairHypno_2_1 ..\AnubsAdapted\AnubsAfChairHypno\AnubsAfChairHypno_2_1.hkx AOhead
+b -o AnubsAfChairHypno_3_1 ..\AnubsAdapted\AnubsAfChairHypno\AnubsAfChairHypno_3_1.hkx AOhead
+b -o AnubsAfChairHypno_4_1 ..\AnubsAdapted\AnubsAfChairHypno\AnubsAfChairHypno_4_1.hkx AOhead
+b -o AnubsAfChairHypno_5_1 ..\AnubsAdapted\AnubsAfChairHypno\AnubsAfChairHypno_5_1.hkx AOhead
+b -o AnubsAfChairHypno_6_1 ..\AnubsAdapted\AnubsAfChairHypno\AnubsAfChairHypno_6_1.hkx AOhead
+b -o AnubsAfChairHypno_7_1 ..\AnubsAdapted\AnubsAfChairHypno\AnubsAfChairHypno_7_1.hkx AOhead
+b -o AnubsAfChairHypno_1_0 ..\AnubsAdapted\AnubsAfChairHypno\AnubsAfChairHypno_1_0.hkx AnubAmulet
+b -Tn AnubsAfChairHypno_2_0 ..\AnubsAdapted\AnubsAfChairHypno\AnubsAfChairHypno_2_0.hkx
+b -Tn AnubsAfChairHypno_3_0 ..\AnubsAdapted\AnubsAfChairHypno\AnubsAfChairHypno_3_0.hkx
+b -Tn AnubsAfChairHypno_4_0 ..\AnubsAdapted\AnubsAfChairHypno\AnubsAfChairHypno_4_0.hkx
+b -Tn AnubsAfChairHypno_5_0 ..\AnubsAdapted\AnubsAfChairHypno\AnubsAfChairHypno_5_0.hkx
+b -Tn AnubsAfChairHypno_6_0 ..\AnubsAdapted\AnubsAfChairHypno\AnubsAfChairHypno_6_0.hkx
+b -Tn AnubsAfChairHypno_7_0 ..\AnubsAdapted\AnubsAfChairHypno\AnubsAfChairHypno_7_0.hkx
+b -o AnubsAfDrunk_1_1 ..\AnubsAdapted\AnubsAfDrunk\AnubsAfDrunk_1_1.hkx AnubTankardFullB AnubBarStoolA
+b -o AnubsAfDrunk_2_1 ..\AnubsAdapted\AnubsAfDrunk\AnubsAfDrunk_2_1.hkx AnubTankardFullB AnubBarStoolA
+b -o AnubsAfDrunk_3_1 ..\AnubsAdapted\AnubsAfDrunk\AnubsAfDrunk_3_1.hkx AnubTankardEmptyB AnubBarStoolA
+b -o AnubsAfDrunk_4_1 ..\AnubsAdapted\AnubsAfDrunk\AnubsAfDrunk_4_1.hkx AnubTankardEmptyB AnubBarStoolA
+b -o AnubsAfDrunk_5_1 ..\AnubsAdapted\AnubsAfDrunk\AnubsAfDrunk_5_1.hkx AnubTankardEmptyB AnubBarStoolA
+b -o AnubsAfDrunk_6_1 ..\AnubsAdapted\AnubsAfDrunk\AnubsAfDrunk_6_1.hkx AnubTankardEmptyB AnubBarStoolA
+b -o AnubsAfDrunk_7_1 ..\AnubsAdapted\AnubsAfDrunk\AnubsAfDrunk_7_1.hkx AnubTankardEmptyB AnubBarStoolA
+b -o AnubsAfDrunk_8_1 ..\AnubsAdapted\AnubsAfDrunk\AnubsAfDrunk_8_1.hkx AnubBarStoolA
+b -o AnubsAfDrunk_9_1 ..\AnubsAdapted\AnubsAfDrunk\AnubsAfDrunk_9_1.hkx AnubBarStoolA
+b -o AnubsAfDrunk_1_0 ..\AnubsAdapted\AnubsAfDrunk\AnubsAfDrunk_1_0.hkx AnubMeadB
+b -o AnubsAfDrunk_2_0 ..\AnubsAdapted\AnubsAfDrunk\AnubsAfDrunk_2_0.hkx AnubMeadB
+b -o AnubsAfDrunk_3_0 ..\AnubsAdapted\AnubsAfDrunk\AnubsAfDrunk_3_0.hkx AnubMeadB
+b -o AnubsAfDrunk_4_0 ..\AnubsAdapted\AnubsAfDrunk\AnubsAfDrunk_4_0.hkx AnubMeadB
+b -o AnubsAfDrunk_5_0 ..\AnubsAdapted\AnubsAfDrunk\AnubsAfDrunk_5_0.hkx AnubMeadB
+b -o AnubsAfDrunk_6_0 ..\AnubsAdapted\AnubsAfDrunk\AnubsAfDrunk_6_0.hkx AnubMeadB
+b -o AnubsAfDrunk_7_0 ..\AnubsAdapted\AnubsAfDrunk\AnubsAfDrunk_7_0.hkx AnubMeadB
+b -o AnubsAfDrunk_8_0 ..\AnubsAdapted\AnubsAfDrunk\AnubsAfDrunk_8_0.hkx AnubTankardEmptyA AnubMeadB
+b -o AnubsAfDrunk_9_0 ..\AnubsAdapted\AnubsAfDrunk\AnubsAfDrunk_9_0.hkx AnubTankardEmptyA AnubMeadB
+b -Tn AnubsAfIxChair_1_1 ..\AnubsAdapted\AnubsAfIxChair\AnubsAfIxChair_1_1.hkx
+b -Tn AnubsAfIxChair_2_1 ..\AnubsAdapted\AnubsAfIxChair\AnubsAfIxChair_2_1.hkx
+b -Tn AnubsAfIxChair_3_1 ..\AnubsAdapted\AnubsAfIxChair\AnubsAfIxChair_3_1.hkx
+b -Tn AnubsAfIxChair_4_1 ..\AnubsAdapted\AnubsAfIxChair\AnubsAfIxChair_4_1.hkx
+b -Tn AnubsAfIxChair_5_1 ..\AnubsAdapted\AnubsAfIxChair\AnubsAfIxChair_5_1.hkx
+b -Tn AnubsAfIxChair_6_1 ..\AnubsAdapted\AnubsAfIxChair\AnubsAfIxChair_6_1.hkx
+b -Tn AnubsAfIxChair_1_0 ..\AnubsAdapted\AnubsAfIxChair\AnubsAfIxChair_1_0.hkx
+b -Tn AnubsAfIxChair_2_0 ..\AnubsAdapted\AnubsAfIxChair\AnubsAfIxChair_2_0.hkx
+b -Tn AnubsAfIxChair_3_0 ..\AnubsAdapted\AnubsAfIxChair\AnubsAfIxChair_3_0.hkx
+b -Tn AnubsAfIxChair_4_0 ..\AnubsAdapted\AnubsAfIxChair\AnubsAfIxChair_4_0.hkx
+b -Tn AnubsAfIxChair_5_0 ..\AnubsAdapted\AnubsAfIxChair\AnubsAfIxChair_5_0.hkx
+b -Tn AnubsAfIxChair_6_0 ..\AnubsAdapted\AnubsAfIxChair\AnubsAfIxChair_6_0.hkx
+b -Tn AnubsAfMilkingMassage_1_1 ..\AnubsAdapted\AnubsAfMilkingMassage\AnubsAfMilkingMassage_1_1.hkx
+b -Tn AnubsAfMilkingMassage_2_1 ..\AnubsAdapted\AnubsAfMilkingMassage\AnubsAfMilkingMassage_2_1.hkx
+b -Tn AnubsAfMilkingMassage_3_1 ..\AnubsAdapted\AnubsAfMilkingMassage\AnubsAfMilkingMassage_3_1.hkx
+b -Tn AnubsAfMilkingMassage_4_1 ..\AnubsAdapted\AnubsAfMilkingMassage\AnubsAfMilkingMassage_4_1.hkx
+b -Tn AnubsAfMilkingMassage_5_1 ..\AnubsAdapted\AnubsAfMilkingMassage\AnubsAfMilkingMassage_5_1.hkx
+b -Tn AnubsAfMilkingMassage_6_1 ..\AnubsAdapted\AnubsAfMilkingMassage\AnubsAfMilkingMassage_6_1.hkx
+b -Tn AnubsAfMilkingMassage_7_1 ..\AnubsAdapted\AnubsAfMilkingMassage\AnubsAfMilkingMassage_7_1.hkx
+b -Tn AnubsAfMilkingMassage_8_1 ..\AnubsAdapted\AnubsAfMilkingMassage\AnubsAfMilkingMassage_8_1.hkx
+b -o AnubsAfMilkingMassage_1_0 ..\AnubsAdapted\AnubsAfMilkingMassage\AnubsAfMilkingMassage_1_0.hkx AnubMassageTable
+b -o AnubsAfMilkingMassage_2_0 ..\AnubsAdapted\AnubsAfMilkingMassage\AnubsAfMilkingMassage_2_0.hkx AnubMassageTable
+b -o AnubsAfMilkingMassage_3_0 ..\AnubsAdapted\AnubsAfMilkingMassage\AnubsAfMilkingMassage_3_0.hkx AnubMassageTable
+b -o AnubsAfMilkingMassage_4_0 ..\AnubsAdapted\AnubsAfMilkingMassage\AnubsAfMilkingMassage_4_0.hkx AnubMassageTable
+b -o AnubsAfMilkingMassage_5_0 ..\AnubsAdapted\AnubsAfMilkingMassage\AnubsAfMilkingMassage_5_0.hkx AnubMassageTable
+b -o AnubsAfMilkingMassage_6_0 ..\AnubsAdapted\AnubsAfMilkingMassage\AnubsAfMilkingMassage_6_0.hkx AnubMassageTable
+b -o AnubsAfMilkingMassage_7_0 ..\AnubsAdapted\AnubsAfMilkingMassage\AnubsAfMilkingMassage_7_0.hkx AnubMassageTable
+b -o AnubsAfMilkingMassage_8_0 ..\AnubsAdapted\AnubsAfMilkingMassage\AnubsAfMilkingMassage_8_0.hkx AnubMassageTable
+b -Tn AnubsAfTableFootjob_1_1 ..\AnubsAdapted\AnubsAfTableFootjob\AnubsAfTableFootjob_1_1.hkx
+b -Tn AnubsAfTableFootjob_2_1 ..\AnubsAdapted\AnubsAfTableFootjob\AnubsAfTableFootjob_2_1.hkx
+b -Tn AnubsAfTableFootjob_3_1 ..\AnubsAdapted\AnubsAfTableFootjob\AnubsAfTableFootjob_3_1.hkx
+b -Tn AnubsAfTableFootjob_4_1 ..\AnubsAdapted\AnubsAfTableFootjob\AnubsAfTableFootjob_4_1.hkx
+b -Tn AnubsAfTableFootjob_5_1 ..\AnubsAdapted\AnubsAfTableFootjob\AnubsAfTableFootjob_5_1.hkx
+b -Tn AnubsAfTableFootjob_6_1 ..\AnubsAdapted\AnubsAfTableFootjob\AnubsAfTableFootjob_6_1.hkx
+b -Tn AnubsAfTableFootjob_1_0 ..\AnubsAdapted\AnubsAfTableFootjob\AnubsAfTableFootjob_1_0.hkx
+b -Tn AnubsAfTableFootjob_2_0 ..\AnubsAdapted\AnubsAfTableFootjob\AnubsAfTableFootjob_2_0.hkx
+b -Tn AnubsAfTableFootjob_3_0 ..\AnubsAdapted\AnubsAfTableFootjob\AnubsAfTableFootjob_3_0.hkx
+b -Tn AnubsAfTableFootjob_4_0 ..\AnubsAdapted\AnubsAfTableFootjob\AnubsAfTableFootjob_4_0.hkx
+b -Tn AnubsAfTableFootjob_5_0 ..\AnubsAdapted\AnubsAfTableFootjob\AnubsAfTableFootjob_5_0.hkx
+b -Tn AnubsAfTableFootjob_6_0 ..\AnubsAdapted\AnubsAfTableFootjob\AnubsAfTableFootjob_6_0.hkx
+b -o AnubsAfThronechain_1_1 ..\AnubsAdapted\AnubsAfThronechain\AnubsAfThronechain_1_1.hkx Anubcollar
+b -o AnubsAfThronechain_2_1 ..\AnubsAdapted\AnubsAfThronechain\AnubsAfThronechain_2_1.hkx Anubcollar
+b -o AnubsAfThronechain_3_1 ..\AnubsAdapted\AnubsAfThronechain\AnubsAfThronechain_3_1.hkx Anubcollar
+b -o AnubsAfThronechain_4_1 ..\AnubsAdapted\AnubsAfThronechain\AnubsAfThronechain_4_1.hkx Anubcollar
+b -o AnubsAfThronechain_5_1 ..\AnubsAdapted\AnubsAfThronechain\AnubsAfThronechain_5_1.hkx Anubcollar
+b -o AnubsAfThronechain_6_1 ..\AnubsAdapted\AnubsAfThronechain\AnubsAfThronechain_6_1.hkx Anubcollar
+b -o AnubsAfThronechain_1_0 ..\AnubsAdapted\AnubsAfThronechain\AnubsAfThronechain_1_0.hkx Anubchain3 Anubchain4
+b -o AnubsAfThronechain_2_0 ..\AnubsAdapted\AnubsAfThronechain\AnubsAfThronechain_2_0.hkx Anubchain3 Anubchain4
+b -o AnubsAfThronechain_3_0 ..\AnubsAdapted\AnubsAfThronechain\AnubsAfThronechain_3_0.hkx Anubchain3 Anubchain4
+b -o AnubsAfThronechain_4_0 ..\AnubsAdapted\AnubsAfThronechain\AnubsAfThronechain_4_0.hkx Anubchain3 Anubchain4
+b -o AnubsAfThronechain_5_0 ..\AnubsAdapted\AnubsAfThronechain\AnubsAfThronechain_5_0.hkx Anubchain3 Anubchain4
+b -o AnubsAfThronechain_6_0 ..\AnubsAdapted\AnubsAfThronechain\AnubsAfThronechain_6_0.hkx Anubchain3 Anubchain4
+b -Tn AnubsAfThroneFemdom_1_1 ..\AnubsAdapted\AnubsAfThroneFemdom\AnubsAfThroneFemdom_1_1.hkx
+b -Tn AnubsAfThroneFemdom_2_1 ..\AnubsAdapted\AnubsAfThroneFemdom\AnubsAfThroneFemdom_2_1.hkx
+b -Tn AnubsAfThroneFemdom_3_1 ..\AnubsAdapted\AnubsAfThroneFemdom\AnubsAfThroneFemdom_3_1.hkx
+b -Tn AnubsAfThroneFemdom_4_1 ..\AnubsAdapted\AnubsAfThroneFemdom\AnubsAfThroneFemdom_4_1.hkx
+b -Tn AnubsAfThroneFemdom_5_1 ..\AnubsAdapted\AnubsAfThroneFemdom\AnubsAfThroneFemdom_5_1.hkx
+b -o AnubsAfThroneFemdom_1_0 ..\AnubsAdapted\AnubsAfThroneFemdom\AnubsAfThroneFemdom_1_0.hkx AOWristropeA AOWristropeB
+b -o AnubsAfThroneFemdom_2_0 ..\AnubsAdapted\AnubsAfThroneFemdom\AnubsAfThroneFemdom_2_0.hkx AOWristropeA AOWristropeB
+b -o AnubsAfThroneFemdom_3_0 ..\AnubsAdapted\AnubsAfThroneFemdom\AnubsAfThroneFemdom_3_0.hkx AOWristropeA AOWristropeB
+b -o AnubsAfThroneFemdom_4_0 ..\AnubsAdapted\AnubsAfThroneFemdom\AnubsAfThroneFemdom_4_0.hkx AOWristropeA AOWristropeB
+b -o AnubsAfThroneFemdom_5_0 ..\AnubsAdapted\AnubsAfThroneFemdom\AnubsAfThroneFemdom_5_0.hkx AOWristropeA AOWristropeB
+b -o AnubsAfAdultRbed2_1_1 ..\AnubsAdapted\AnubsAfAdultRbed2\AnubsAfAdultRbed2_1_1.hkx MMBEDPillowsOnly
+b -o AnubsAfAdultRbed2_2_1 ..\AnubsAdapted\AnubsAfAdultRbed2\AnubsAfAdultRbed2_2_1.hkx MMBEDPillowsOnly
+b -o AnubsAfAdultRbed2_3_1 ..\AnubsAdapted\AnubsAfAdultRbed2\AnubsAfAdultRbed2_3_1.hkx MMBEDPillowsOnly
+b -o AnubsAfAdultRbed2_4_1 ..\AnubsAdapted\AnubsAfAdultRbed2\AnubsAfAdultRbed2_4_1.hkx MMBEDPillowsOnly
+b -o AnubsAfAdultRbed2_5_1 ..\AnubsAdapted\AnubsAfAdultRbed2\AnubsAfAdultRbed2_5_1.hkx MMBEDPillowsOnly
+b -Tn AnubsAfAdultRbed2_1_2 ..\AnubsAdapted\AnubsAfAdultRbed2\AnubsAfAdultRbed2_1_2.hkx
+b -Tn AnubsAfAdultRbed2_2_2 ..\AnubsAdapted\AnubsAfAdultRbed2\AnubsAfAdultRbed2_2_2.hkx
+b -Tn AnubsAfAdultRbed2_3_2 ..\AnubsAdapted\AnubsAfAdultRbed2\AnubsAfAdultRbed2_3_2.hkx
+b -Tn AnubsAfAdultRbed2_4_2 ..\AnubsAdapted\AnubsAfAdultRbed2\AnubsAfAdultRbed2_4_2.hkx
+b -Tn AnubsAfAdultRbed2_5_2 ..\AnubsAdapted\AnubsAfAdultRbed2\AnubsAfAdultRbed2_5_2.hkx
+b -Tn AnubsAfAdultRbed2_1_0 ..\AnubsAdapted\AnubsAfAdultRbed2\AnubsAfAdultRbed2_1_0.hkx
+b -Tn AnubsAfAdultRbed2_2_0 ..\AnubsAdapted\AnubsAfAdultRbed2\AnubsAfAdultRbed2_2_0.hkx
+b -Tn AnubsAfAdultRbed2_3_0 ..\AnubsAdapted\AnubsAfAdultRbed2\AnubsAfAdultRbed2_3_0.hkx
+b -Tn AnubsAfAdultRbed2_4_0 ..\AnubsAdapted\AnubsAfAdultRbed2\AnubsAfAdultRbed2_4_0.hkx
+b -Tn AnubsAfAdultRbed2_5_0 ..\AnubsAdapted\AnubsAfAdultRbed2\AnubsAfAdultRbed2_5_0.hkx
+b -o AnubsAfChest_1_2 ..\AnubsAdapted\AnubsAfChest\AnubsAfChest_1_2.hkx AOChest
+b -o AnubsAfChest_2_2 ..\AnubsAdapted\AnubsAfChest\AnubsAfChest_2_2.hkx AOChest
+b -o AnubsAfChest_3_2 ..\AnubsAdapted\AnubsAfChest\AnubsAfChest_3_2.hkx AOChest
+b -o AnubsAfChest_4_2 ..\AnubsAdapted\AnubsAfChest\AnubsAfChest_4_2.hkx AOChest
+b -Tn AnubsAfChest_1_0 ..\AnubsAdapted\AnubsAfChest\AnubsAfChest_1_0.hkx
+b -Tn AnubsAfChest_2_0 ..\AnubsAdapted\AnubsAfChest\AnubsAfChest_2_0.hkx
+b -Tn AnubsAfChest_3_0 ..\AnubsAdapted\AnubsAfChest\AnubsAfChest_3_0.hkx
+b -Tn AnubsAfChest_4_0 ..\AnubsAdapted\AnubsAfChest\AnubsAfChest_4_0.hkx
+b -Tn AnubsAfChest_1_1 ..\AnubsAdapted\AnubsAfChest\AnubsAfChest_1_1.hkx
+b -Tn AnubsAfChest_2_1 ..\AnubsAdapted\AnubsAfChest\AnubsAfChest_2_1.hkx
+b -Tn AnubsAfChest_3_1 ..\AnubsAdapted\AnubsAfChest\AnubsAfChest_3_1.hkx
+b -Tn AnubsAfChest_4_1 ..\AnubsAdapted\AnubsAfChest\AnubsAfChest_4_1.hkx
+b -o AnubsAfFfmBed_1_1 ..\AnubsAdapted\AnubsAfFfmBed\AnubsAfFfmBed_1_1.hkx MMBEDPillowsOnly
+b -o AnubsAfFfmBed_2_1 ..\AnubsAdapted\AnubsAfFfmBed\AnubsAfFfmBed_2_1.hkx MMBEDPillowsOnly
+b -o AnubsAfFfmBed_3_1 ..\AnubsAdapted\AnubsAfFfmBed\AnubsAfFfmBed_3_1.hkx MMBEDPillowsOnly
+b -o AnubsAfFfmBed_4_1 ..\AnubsAdapted\AnubsAfFfmBed\AnubsAfFfmBed_4_1.hkx MMBEDPillowsOnly
+b -o AnubsAfFfmBed_5_1 ..\AnubsAdapted\AnubsAfFfmBed\AnubsAfFfmBed_5_1.hkx MMBEDPillowsOnly
+b -o AnubsAfFfmBed_6_1 ..\AnubsAdapted\AnubsAfFfmBed\AnubsAfFfmBed_6_1.hkx MMBEDPillowsOnly
+b -Tn AnubsAfFfmBed_1_2 ..\AnubsAdapted\AnubsAfFfmBed\AnubsAfFfmBed_1_2.hkx
+b -Tn AnubsAfFfmBed_2_2 ..\AnubsAdapted\AnubsAfFfmBed\AnubsAfFfmBed_2_2.hkx
+b -Tn AnubsAfFfmBed_3_2 ..\AnubsAdapted\AnubsAfFfmBed\AnubsAfFfmBed_3_2.hkx
+b -Tn AnubsAfFfmBed_4_2 ..\AnubsAdapted\AnubsAfFfmBed\AnubsAfFfmBed_4_2.hkx
+b -Tn AnubsAfFfmBed_5_2 ..\AnubsAdapted\AnubsAfFfmBed\AnubsAfFfmBed_5_2.hkx
+b -Tn AnubsAfFfmBed_6_2 ..\AnubsAdapted\AnubsAfFfmBed\AnubsAfFfmBed_6_2.hkx
+b -Tn AnubsAfFfmBed_1_0 ..\AnubsAdapted\AnubsAfFfmBed\AnubsAfFfmBed_1_0.hkx
+b -Tn AnubsAfFfmBed_2_0 ..\AnubsAdapted\AnubsAfFfmBed\AnubsAfFfmBed_2_0.hkx
+b -Tn AnubsAfFfmBed_3_0 ..\AnubsAdapted\AnubsAfFfmBed\AnubsAfFfmBed_3_0.hkx
+b -Tn AnubsAfFfmBed_4_0 ..\AnubsAdapted\AnubsAfFfmBed\AnubsAfFfmBed_4_0.hkx
+b -Tn AnubsAfFfmBed_5_0 ..\AnubsAdapted\AnubsAfFfmBed\AnubsAfFfmBed_5_0.hkx
+b -Tn AnubsAfFfmBed_6_0 ..\AnubsAdapted\AnubsAfFfmBed\AnubsAfFfmBed_6_0.hkx
+b -Tn AnubsAfFfmFemdom3_1_1 ..\AnubsAdapted\AnubsAfFfmFemdom3\AnubsAfFfmFemdom3_1_1.hkx
+b -Tn AnubsAfFfmFemdom3_2_1 ..\AnubsAdapted\AnubsAfFfmFemdom3\AnubsAfFfmFemdom3_2_1.hkx
+b -Tn AnubsAfFfmFemdom3_3_1 ..\AnubsAdapted\AnubsAfFfmFemdom3\AnubsAfFfmFemdom3_3_1.hkx
+b -Tn AnubsAfFfmFemdom3_4_1 ..\AnubsAdapted\AnubsAfFfmFemdom3\AnubsAfFfmFemdom3_4_1.hkx
+b -Tn AnubsAfFfmFemdom3_1_2 ..\AnubsAdapted\AnubsAfFfmFemdom3\AnubsAfFfmFemdom3_1_2.hkx
+b -Tn AnubsAfFfmFemdom3_2_2 ..\AnubsAdapted\AnubsAfFfmFemdom3\AnubsAfFfmFemdom3_2_2.hkx
+b -Tn AnubsAfFfmFemdom3_3_2 ..\AnubsAdapted\AnubsAfFfmFemdom3\AnubsAfFfmFemdom3_3_2.hkx
+b -Tn AnubsAfFfmFemdom3_4_2 ..\AnubsAdapted\AnubsAfFfmFemdom3\AnubsAfFfmFemdom3_4_2.hkx
+b -Tn AnubsAfFfmFemdom3_1_0 ..\AnubsAdapted\AnubsAfFfmFemdom3\AnubsAfFfmFemdom3_1_0.hkx
+b -Tn AnubsAfFfmFemdom3_2_0 ..\AnubsAdapted\AnubsAfFfmFemdom3\AnubsAfFfmFemdom3_2_0.hkx
+b -Tn AnubsAfFfmFemdom3_3_0 ..\AnubsAdapted\AnubsAfFfmFemdom3\AnubsAfFfmFemdom3_3_0.hkx
+b -Tn AnubsAfFfmFemdom3_4_0 ..\AnubsAdapted\AnubsAfFfmFemdom3\AnubsAfFfmFemdom3_4_0.hkx
+b -o AnubsAfFmmThrone_1_2 ..\AnubsAdapted\AnubsAfFmmThrone\AnubsAfFmmThrone_1_2.hkx throne2anub
+b -o AnubsAfFmmThrone_2_2 ..\AnubsAdapted\AnubsAfFmmThrone\AnubsAfFmmThrone_2_2.hkx throne2anub
+b -o AnubsAfFmmThrone_3_2 ..\AnubsAdapted\AnubsAfFmmThrone\AnubsAfFmmThrone_3_2.hkx throne2anub
+b -o AnubsAfFmmThrone_4_2 ..\AnubsAdapted\AnubsAfFmmThrone\AnubsAfFmmThrone_4_2.hkx throne2anub
+b -o AnubsAfFmmThrone_5_2 ..\AnubsAdapted\AnubsAfFmmThrone\AnubsAfFmmThrone_5_2.hkx throne2anub
+b -o AnubsAfFmmThrone_6_2 ..\AnubsAdapted\AnubsAfFmmThrone\AnubsAfFmmThrone_6_2.hkx throne2anub
+b -Tn AnubsAfFmmThrone_1_0 ..\AnubsAdapted\AnubsAfFmmThrone\AnubsAfFmmThrone_1_0.hkx
+b -Tn AnubsAfFmmThrone_2_0 ..\AnubsAdapted\AnubsAfFmmThrone\AnubsAfFmmThrone_2_0.hkx
+b -Tn AnubsAfFmmThrone_3_0 ..\AnubsAdapted\AnubsAfFmmThrone\AnubsAfFmmThrone_3_0.hkx
+b -Tn AnubsAfFmmThrone_4_0 ..\AnubsAdapted\AnubsAfFmmThrone\AnubsAfFmmThrone_4_0.hkx
+b -Tn AnubsAfFmmThrone_5_0 ..\AnubsAdapted\AnubsAfFmmThrone\AnubsAfFmmThrone_5_0.hkx
+b -Tn AnubsAfFmmThrone_6_0 ..\AnubsAdapted\AnubsAfFmmThrone\AnubsAfFmmThrone_6_0.hkx
+b -Tn AnubsAfFmmThrone_1_1 ..\AnubsAdapted\AnubsAfFmmThrone\AnubsAfFmmThrone_1_1.hkx
+b -Tn AnubsAfFmmThrone_2_1 ..\AnubsAdapted\AnubsAfFmmThrone\AnubsAfFmmThrone_2_1.hkx
+b -Tn AnubsAfFmmThrone_3_1 ..\AnubsAdapted\AnubsAfFmmThrone\AnubsAfFmmThrone_3_1.hkx
+b -Tn AnubsAfFmmThrone_4_1 ..\AnubsAdapted\AnubsAfFmmThrone\AnubsAfFmmThrone_4_1.hkx
+b -Tn AnubsAfFmmThrone_5_1 ..\AnubsAdapted\AnubsAfFmmThrone\AnubsAfFmmThrone_5_1.hkx
+b -Tn AnubsAfFmmThrone_6_1 ..\AnubsAdapted\AnubsAfFmmThrone\AnubsAfFmmThrone_6_1.hkx
+b -o AnubsAfTavernBench_1_2 ..\AnubsAdapted\AnubsAfTavernBench\AnubsAfTavernBench_1_2.hkx AnubTavernBench
+b -o AnubsAfTavernBench_2_2 ..\AnubsAdapted\AnubsAfTavernBench\AnubsAfTavernBench_2_2.hkx AnubTavernBench
+b -o AnubsAfTavernBench_3_2 ..\AnubsAdapted\AnubsAfTavernBench\AnubsAfTavernBench_3_2.hkx AnubTavernBench
+b -o AnubsAfTavernBench_4_2 ..\AnubsAdapted\AnubsAfTavernBench\AnubsAfTavernBench_4_2.hkx AnubTavernBench
+b -o AnubsAfTavernBench_5_2 ..\AnubsAdapted\AnubsAfTavernBench\AnubsAfTavernBench_5_2.hkx AnubTavernBench
+b -o AnubsAfTavernBench_6_2 ..\AnubsAdapted\AnubsAfTavernBench\AnubsAfTavernBench_6_2.hkx AnubTavernBench
+b -o AnubsAfTavernBench_7_2 ..\AnubsAdapted\AnubsAfTavernBench\AnubsAfTavernBench_7_2.hkx AnubTavernBench
+b -o AnubsAfTavernBench_8_2 ..\AnubsAdapted\AnubsAfTavernBench\AnubsAfTavernBench_8_2.hkx AnubTavernBench
+b -Tn AnubsAfTavernBench_1_0 ..\AnubsAdapted\AnubsAfTavernBench\AnubsAfTavernBench_1_0.hkx
+b -Tn AnubsAfTavernBench_2_0 ..\AnubsAdapted\AnubsAfTavernBench\AnubsAfTavernBench_2_0.hkx
+b -Tn AnubsAfTavernBench_3_0 ..\AnubsAdapted\AnubsAfTavernBench\AnubsAfTavernBench_3_0.hkx
+b -Tn AnubsAfTavernBench_4_0 ..\AnubsAdapted\AnubsAfTavernBench\AnubsAfTavernBench_4_0.hkx
+b -Tn AnubsAfTavernBench_5_0 ..\AnubsAdapted\AnubsAfTavernBench\AnubsAfTavernBench_5_0.hkx
+b -Tn AnubsAfTavernBench_6_0 ..\AnubsAdapted\AnubsAfTavernBench\AnubsAfTavernBench_6_0.hkx
+b -Tn AnubsAfTavernBench_7_0 ..\AnubsAdapted\AnubsAfTavernBench\AnubsAfTavernBench_7_0.hkx
+b -Tn AnubsAfTavernBench_8_0 ..\AnubsAdapted\AnubsAfTavernBench\AnubsAfTavernBench_8_0.hkx
+b -Tn AnubsAfTavernBench_1_1 ..\AnubsAdapted\AnubsAfTavernBench\AnubsAfTavernBench_1_1.hkx
+b -Tn AnubsAfTavernBench_2_1 ..\AnubsAdapted\AnubsAfTavernBench\AnubsAfTavernBench_2_1.hkx
+b -Tn AnubsAfTavernBench_3_1 ..\AnubsAdapted\AnubsAfTavernBench\AnubsAfTavernBench_3_1.hkx
+b -Tn AnubsAfTavernBench_4_1 ..\AnubsAdapted\AnubsAfTavernBench\AnubsAfTavernBench_4_1.hkx
+b -Tn AnubsAfTavernBench_5_1 ..\AnubsAdapted\AnubsAfTavernBench\AnubsAfTavernBench_5_1.hkx
+b -Tn AnubsAfTavernBench_6_1 ..\AnubsAdapted\AnubsAfTavernBench\AnubsAfTavernBench_6_1.hkx
+b -Tn AnubsAfTavernBench_7_1 ..\AnubsAdapted\AnubsAfTavernBench\AnubsAfTavernBench_7_1.hkx
+b -Tn AnubsAfTavernBench_8_1 ..\AnubsAdapted\AnubsAfTavernBench\AnubsAfTavernBench_8_1.hkx
+b -Tn AnubsAfTw_1_1 ..\AnubsAdapted\AnubsAfTw\AnubsAfTw_1_1.hkx
+b -Tn AnubsAfTw_2_1 ..\AnubsAdapted\AnubsAfTw\AnubsAfTw_2_1.hkx
+b -Tn AnubsAfTw_3_1 ..\AnubsAdapted\AnubsAfTw\AnubsAfTw_3_1.hkx
+b -Tn AnubsAfTw_4_1 ..\AnubsAdapted\AnubsAfTw\AnubsAfTw_4_1.hkx
+b -Tn AnubsAfTw_5_1 ..\AnubsAdapted\AnubsAfTw\AnubsAfTw_5_1.hkx
+b -Tn AnubsAfTw_6_1 ..\AnubsAdapted\AnubsAfTw\AnubsAfTw_6_1.hkx
+b -Tn AnubsAfTw_1_2 ..\AnubsAdapted\AnubsAfTw\AnubsAfTw_1_2.hkx
+b -Tn AnubsAfTw_2_2 ..\AnubsAdapted\AnubsAfTw\AnubsAfTw_2_2.hkx
+b -Tn AnubsAfTw_3_2 ..\AnubsAdapted\AnubsAfTw\AnubsAfTw_3_2.hkx
+b -Tn AnubsAfTw_4_2 ..\AnubsAdapted\AnubsAfTw\AnubsAfTw_4_2.hkx
+b -Tn AnubsAfTw_5_2 ..\AnubsAdapted\AnubsAfTw\AnubsAfTw_5_2.hkx
+b -Tn AnubsAfTw_6_2 ..\AnubsAdapted\AnubsAfTw\AnubsAfTw_6_2.hkx
+b -Tn AnubsAfTw_1_0 ..\AnubsAdapted\AnubsAfTw\AnubsAfTw_1_0.hkx
+b -Tn AnubsAfTw_2_0 ..\AnubsAdapted\AnubsAfTw\AnubsAfTw_2_0.hkx
+b -Tn AnubsAfTw_3_0 ..\AnubsAdapted\AnubsAfTw\AnubsAfTw_3_0.hkx
+b -Tn AnubsAfTw_4_0 ..\AnubsAdapted\AnubsAfTw\AnubsAfTw_4_0.hkx
+b -Tn AnubsAfTw_5_0 ..\AnubsAdapted\AnubsAfTw\AnubsAfTw_5_0.hkx
+b -Tn AnubsAfTw_6_0 ..\AnubsAdapted\AnubsAfTw\AnubsAfTw_6_0.hkx

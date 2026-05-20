@@ -1,0 +1,44 @@
+b -o AnubsBarrelMast_1_0 ..\AnubsSolo\AnubsBarrelMast\AnubsBarrelMast_1_0.hkx AnubBarrel
+b -o AnubsBarrelMast_2_0 ..\AnubsSolo\AnubsBarrelMast\AnubsBarrelMast_2_0.hkx AnubBarrel
+b -o AnubsBarrelMast_3_0 ..\AnubsSolo\AnubsBarrelMast\AnubsBarrelMast_3_0.hkx AnubBarrel
+b -o AnubsBarrelMast_4_0 ..\AnubsSolo\AnubsBarrelMast\AnubsBarrelMast_4_0.hkx AnubBarrel
+b -o AnubsBarrelMast_5_0 ..\AnubsSolo\AnubsBarrelMast\AnubsBarrelMast_5_0.hkx AnubBarrel anubsquirt
+b -o AnubsDildohorse_1_0 ..\AnubsSolo\AnubsDildohorse\AnubsDildohorse_1_0.hkx DildoHorse1
+b -o AnubsDildohorse_2_0 ..\AnubsSolo\AnubsDildohorse\AnubsDildohorse_2_0.hkx DildoHorse2
+b -o AnubsDildohorse_3_0 ..\AnubsSolo\AnubsDildohorse\AnubsDildohorse_3_0.hkx DildoHorse3
+b -o AnubsDildohorse_4_0 ..\AnubsSolo\AnubsDildohorse\AnubsDildohorse_4_0.hkx DildoHorse4
+b -o AnubsDildohorse_5_0 ..\AnubsSolo\AnubsDildohorse\AnubsDildohorse_5_0.hkx DildoHorse5
+b -o AnubsDildohorse_6_0 ..\AnubsSolo\AnubsDildohorse\AnubsDildohorse_6_0.hkx DildoHorse6 anubsquirt
+b -o AnubsDildo_1_0 ..\AnubsSolo\AnubsDildo\AnubsDildo_1_0.hkx AOmagickdildo1 AOmagickdildo2
+b -o AnubsDildo_2_0 ..\AnubsSolo\AnubsDildo\AnubsDildo_2_0.hkx AOmagickdildo1 AOmagickdildo2
+b -o AnubsDildo_3_0 ..\AnubsSolo\AnubsDildo\AnubsDildo_3_0.hkx AOmagickdildo1 AOmagickdildo2
+b -o AnubsDildo_4_0 ..\AnubsSolo\AnubsDildo\AnubsDildo_4_0.hkx AOmagickdildo1 AOmagickdildo2
+b -o AnubsDildo_5_0 ..\AnubsSolo\AnubsDildo\AnubsDildo_5_0.hkx AOmagickdildo1 AOmagickdildo2b
+b -o AnubsDildo_6_0 ..\AnubsSolo\AnubsDildo\AnubsDildo_6_0.hkx AOmagickdildo1b AOmagickdildo2b
+b -Tn AnubsFMast1_1_0 ..\AnubsSolo\AnubsFMast1\AnubsFMast1_1_0.hkx
+b -Tn AnubsFMast1_2_0 ..\AnubsSolo\AnubsFMast1\AnubsFMast1_2_0.hkx
+b -Tn AnubsFMast1_3_0 ..\AnubsSolo\AnubsFMast1\AnubsFMast1_3_0.hkx
+b -Tn AnubsFMast1_4_0 ..\AnubsSolo\AnubsFMast1\AnubsFMast1_4_0.hkx
+b -Tn AnubsFMast1_5_0 ..\AnubsSolo\AnubsFMast1\AnubsFMast1_5_0.hkx
+b -o AnubsFMast2_1_0 ..\AnubsSolo\AnubsFMast2\AnubsFMast2_1_0.hkx AnubHorseDildo1
+b -o AnubsFMast2_2_0 ..\AnubsSolo\AnubsFMast2\AnubsFMast2_2_0.hkx AnubHorseDildo2
+b -o AnubsFMast2_3_0 ..\AnubsSolo\AnubsFMast2\AnubsFMast2_3_0.hkx AnubHorseDildo3
+b -o AnubsFMast2_4_0 ..\AnubsSolo\AnubsFMast2\AnubsFMast2_4_0.hkx AnubHorseDildo4
+b -o AnubsFMast2_5_0 ..\AnubsSolo\AnubsFMast2\AnubsFMast2_5_0.hkx AnubHorseDildo5
+b -o AnubsGhshitter_1_0 ..\AnubsSolo\AnubsGhshitter\AnubsGhshitter_1_0.hkx JKHole1 Jkkibel1 Jkkibel2 Kutas1
+b -o AnubsGhshitter_2_0 ..\AnubsSolo\AnubsGhshitter\AnubsGhshitter_2_0.hkx JKHole1 Jkkibel1 Jkkibel2 Kutas1
+b -o AnubsGhshitter_3_0 ..\AnubsSolo\AnubsGhshitter\AnubsGhshitter_3_0.hkx JKHole1 Jkkibel1 Jkkibel2 Kutas1
+b -o AnubsGhshitter_4_0 ..\AnubsSolo\AnubsGhshitter\AnubsGhshitter_4_0.hkx JKHole1 Jkkibel1 Jkkibel2 Kutas1
+b -o AnubsGhshitter_5_0 ..\AnubsSolo\AnubsGhshitter\AnubsGhshitter_5_0.hkx JKHole1 Jkkibel1 Jkkibel2 Kutas1
+b -o AnubsGhshitter_6_0 ..\AnubsSolo\AnubsGhshitter\AnubsGhshitter_6_0.hkx JKHole1 Jkkibel1 Jkkibel2 Kutas1
+b -o AnubsGhshitter_7_0 ..\AnubsSolo\AnubsGhshitter\AnubsGhshitter_7_0.hkx JKHole1 Jkkibel1 Jkkibel2 Kutas1
+b -o AnubsGhshitter_8_0 ..\AnubsSolo\AnubsGhshitter\AnubsGhshitter_8_0.hkx JKHole1 Jkkibel1 Jkkibel2 Kutas1
+b -o AnubsGhshitter_9_0 ..\AnubsSolo\AnubsGhshitter\AnubsGhshitter_9_0.hkx JKHole1 Jkkibel1 Jkkibel2 Kutas1
+b -o AnubsJkshitter2_1_0 ..\AnubsSolo\AnubsJkshitter2\AnubsJkshitter2_1_0.hkx JKHoleS1 JkkibelS1 JkkibelS2 JkkibelS3 JKdick JKballs
+b -o AnubsJkshitter2_2_0 ..\AnubsSolo\AnubsJkshitter2\AnubsJkshitter2_2_0.hkx JKHoleS1 JkkibelS1 JkkibelS2 JkkibelS3 JKdick JKballs
+b -o AnubsJkshitter2_3_0 ..\AnubsSolo\AnubsJkshitter2\AnubsJkshitter2_3_0.hkx JKHoleS1 JkkibelS1 JkkibelS2 JkkibelS3 JKdick JKballs
+b -o AnubsJkshitter2_4_0 ..\AnubsSolo\AnubsJkshitter2\AnubsJkshitter2_4_0.hkx JKHoleS1 JkkibelS1 JkkibelS2 JkkibelS3 JKdick JKballs
+b -o AnubsJkshitter2_5_0 ..\AnubsSolo\AnubsJkshitter2\AnubsJkshitter2_5_0.hkx JKHoleS1 JkkibelS1 JkkibelS2 JkkibelS3 JKdick JKballs
+b -o AnubsJkshitter2_6_0 ..\AnubsSolo\AnubsJkshitter2\AnubsJkshitter2_6_0.hkx JKHoleS1 JkkibelS1 JkkibelS2 JkkibelS3 JKdick JKballs
+b -o AnubsJkshitter2_7_0 ..\AnubsSolo\AnubsJkshitter2\AnubsJkshitter2_7_0.hkx JKHoleS1 JkkibelS1 JkkibelS2 JkkibelS3 JKdick JKballs
+b -o AnubsJkshitter2_8_0 ..\AnubsSolo\AnubsJkshitter2\AnubsJkshitter2_8_0.hkx JKHoleS1 JkkibelS1 JkkibelS2 JkkibelS3 JKdick JKballs

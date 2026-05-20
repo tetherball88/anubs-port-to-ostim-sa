@@ -1,0 +1,46 @@
+{
+    "name": "Big Guy",
+    "modpack": "Anubs",
+    "length": 2.0,
+    "furniture": "wall",
+    "speeds": [
+        {
+            "animation": "OStimWall2PStandingLeaningMF"
+        }
+    ],
+    "navigations": [
+        {
+            "origin": "tt_fm_wall",
+            "description": "Big Guy",
+            "icon": "OStim/positional/princesscarry_mf",
+            "priority": 20
+        },
+        {
+            "destination": "tt_fm_wall",
+            "description": "Return",
+            "icon": "OStim/symbols/return",
+            "priority": -1000
+        }
+    ],
+    "tags": [
+        "idle"
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1.0,
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": true
+        },
+        {
+            "intendedSex": "female",
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": true
+        }
+    ],
+    "noRandomSelection": true
+}

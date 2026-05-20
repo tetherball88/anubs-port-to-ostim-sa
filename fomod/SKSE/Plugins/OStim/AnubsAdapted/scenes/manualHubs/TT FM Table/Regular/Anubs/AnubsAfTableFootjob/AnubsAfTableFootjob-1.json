@@ -1,0 +1,66 @@
+{
+    "name": "Anubs Round Table Footjob",
+    "modpack": "Anubs",
+    "length": 2,
+    "navigations": [
+        {
+            "origin": "tt_fm_table_regular_anubs",
+            "description": "Anubs Round Table Footjob",
+            "icon": "OStim/sexual/footjob_mf"
+        },
+        {
+            "destination": "AnubsAfTableFootjob-2",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "tt_fm_table_regular_anubs",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "AnubsAfTableFootjob_1"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "sitting"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "kissingfoot"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdingfoot"
+        }
+    ],
+    "tags": [
+        "romantic"
+    ],
+    "furniture": "table",
+    "offset": {
+        "r": 180,
+        "y": 18,
+        "z": 10
+    }
+}

@@ -1,0 +1,45 @@
+{
+    "name": "Anubs Milking Massage",
+    "modpack": "Anubs",
+    "length": 12,
+    "destination": "AnubsAfMilkingMassage-7",
+    "speeds": [
+        {
+            "animation": "AnubsAfMilkingMassage_8"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1,
+            "sosBend": -2,
+            "feetOnGround": false,
+            "tags": [
+                "lyingfront",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "sitting"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "deepthroat"
+        },
+        {
+            "actor": 1,
+            "target": 1,
+            "type": "holdingneck"
+        }
+    ],
+    "noRandomSelection": true,
+    "tags": []
+}

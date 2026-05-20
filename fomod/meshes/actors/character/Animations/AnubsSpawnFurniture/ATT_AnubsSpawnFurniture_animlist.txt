@@ -1,0 +1,491 @@
+b -o AnubsBgFfmRimjob_1_1 ..\AnubsSpawnFurniture\AnubsBgFfmRimjob\AnubsBgFfmRimjob_1_1.hkx AnubBarStoolA3
+b -o AnubsBgFfmRimjob_2_1 ..\AnubsSpawnFurniture\AnubsBgFfmRimjob\AnubsBgFfmRimjob_2_1.hkx AnubBarStoolA3
+b -o AnubsBgFfmRimjob_3_1 ..\AnubsSpawnFurniture\AnubsBgFfmRimjob\AnubsBgFfmRimjob_3_1.hkx AnubBarStoolA3
+b -o AnubsBgFfmRimjob_4_1 ..\AnubsSpawnFurniture\AnubsBgFfmRimjob\AnubsBgFfmRimjob_4_1.hkx AnubBarStoolA3
+b -o AnubsBgFfmRimjob_5_1 ..\AnubsSpawnFurniture\AnubsBgFfmRimjob\AnubsBgFfmRimjob_5_1.hkx AnubBarStoolA3
+b -o AnubsBgFfmRimjob_6_1 ..\AnubsSpawnFurniture\AnubsBgFfmRimjob\AnubsBgFfmRimjob_6_1.hkx AnubBarStoolA3
+b -Tn AnubsBgFfmRimjob_1_2 ..\AnubsSpawnFurniture\AnubsBgFfmRimjob\AnubsBgFfmRimjob_1_2.hkx
+b -Tn AnubsBgFfmRimjob_2_2 ..\AnubsSpawnFurniture\AnubsBgFfmRimjob\AnubsBgFfmRimjob_2_2.hkx
+b -Tn AnubsBgFfmRimjob_3_2 ..\AnubsSpawnFurniture\AnubsBgFfmRimjob\AnubsBgFfmRimjob_3_2.hkx
+b -Tn AnubsBgFfmRimjob_4_2 ..\AnubsSpawnFurniture\AnubsBgFfmRimjob\AnubsBgFfmRimjob_4_2.hkx
+b -Tn AnubsBgFfmRimjob_5_2 ..\AnubsSpawnFurniture\AnubsBgFfmRimjob\AnubsBgFfmRimjob_5_2.hkx
+b -Tn AnubsBgFfmRimjob_6_2 ..\AnubsSpawnFurniture\AnubsBgFfmRimjob\AnubsBgFfmRimjob_6_2.hkx
+b -Tn AnubsBgFfmRimjob_1_0 ..\AnubsSpawnFurniture\AnubsBgFfmRimjob\AnubsBgFfmRimjob_1_0.hkx
+b -Tn AnubsBgFfmRimjob_2_0 ..\AnubsSpawnFurniture\AnubsBgFfmRimjob\AnubsBgFfmRimjob_2_0.hkx
+b -Tn AnubsBgFfmRimjob_3_0 ..\AnubsSpawnFurniture\AnubsBgFfmRimjob\AnubsBgFfmRimjob_3_0.hkx
+b -Tn AnubsBgFfmRimjob_4_0 ..\AnubsSpawnFurniture\AnubsBgFfmRimjob\AnubsBgFfmRimjob_4_0.hkx
+b -Tn AnubsBgFfmRimjob_5_0 ..\AnubsSpawnFurniture\AnubsBgFfmRimjob\AnubsBgFfmRimjob_5_0.hkx
+b -Tn AnubsBgFfmRimjob_6_0 ..\AnubsSpawnFurniture\AnubsBgFfmRimjob\AnubsBgFfmRimjob_6_0.hkx
+b -o AnubsBigguyBallsuck_1_1 ..\AnubsSpawnFurniture\AnubsBigguyBallsuck\AnubsBigguyBallsuck_1_1.hkx AnubBed
+b -o AnubsBigguyBallsuck_2_1 ..\AnubsSpawnFurniture\AnubsBigguyBallsuck\AnubsBigguyBallsuck_2_1.hkx AnubBed
+b -o AnubsBigguyBallsuck_3_1 ..\AnubsSpawnFurniture\AnubsBigguyBallsuck\AnubsBigguyBallsuck_3_1.hkx AnubBed
+b -o AnubsBigguyBallsuck_4_1 ..\AnubsSpawnFurniture\AnubsBigguyBallsuck\AnubsBigguyBallsuck_4_1.hkx AnubBed
+b -o AnubsBigguyBallsuck_5_1 ..\AnubsSpawnFurniture\AnubsBigguyBallsuck\AnubsBigguyBallsuck_5_1.hkx AnubBed
+b -o AnubsBigguyBallsuck_6_1 ..\AnubsSpawnFurniture\AnubsBigguyBallsuck\AnubsBigguyBallsuck_6_1.hkx AnubBed
+b -Tn AnubsBigguyBallsuck_1_0 ..\AnubsSpawnFurniture\AnubsBigguyBallsuck\AnubsBigguyBallsuck_1_0.hkx
+b -Tn AnubsBigguyBallsuck_2_0 ..\AnubsSpawnFurniture\AnubsBigguyBallsuck\AnubsBigguyBallsuck_2_0.hkx
+b -Tn AnubsBigguyBallsuck_3_0 ..\AnubsSpawnFurniture\AnubsBigguyBallsuck\AnubsBigguyBallsuck_3_0.hkx
+b -Tn AnubsBigguyBallsuck_4_0 ..\AnubsSpawnFurniture\AnubsBigguyBallsuck\AnubsBigguyBallsuck_4_0.hkx
+b -Tn AnubsBigguyBallsuck_5_0 ..\AnubsSpawnFurniture\AnubsBigguyBallsuck\AnubsBigguyBallsuck_5_0.hkx
+b -Tn AnubsBigguyBallsuck_6_0 ..\AnubsSpawnFurniture\AnubsBigguyBallsuck\AnubsBigguyBallsuck_6_0.hkx
+b -o AnubsBigguySitting_1_1 ..\AnubsSpawnFurniture\AnubsBigguySitting\AnubsBigguySitting_1_1.hkx Anubnoblebench
+b -o AnubsBigguySitting_2_1 ..\AnubsSpawnFurniture\AnubsBigguySitting\AnubsBigguySitting_2_1.hkx Anubnoblebench
+b -o AnubsBigguySitting_3_1 ..\AnubsSpawnFurniture\AnubsBigguySitting\AnubsBigguySitting_3_1.hkx Anubnoblebench
+b -o AnubsBigguySitting_4_1 ..\AnubsSpawnFurniture\AnubsBigguySitting\AnubsBigguySitting_4_1.hkx Anubnoblebench
+b -o AnubsBigguySitting_5_1 ..\AnubsSpawnFurniture\AnubsBigguySitting\AnubsBigguySitting_5_1.hkx Anubnoblebench
+b -o AnubsBigguySitting_6_1 ..\AnubsSpawnFurniture\AnubsBigguySitting\AnubsBigguySitting_6_1.hkx Anubnoblebench
+b -o AnubsBigguySitting_7_1 ..\AnubsSpawnFurniture\AnubsBigguySitting\AnubsBigguySitting_7_1.hkx Anubnoblebench
+b -Tn AnubsBigguySitting_1_0 ..\AnubsSpawnFurniture\AnubsBigguySitting\AnubsBigguySitting_1_0.hkx
+b -Tn AnubsBigguySitting_2_0 ..\AnubsSpawnFurniture\AnubsBigguySitting\AnubsBigguySitting_2_0.hkx
+b -Tn AnubsBigguySitting_3_0 ..\AnubsSpawnFurniture\AnubsBigguySitting\AnubsBigguySitting_3_0.hkx
+b -Tn AnubsBigguySitting_4_0 ..\AnubsSpawnFurniture\AnubsBigguySitting\AnubsBigguySitting_4_0.hkx
+b -Tn AnubsBigguySitting_5_0 ..\AnubsSpawnFurniture\AnubsBigguySitting\AnubsBigguySitting_5_0.hkx
+b -Tn AnubsBigguySitting_6_0 ..\AnubsSpawnFurniture\AnubsBigguySitting\AnubsBigguySitting_6_0.hkx
+b -Tn AnubsBigguySitting_7_0 ..\AnubsSpawnFurniture\AnubsBigguySitting\AnubsBigguySitting_7_0.hkx
+b -o AnubsAdultBarTable_1_1 ..\AnubsSpawnFurniture\AnubsAdultBarTable\AnubsAdultBarTable_1_1.hkx AOtableround
+b -o AnubsAdultBarTable_2_1 ..\AnubsSpawnFurniture\AnubsAdultBarTable\AnubsAdultBarTable_2_1.hkx AOtableround
+b -o AnubsAdultBarTable_3_1 ..\AnubsSpawnFurniture\AnubsAdultBarTable\AnubsAdultBarTable_3_1.hkx AOtableround
+b -o AnubsAdultBarTable_4_1 ..\AnubsSpawnFurniture\AnubsAdultBarTable\AnubsAdultBarTable_4_1.hkx AOtableround
+b -o AnubsAdultBarTable_5_1 ..\AnubsSpawnFurniture\AnubsAdultBarTable\AnubsAdultBarTable_5_1.hkx AOtableround
+b -Tn AnubsAdultBarTable_1_0 ..\AnubsSpawnFurniture\AnubsAdultBarTable\AnubsAdultBarTable_1_0.hkx
+b -Tn AnubsAdultBarTable_2_0 ..\AnubsSpawnFurniture\AnubsAdultBarTable\AnubsAdultBarTable_2_0.hkx
+b -Tn AnubsAdultBarTable_3_0 ..\AnubsSpawnFurniture\AnubsAdultBarTable\AnubsAdultBarTable_3_0.hkx
+b -Tn AnubsAdultBarTable_4_0 ..\AnubsSpawnFurniture\AnubsAdultBarTable\AnubsAdultBarTable_4_0.hkx
+b -Tn AnubsAdultBarTable_5_0 ..\AnubsSpawnFurniture\AnubsAdultBarTable\AnubsAdultBarTable_5_0.hkx
+b -o AnubsAdultBath_1_1 ..\AnubsSpawnFurniture\AnubsAdultBath\AnubsAdultBath_1_1.hkx AOsmallstool AObucket AOrag
+b -o AnubsAdultBath_2_1 ..\AnubsSpawnFurniture\AnubsAdultBath\AnubsAdultBath_2_1.hkx AOsmallstool AObucket AOrag
+b -o AnubsAdultBath_3_1 ..\AnubsSpawnFurniture\AnubsAdultBath\AnubsAdultBath_3_1.hkx AOsmallstool AObucket aoragbend3
+b -o AnubsAdultBath_4_1 ..\AnubsSpawnFurniture\AnubsAdultBath\AnubsAdultBath_4_1.hkx AOsmallstool AObucket
+b -o AnubsAdultBath_5_1 ..\AnubsSpawnFurniture\AnubsAdultBath\AnubsAdultBath_5_1.hkx AOsmallstool AObucket aoragbend3
+b -o AnubsAdultBath_6_1 ..\AnubsSpawnFurniture\AnubsAdultBath\AnubsAdultBath_6_1.hkx AOsmallstool AObucket aoragbend2
+b -o AnubsAdultBath_7_1 ..\AnubsSpawnFurniture\AnubsAdultBath\AnubsAdultBath_7_1.hkx AOsmallstool AObucket
+b -o AnubsAdultBath_8_1 ..\AnubsSpawnFurniture\AnubsAdultBath\AnubsAdultBath_8_1.hkx AOsmallstool AObucket
+b -o AnubsAdultBath_9_1 ..\AnubsSpawnFurniture\AnubsAdultBath\AnubsAdultBath_9_1.hkx AOsmallstool AObucket
+b -Tn AnubsAdultBath_1_0 ..\AnubsSpawnFurniture\AnubsAdultBath\AnubsAdultBath_1_0.hkx
+b -Tn AnubsAdultBath_2_0 ..\AnubsSpawnFurniture\AnubsAdultBath\AnubsAdultBath_2_0.hkx
+b -Tn AnubsAdultBath_3_0 ..\AnubsSpawnFurniture\AnubsAdultBath\AnubsAdultBath_3_0.hkx
+b -Tn AnubsAdultBath_4_0 ..\AnubsSpawnFurniture\AnubsAdultBath\AnubsAdultBath_4_0.hkx
+b -Tn AnubsAdultBath_5_0 ..\AnubsSpawnFurniture\AnubsAdultBath\AnubsAdultBath_5_0.hkx
+b -Tn AnubsAdultBath_6_0 ..\AnubsSpawnFurniture\AnubsAdultBath\AnubsAdultBath_6_0.hkx
+b -Tn AnubsAdultBath_7_0 ..\AnubsSpawnFurniture\AnubsAdultBath\AnubsAdultBath_7_0.hkx
+b -Tn AnubsAdultBath_8_0 ..\AnubsSpawnFurniture\AnubsAdultBath\AnubsAdultBath_8_0.hkx
+b -Tn AnubsAdultBath_9_0 ..\AnubsSpawnFurniture\AnubsAdultBath\AnubsAdultBath_9_0.hkx
+b -o AnubsAdultBench2_1_1 ..\AnubsSpawnFurniture\AnubsAdultBench2\AnubsAdultBench2_1_1.hkx Anubbench2
+b -o AnubsAdultBench2_2_1 ..\AnubsSpawnFurniture\AnubsAdultBench2\AnubsAdultBench2_2_1.hkx Anubbench2
+b -o AnubsAdultBench2_3_1 ..\AnubsSpawnFurniture\AnubsAdultBench2\AnubsAdultBench2_3_1.hkx Anubbench2
+b -o AnubsAdultBench2_4_1 ..\AnubsSpawnFurniture\AnubsAdultBench2\AnubsAdultBench2_4_1.hkx Anubbench2
+b -o AnubsAdultBench2_5_1 ..\AnubsSpawnFurniture\AnubsAdultBench2\AnubsAdultBench2_5_1.hkx Anubbench2
+b -o AnubsAdultBench2_6_1 ..\AnubsSpawnFurniture\AnubsAdultBench2\AnubsAdultBench2_6_1.hkx Anubbench2
+b -o AnubsAdultBench2_7_1 ..\AnubsSpawnFurniture\AnubsAdultBench2\AnubsAdultBench2_7_1.hkx Anubbench2
+b -Tn AnubsAdultBench2_1_0 ..\AnubsSpawnFurniture\AnubsAdultBench2\AnubsAdultBench2_1_0.hkx
+b -Tn AnubsAdultBench2_2_0 ..\AnubsSpawnFurniture\AnubsAdultBench2\AnubsAdultBench2_2_0.hkx
+b -Tn AnubsAdultBench2_3_0 ..\AnubsSpawnFurniture\AnubsAdultBench2\AnubsAdultBench2_3_0.hkx
+b -Tn AnubsAdultBench2_4_0 ..\AnubsSpawnFurniture\AnubsAdultBench2\AnubsAdultBench2_4_0.hkx
+b -Tn AnubsAdultBench2_5_0 ..\AnubsSpawnFurniture\AnubsAdultBench2\AnubsAdultBench2_5_0.hkx
+b -Tn AnubsAdultBench2_6_0 ..\AnubsSpawnFurniture\AnubsAdultBench2\AnubsAdultBench2_6_0.hkx
+b -Tn AnubsAdultBench2_7_0 ..\AnubsSpawnFurniture\AnubsAdultBench2\AnubsAdultBench2_7_0.hkx
+b -o AnubsAdultBench_1_1 ..\AnubsSpawnFurniture\AnubsAdultBench\AnubsAdultBench_1_1.hkx AnubBench
+b -o AnubsAdultBench_2_1 ..\AnubsSpawnFurniture\AnubsAdultBench\AnubsAdultBench_2_1.hkx AnubBench
+b -o AnubsAdultBench_3_1 ..\AnubsSpawnFurniture\AnubsAdultBench\AnubsAdultBench_3_1.hkx AnubBench
+b -o AnubsAdultBench_4_1 ..\AnubsSpawnFurniture\AnubsAdultBench\AnubsAdultBench_4_1.hkx AnubBench
+b -o AnubsAdultBench_5_1 ..\AnubsSpawnFurniture\AnubsAdultBench\AnubsAdultBench_5_1.hkx AnubBench
+b -Tn AnubsAdultBench_1_0 ..\AnubsSpawnFurniture\AnubsAdultBench\AnubsAdultBench_1_0.hkx
+b -Tn AnubsAdultBench_2_0 ..\AnubsSpawnFurniture\AnubsAdultBench\AnubsAdultBench_2_0.hkx
+b -Tn AnubsAdultBench_3_0 ..\AnubsSpawnFurniture\AnubsAdultBench\AnubsAdultBench_3_0.hkx
+b -Tn AnubsAdultBench_4_0 ..\AnubsSpawnFurniture\AnubsAdultBench\AnubsAdultBench_4_0.hkx
+b -Tn AnubsAdultBench_5_0 ..\AnubsSpawnFurniture\AnubsAdultBench\AnubsAdultBench_5_0.hkx
+b -o AnubsAdultStool_1_1 ..\AnubsSpawnFurniture\AnubsAdultStool\AnubsAdultStool_1_1.hkx AnubBarStoolA3
+b -o AnubsAdultStool_2_1 ..\AnubsSpawnFurniture\AnubsAdultStool\AnubsAdultStool_2_1.hkx AnubBarStoolA3
+b -o AnubsAdultStool_3_1 ..\AnubsSpawnFurniture\AnubsAdultStool\AnubsAdultStool_3_1.hkx AnubBarStoolA3
+b -o AnubsAdultStool_4_1 ..\AnubsSpawnFurniture\AnubsAdultStool\AnubsAdultStool_4_1.hkx AnubBarStoolA3
+b -o AnubsAdultStool_5_1 ..\AnubsSpawnFurniture\AnubsAdultStool\AnubsAdultStool_5_1.hkx AnubBarStoolA3
+b -o AnubsAdultStool_6_1 ..\AnubsSpawnFurniture\AnubsAdultStool\AnubsAdultStool_6_1.hkx AnubBarStoolA3
+b -Tn AnubsAdultStool_1_0 ..\AnubsSpawnFurniture\AnubsAdultStool\AnubsAdultStool_1_0.hkx
+b -Tn AnubsAdultStool_2_0 ..\AnubsSpawnFurniture\AnubsAdultStool\AnubsAdultStool_2_0.hkx
+b -Tn AnubsAdultStool_3_0 ..\AnubsSpawnFurniture\AnubsAdultStool\AnubsAdultStool_3_0.hkx
+b -Tn AnubsAdultStool_4_0 ..\AnubsSpawnFurniture\AnubsAdultStool\AnubsAdultStool_4_0.hkx
+b -Tn AnubsAdultStool_5_0 ..\AnubsSpawnFurniture\AnubsAdultStool\AnubsAdultStool_5_0.hkx
+b -Tn AnubsAdultStool_6_0 ..\AnubsSpawnFurniture\AnubsAdultStool\AnubsAdultStool_6_0.hkx
+b -o AnubsArcanea_1_1 ..\AnubsSpawnFurniture\AnubsArcanea\AnubsArcanea_1_1.hkx AnubArcaneenchanter RuneSoulgemBIG RuneSoulgemSMALL
+b -o AnubsArcanea_2_1 ..\AnubsSpawnFurniture\AnubsArcanea\AnubsArcanea_2_1.hkx AnubArcaneenchanter RuneSoulgemBIG RuneSoulgemSMALL
+b -o AnubsArcanea_3_1 ..\AnubsSpawnFurniture\AnubsArcanea\AnubsArcanea_3_1.hkx AnubArcaneenchanter RuneSoulgemBIG RuneSoulgemSMALL
+b -o AnubsArcanea_4_1 ..\AnubsSpawnFurniture\AnubsArcanea\AnubsArcanea_4_1.hkx AnubArcaneenchanter RuneSoulgemBIG RuneSoulgemSMALL
+b -o AnubsArcanea_5_1 ..\AnubsSpawnFurniture\AnubsArcanea\AnubsArcanea_5_1.hkx AnubArcaneenchanter RuneSoulgemBIG RuneSoulgemSMALL
+b -o AnubsArcanea_6_1 ..\AnubsSpawnFurniture\AnubsArcanea\AnubsArcanea_6_1.hkx AnubArcaneenchanter RuneSoulgemBIG RuneSoulgemSMALL
+b -o AnubsArcanea_7_1 ..\AnubsSpawnFurniture\AnubsArcanea\AnubsArcanea_7_1.hkx AnubArcaneenchanter RuneSoulgemBIG RuneSoulgemSMALL
+b -o AnubsArcanea_8_1 ..\AnubsSpawnFurniture\AnubsArcanea\AnubsArcanea_8_1.hkx AnubArcaneenchanter RuneSoulgemBIG RuneSoulgemSMALL
+b -o AnubsArcanea_9_1 ..\AnubsSpawnFurniture\AnubsArcanea\AnubsArcanea_9_1.hkx AnubArcaneenchanter RuneSoulgemBIG RuneSoulgemSMALL
+b -o AnubsArcanea_1_0 ..\AnubsSpawnFurniture\AnubsArcanea\AnubsArcanea_1_0.hkx asssoulgem
+b -o AnubsArcanea_2_0 ..\AnubsSpawnFurniture\AnubsArcanea\AnubsArcanea_2_0.hkx asssoulgem
+b -o AnubsArcanea_3_0 ..\AnubsSpawnFurniture\AnubsArcanea\AnubsArcanea_3_0.hkx asssoulgem
+b -o AnubsArcanea_4_0 ..\AnubsSpawnFurniture\AnubsArcanea\AnubsArcanea_4_0.hkx asssoulgemG
+b -o AnubsArcanea_5_0 ..\AnubsSpawnFurniture\AnubsArcanea\AnubsArcanea_5_0.hkx asssoulgemG
+b -o AnubsArcanea_6_0 ..\AnubsSpawnFurniture\AnubsArcanea\AnubsArcanea_6_0.hkx asssoulgemG
+b -o AnubsArcanea_7_0 ..\AnubsSpawnFurniture\AnubsArcanea\AnubsArcanea_7_0.hkx asssoulgemG
+b -o AnubsArcanea_8_0 ..\AnubsSpawnFurniture\AnubsArcanea\AnubsArcanea_8_0.hkx asssoulgemG
+b -o AnubsArcanea_9_0 ..\AnubsSpawnFurniture\AnubsArcanea\AnubsArcanea_9_0.hkx asssoulgemG
+b -o AnubsABedsleep_1_1 ..\AnubsSpawnFurniture\AnubsABedsleep\AnubsABedsleep_1_1.hkx AnubBedA AnubPillow
+b -o AnubsABedsleep_2_1 ..\AnubsSpawnFurniture\AnubsABedsleep\AnubsABedsleep_2_1.hkx AnubBedA AnubPillow
+b -o AnubsABedsleep_3_1 ..\AnubsSpawnFurniture\AnubsABedsleep\AnubsABedsleep_3_1.hkx AnubBedA AnubPillow
+b -o AnubsABedsleep_4_1 ..\AnubsSpawnFurniture\AnubsABedsleep\AnubsABedsleep_4_1.hkx AnubBedA AnubPillow
+b -o AnubsABedsleep_5_1 ..\AnubsSpawnFurniture\AnubsABedsleep\AnubsABedsleep_5_1.hkx AnubBedA AnubPillow
+b -o AnubsABedsleep_6_1 ..\AnubsSpawnFurniture\AnubsABedsleep\AnubsABedsleep_6_1.hkx AnubBedA AnubPillow
+b -Tn AnubsABedsleep_1_0 ..\AnubsSpawnFurniture\AnubsABedsleep\AnubsABedsleep_1_0.hkx
+b -Tn AnubsABedsleep_2_0 ..\AnubsSpawnFurniture\AnubsABedsleep\AnubsABedsleep_2_0.hkx
+b -Tn AnubsABedsleep_3_0 ..\AnubsSpawnFurniture\AnubsABedsleep\AnubsABedsleep_3_0.hkx
+b -Tn AnubsABedsleep_4_0 ..\AnubsSpawnFurniture\AnubsABedsleep\AnubsABedsleep_4_0.hkx
+b -Tn AnubsABedsleep_5_0 ..\AnubsSpawnFurniture\AnubsABedsleep\AnubsABedsleep_5_0.hkx
+b -Tn AnubsABedsleep_6_0 ..\AnubsSpawnFurniture\AnubsABedsleep\AnubsABedsleep_6_0.hkx
+b -o AnubsAChairCg_1_1 ..\AnubsSpawnFurniture\AnubsAChairCg\AnubsAChairCg_1_1.hkx Anubbuttchair
+b -o AnubsAChairCg_2_1 ..\AnubsSpawnFurniture\AnubsAChairCg\AnubsAChairCg_2_1.hkx Anubbuttchair
+b -o AnubsAChairCg_3_1 ..\AnubsSpawnFurniture\AnubsAChairCg\AnubsAChairCg_3_1.hkx Anubbuttchair
+b -o AnubsAChairCg_4_1 ..\AnubsSpawnFurniture\AnubsAChairCg\AnubsAChairCg_4_1.hkx Anubbuttchair
+b -o AnubsAChairCg_5_1 ..\AnubsSpawnFurniture\AnubsAChairCg\AnubsAChairCg_5_1.hkx Anubbuttchair
+b -o AnubsAChairCg_6_1 ..\AnubsSpawnFurniture\AnubsAChairCg\AnubsAChairCg_6_1.hkx Anubbuttchair
+b -Tn AnubsAChairCg_1_0 ..\AnubsSpawnFurniture\AnubsAChairCg\AnubsAChairCg_1_0.hkx
+b -Tn AnubsAChairCg_2_0 ..\AnubsSpawnFurniture\AnubsAChairCg\AnubsAChairCg_2_0.hkx
+b -Tn AnubsAChairCg_3_0 ..\AnubsSpawnFurniture\AnubsAChairCg\AnubsAChairCg_3_0.hkx
+b -Tn AnubsAChairCg_4_0 ..\AnubsSpawnFurniture\AnubsAChairCg\AnubsAChairCg_4_0.hkx
+b -Tn AnubsAChairCg_5_0 ..\AnubsSpawnFurniture\AnubsAChairCg\AnubsAChairCg_5_0.hkx
+b -Tn AnubsAChairCg_6_0 ..\AnubsSpawnFurniture\AnubsAChairCg\AnubsAChairCg_6_0.hkx
+b -o AnubsARoundtable_1_1 ..\AnubsSpawnFurniture\AnubsARoundtable\AnubsARoundtable_1_1.hkx Anubroundtable
+b -o AnubsARoundtable_2_1 ..\AnubsSpawnFurniture\AnubsARoundtable\AnubsARoundtable_2_1.hkx Anubroundtable
+b -o AnubsARoundtable_3_1 ..\AnubsSpawnFurniture\AnubsARoundtable\AnubsARoundtable_3_1.hkx Anubroundtable
+b -o AnubsARoundtable_4_1 ..\AnubsSpawnFurniture\AnubsARoundtable\AnubsARoundtable_4_1.hkx Anubroundtable
+b -o AnubsARoundtable_5_1 ..\AnubsSpawnFurniture\AnubsARoundtable\AnubsARoundtable_5_1.hkx Anubroundtable
+b -Tn AnubsARoundtable_1_0 ..\AnubsSpawnFurniture\AnubsARoundtable\AnubsARoundtable_1_0.hkx
+b -Tn AnubsARoundtable_2_0 ..\AnubsSpawnFurniture\AnubsARoundtable\AnubsARoundtable_2_0.hkx
+b -Tn AnubsARoundtable_3_0 ..\AnubsSpawnFurniture\AnubsARoundtable\AnubsARoundtable_3_0.hkx
+b -Tn AnubsARoundtable_4_0 ..\AnubsSpawnFurniture\AnubsARoundtable\AnubsARoundtable_4_0.hkx
+b -Tn AnubsARoundtable_5_0 ..\AnubsSpawnFurniture\AnubsARoundtable\AnubsARoundtable_5_0.hkx
+b -o AnubsARoundtableMissionary_1_1 ..\AnubsSpawnFurniture\AnubsARoundtableMissionary\AnubsARoundtableMissionary_1_1.hkx Anubroundtable
+b -o AnubsARoundtableMissionary_2_1 ..\AnubsSpawnFurniture\AnubsARoundtableMissionary\AnubsARoundtableMissionary_2_1.hkx Anubroundtable
+b -o AnubsARoundtableMissionary_3_1 ..\AnubsSpawnFurniture\AnubsARoundtableMissionary\AnubsARoundtableMissionary_3_1.hkx Anubroundtable
+b -o AnubsARoundtableMissionary_4_1 ..\AnubsSpawnFurniture\AnubsARoundtableMissionary\AnubsARoundtableMissionary_4_1.hkx Anubroundtable
+b -o AnubsARoundtableMissionary_5_1 ..\AnubsSpawnFurniture\AnubsARoundtableMissionary\AnubsARoundtableMissionary_5_1.hkx Anubroundtable
+b -o AnubsARoundtableMissionary_6_1 ..\AnubsSpawnFurniture\AnubsARoundtableMissionary\AnubsARoundtableMissionary_6_1.hkx Anubroundtable
+b -Tn AnubsARoundtableMissionary_1_0 ..\AnubsSpawnFurniture\AnubsARoundtableMissionary\AnubsARoundtableMissionary_1_0.hkx
+b -Tn AnubsARoundtableMissionary_2_0 ..\AnubsSpawnFurniture\AnubsARoundtableMissionary\AnubsARoundtableMissionary_2_0.hkx
+b -Tn AnubsARoundtableMissionary_3_0 ..\AnubsSpawnFurniture\AnubsARoundtableMissionary\AnubsARoundtableMissionary_3_0.hkx
+b -Tn AnubsARoundtableMissionary_4_0 ..\AnubsSpawnFurniture\AnubsARoundtableMissionary\AnubsARoundtableMissionary_4_0.hkx
+b -Tn AnubsARoundtableMissionary_5_0 ..\AnubsSpawnFurniture\AnubsARoundtableMissionary\AnubsARoundtableMissionary_5_0.hkx
+b -Tn AnubsARoundtableMissionary_6_0 ..\AnubsSpawnFurniture\AnubsARoundtableMissionary\AnubsARoundtableMissionary_6_0.hkx
+b -o AnubsASide_1_1 ..\AnubsSpawnFurniture\AnubsASide\AnubsASide_1_1.hkx AnubbuttchairB
+b -o AnubsASide_2_1 ..\AnubsSpawnFurniture\AnubsASide\AnubsASide_2_1.hkx AnubbuttchairB
+b -o AnubsASide_3_1 ..\AnubsSpawnFurniture\AnubsASide\AnubsASide_3_1.hkx AnubbuttchairB
+b -o AnubsASide_4_1 ..\AnubsSpawnFurniture\AnubsASide\AnubsASide_4_1.hkx AnubbuttchairB
+b -o AnubsASide_5_1 ..\AnubsSpawnFurniture\AnubsASide\AnubsASide_5_1.hkx AnubbuttchairB
+b -o AnubsASide_6_1 ..\AnubsSpawnFurniture\AnubsASide\AnubsASide_6_1.hkx AnubbuttchairB
+b -o AnubsASide_7_1 ..\AnubsSpawnFurniture\AnubsASide\AnubsASide_7_1.hkx AnubbuttchairB
+b -Tn AnubsASide_1_0 ..\AnubsSpawnFurniture\AnubsASide\AnubsASide_1_0.hkx
+b -Tn AnubsASide_2_0 ..\AnubsSpawnFurniture\AnubsASide\AnubsASide_2_0.hkx
+b -Tn AnubsASide_3_0 ..\AnubsSpawnFurniture\AnubsASide\AnubsASide_3_0.hkx
+b -Tn AnubsASide_4_0 ..\AnubsSpawnFurniture\AnubsASide\AnubsASide_4_0.hkx
+b -Tn AnubsASide_5_0 ..\AnubsSpawnFurniture\AnubsASide\AnubsASide_5_0.hkx
+b -Tn AnubsASide_6_0 ..\AnubsSpawnFurniture\AnubsASide\AnubsASide_6_0.hkx
+b -Tn AnubsASide_7_0 ..\AnubsSpawnFurniture\AnubsASide\AnubsASide_7_0.hkx
+b -Tn AnubsASofa_1_1 ..\AnubsSpawnFurniture\AnubsASofa\AnubsASofa_1_1.hkx
+b -Tn AnubsASofa_2_1 ..\AnubsSpawnFurniture\AnubsASofa\AnubsASofa_2_1.hkx
+b -Tn AnubsASofa_3_1 ..\AnubsSpawnFurniture\AnubsASofa\AnubsASofa_3_1.hkx
+b -Tn AnubsASofa_4_1 ..\AnubsSpawnFurniture\AnubsASofa\AnubsASofa_4_1.hkx
+b -Tn AnubsASofa_5_1 ..\AnubsSpawnFurniture\AnubsASofa\AnubsASofa_5_1.hkx
+b -Tn AnubsASofa_6_1 ..\AnubsSpawnFurniture\AnubsASofa\AnubsASofa_6_1.hkx
+b -Tn AnubsASofa_7_1 ..\AnubsSpawnFurniture\AnubsASofa\AnubsASofa_7_1.hkx
+b -Tn AnubsASofa_8_1 ..\AnubsSpawnFurniture\AnubsASofa\AnubsASofa_8_1.hkx
+b -o AnubsASofa_1_0 ..\AnubsSpawnFurniture\AnubsASofa\AnubsASofa_1_0.hkx Anubsofa
+b -o AnubsASofa_2_0 ..\AnubsSpawnFurniture\AnubsASofa\AnubsASofa_2_0.hkx Anubsofa
+b -o AnubsASofa_3_0 ..\AnubsSpawnFurniture\AnubsASofa\AnubsASofa_3_0.hkx Anubsofa
+b -o AnubsASofa_4_0 ..\AnubsSpawnFurniture\AnubsASofa\AnubsASofa_4_0.hkx Anubsofa
+b -o AnubsASofa_5_0 ..\AnubsSpawnFurniture\AnubsASofa\AnubsASofa_5_0.hkx Anubsofa
+b -o AnubsASofa_6_0 ..\AnubsSpawnFurniture\AnubsASofa\AnubsASofa_6_0.hkx Anubsofa
+b -o AnubsASofa_7_0 ..\AnubsSpawnFurniture\AnubsASofa\AnubsASofa_7_0.hkx Anubsofa
+b -o AnubsASofa_8_0 ..\AnubsSpawnFurniture\AnubsASofa\AnubsASofa_8_0.hkx Anubsofa
+b -o AnubsBedFacefuck_1_1 ..\AnubsSpawnFurniture\AnubsBedFacefuck\AnubsBedFacefuck_1_1.hkx AnubBed
+b -o AnubsBedFacefuck_2_1 ..\AnubsSpawnFurniture\AnubsBedFacefuck\AnubsBedFacefuck_2_1.hkx AnubBed
+b -o AnubsBedFacefuck_3_1 ..\AnubsSpawnFurniture\AnubsBedFacefuck\AnubsBedFacefuck_3_1.hkx AnubBed
+b -o AnubsBedFacefuck_4_1 ..\AnubsSpawnFurniture\AnubsBedFacefuck\AnubsBedFacefuck_4_1.hkx AnubBed
+b -o AnubsBedFacefuck_5_1 ..\AnubsSpawnFurniture\AnubsBedFacefuck\AnubsBedFacefuck_5_1.hkx AnubBed
+b -Tn AnubsBedFacefuck_1_0 ..\AnubsSpawnFurniture\AnubsBedFacefuck\AnubsBedFacefuck_1_0.hkx
+b -Tn AnubsBedFacefuck_2_0 ..\AnubsSpawnFurniture\AnubsBedFacefuck\AnubsBedFacefuck_2_0.hkx
+b -Tn AnubsBedFacefuck_3_0 ..\AnubsSpawnFurniture\AnubsBedFacefuck\AnubsBedFacefuck_3_0.hkx
+b -Tn AnubsBedFacefuck_4_0 ..\AnubsSpawnFurniture\AnubsBedFacefuck\AnubsBedFacefuck_4_0.hkx
+b -Tn AnubsBedFacefuck_5_0 ..\AnubsSpawnFurniture\AnubsBedFacefuck\AnubsBedFacefuck_5_0.hkx
+b -o AnubsBedP_1_1 ..\AnubsSpawnFurniture\AnubsBedP\AnubsBedP_1_1.hkx MMBED
+b -o AnubsBedP_2_1 ..\AnubsSpawnFurniture\AnubsBedP\AnubsBedP_2_1.hkx MMBED
+b -o AnubsBedP_3_1 ..\AnubsSpawnFurniture\AnubsBedP\AnubsBedP_3_1.hkx MMBED
+b -o AnubsBedP_4_1 ..\AnubsSpawnFurniture\AnubsBedP\AnubsBedP_4_1.hkx MMBED
+b -o AnubsBedP_5_1 ..\AnubsSpawnFurniture\AnubsBedP\AnubsBedP_5_1.hkx MMBED
+b -o AnubsBedP_6_1 ..\AnubsSpawnFurniture\AnubsBedP\AnubsBedP_6_1.hkx MMBED
+b -o AnubsBedP_7_1 ..\AnubsSpawnFurniture\AnubsBedP\AnubsBedP_7_1.hkx MMBED
+b -o AnubsBedP_1_0 ..\AnubsSpawnFurniture\AnubsBedP\AnubsBedP_1_0.hkx AOcoinpurse
+b -Tn AnubsBedP_2_0 ..\AnubsSpawnFurniture\AnubsBedP\AnubsBedP_2_0.hkx
+b -Tn AnubsBedP_3_0 ..\AnubsSpawnFurniture\AnubsBedP\AnubsBedP_3_0.hkx
+b -Tn AnubsBedP_4_0 ..\AnubsSpawnFurniture\AnubsBedP\AnubsBedP_4_0.hkx
+b -Tn AnubsBedP_5_0 ..\AnubsSpawnFurniture\AnubsBedP\AnubsBedP_5_0.hkx
+b -Tn AnubsBedP_6_0 ..\AnubsSpawnFurniture\AnubsBedP\AnubsBedP_6_0.hkx
+b -Tn AnubsBedP_7_0 ..\AnubsSpawnFurniture\AnubsBedP\AnubsBedP_7_0.hkx
+b -o AnubsBoundtable_1_1 ..\AnubsSpawnFurniture\AnubsBoundtable\AnubsBoundtable_1_1.hkx AOIronA AOIronB
+b -o AnubsBoundtable_2_1 ..\AnubsSpawnFurniture\AnubsBoundtable\AnubsBoundtable_2_1.hkx AOIronA AOIronB
+b -o AnubsBoundtable_3_1 ..\AnubsSpawnFurniture\AnubsBoundtable\AnubsBoundtable_3_1.hkx AOIronA AOIronB
+b -o AnubsBoundtable_4_1 ..\AnubsSpawnFurniture\AnubsBoundtable\AnubsBoundtable_4_1.hkx AOIronA AOIronB
+b -o AnubsBoundtable_1_0 ..\AnubsSpawnFurniture\AnubsBoundtable\AnubsBoundtable_1_0.hkx AOtable
+b -o AnubsBoundtable_2_0 ..\AnubsSpawnFurniture\AnubsBoundtable\AnubsBoundtable_2_0.hkx AOtable
+b -o AnubsBoundtable_3_0 ..\AnubsSpawnFurniture\AnubsBoundtable\AnubsBoundtable_3_0.hkx AOtable
+b -o AnubsBoundtable_4_0 ..\AnubsSpawnFurniture\AnubsBoundtable\AnubsBoundtable_4_0.hkx AOtable
+b -Tn AnubsCaged_1_1 ..\AnubsSpawnFurniture\AnubsCaged\AnubsCaged_1_1.hkx
+b -o AnubsCaged_10_1 ..\AnubsSpawnFurniture\AnubsCaged\AnubsCaged_10_1.hkx AnubKey2 BillyyLeak
+b -Tn AnubsCaged_2_1 ..\AnubsSpawnFurniture\AnubsCaged\AnubsCaged_2_1.hkx
+b -Tn AnubsCaged_3_1 ..\AnubsSpawnFurniture\AnubsCaged\AnubsCaged_3_1.hkx
+b -Tn AnubsCaged_4_1 ..\AnubsSpawnFurniture\AnubsCaged\AnubsCaged_4_1.hkx
+b -Tn AnubsCaged_5_1 ..\AnubsSpawnFurniture\AnubsCaged\AnubsCaged_5_1.hkx
+b -Tn AnubsCaged_6_1 ..\AnubsSpawnFurniture\AnubsCaged\AnubsCaged_6_1.hkx
+b -Tn AnubsCaged_7_1 ..\AnubsSpawnFurniture\AnubsCaged\AnubsCaged_7_1.hkx
+b -Tn AnubsCaged_8_1 ..\AnubsSpawnFurniture\AnubsCaged\AnubsCaged_8_1.hkx
+b -Tn AnubsCaged_9_1 ..\AnubsSpawnFurniture\AnubsCaged\AnubsCaged_9_1.hkx
+b -o AnubsCaged_1_0 ..\AnubsSpawnFurniture\AnubsCaged\AnubsCaged_1_0.hkx AnubKenel AnubKenelDoor1 AnubPadlock
+b -o AnubsCaged_10_0 ..\AnubsSpawnFurniture\AnubsCaged\AnubsCaged_10_0.hkx AnubKenel AnubKenelDoor1 AnubPadlock
+b -o AnubsCaged_2_0 ..\AnubsSpawnFurniture\AnubsCaged\AnubsCaged_2_0.hkx AnubKenel AnubKenelDoor1 AnubPadlock
+b -o AnubsCaged_3_0 ..\AnubsSpawnFurniture\AnubsCaged\AnubsCaged_3_0.hkx AnubKenel AnubKenelDoor1 AnubPadlock
+b -o AnubsCaged_4_0 ..\AnubsSpawnFurniture\AnubsCaged\AnubsCaged_4_0.hkx AnubKenel AnubKenelDoor1 AnubPadlock
+b -o AnubsCaged_5_0 ..\AnubsSpawnFurniture\AnubsCaged\AnubsCaged_5_0.hkx AnubKenel AnubKenelDoor1 AnubPadlock
+b -o AnubsCaged_6_0 ..\AnubsSpawnFurniture\AnubsCaged\AnubsCaged_6_0.hkx AnubKenel AnubKenelDoor1 AnubPadlockH AnubKey1
+b -o AnubsCaged_7_0 ..\AnubsSpawnFurniture\AnubsCaged\AnubsCaged_7_0.hkx AnubKenel AnubKenelDoor2
+b -o AnubsCaged_8_0 ..\AnubsSpawnFurniture\AnubsCaged\AnubsCaged_8_0.hkx AnubKenel AnubKenelDoor2
+b -o AnubsCaged_9_0 ..\AnubsSpawnFurniture\AnubsCaged\AnubsCaged_9_0.hkx AnubKenel AnubKenelDoor2
+b -Tn AnubsChairfemdom_1_1 ..\AnubsSpawnFurniture\AnubsChairfemdom\AnubsChairfemdom_1_1.hkx
+b -Tn AnubsChairfemdom_2_1 ..\AnubsSpawnFurniture\AnubsChairfemdom\AnubsChairfemdom_2_1.hkx
+b -Tn AnubsChairfemdom_3_1 ..\AnubsSpawnFurniture\AnubsChairfemdom\AnubsChairfemdom_3_1.hkx
+b -Tn AnubsChairfemdom_4_1 ..\AnubsSpawnFurniture\AnubsChairfemdom\AnubsChairfemdom_4_1.hkx
+b -Tn AnubsChairfemdom_5_1 ..\AnubsSpawnFurniture\AnubsChairfemdom\AnubsChairfemdom_5_1.hkx
+b -Tn AnubsChairfemdom_6_1 ..\AnubsSpawnFurniture\AnubsChairfemdom\AnubsChairfemdom_6_1.hkx
+b -Tn AnubsChairfemdom_7_1 ..\AnubsSpawnFurniture\AnubsChairfemdom\AnubsChairfemdom_7_1.hkx
+b -o AnubsChairfemdom_1_0 ..\AnubsSpawnFurniture\AnubsChairfemdom\AnubsChairfemdom_1_0.hkx Anubchair AOcuffR2 AOcuffL2
+b -o AnubsChairfemdom_2_0 ..\AnubsSpawnFurniture\AnubsChairfemdom\AnubsChairfemdom_2_0.hkx Anubchair AOcuffR2 AOcuffL2
+b -o AnubsChairfemdom_3_0 ..\AnubsSpawnFurniture\AnubsChairfemdom\AnubsChairfemdom_3_0.hkx Anubchair AOcuffR2 AOcuffL2
+b -o AnubsChairfemdom_4_0 ..\AnubsSpawnFurniture\AnubsChairfemdom\AnubsChairfemdom_4_0.hkx Anubchair AOcuffR2 AOcuffL2
+b -o AnubsChairfemdom_5_0 ..\AnubsSpawnFurniture\AnubsChairfemdom\AnubsChairfemdom_5_0.hkx Anubchair AOcuffR2 AOcuffL2
+b -o AnubsChairfemdom_6_0 ..\AnubsSpawnFurniture\AnubsChairfemdom\AnubsChairfemdom_6_0.hkx Anubchair AOcuffR2 AOcuffL2
+b -o AnubsChairfemdom_7_0 ..\AnubsSpawnFurniture\AnubsChairfemdom\AnubsChairfemdom_7_0.hkx Anubchair AOcuffR2 AOcuffL2
+b -o AnubsChairDoggy_1_1 ..\AnubsSpawnFurniture\AnubsChairDoggy\AnubsChairDoggy_1_1.hkx Anubchairstatic
+b -o AnubsChairDoggy_2_1 ..\AnubsSpawnFurniture\AnubsChairDoggy\AnubsChairDoggy_2_1.hkx Anubchairstatic
+b -o AnubsChairDoggy_3_1 ..\AnubsSpawnFurniture\AnubsChairDoggy\AnubsChairDoggy_3_1.hkx Anubchairstatic
+b -o AnubsChairDoggy_4_1 ..\AnubsSpawnFurniture\AnubsChairDoggy\AnubsChairDoggy_4_1.hkx Anubchairstatic
+b -o AnubsChairDoggy_5_1 ..\AnubsSpawnFurniture\AnubsChairDoggy\AnubsChairDoggy_5_1.hkx Anubchairstatic
+b -o AnubsChairDoggy_6_1 ..\AnubsSpawnFurniture\AnubsChairDoggy\AnubsChairDoggy_6_1.hkx Anubchairstatic
+b -Tn AnubsChairDoggy_1_0 ..\AnubsSpawnFurniture\AnubsChairDoggy\AnubsChairDoggy_1_0.hkx
+b -Tn AnubsChairDoggy_2_0 ..\AnubsSpawnFurniture\AnubsChairDoggy\AnubsChairDoggy_2_0.hkx
+b -Tn AnubsChairDoggy_3_0 ..\AnubsSpawnFurniture\AnubsChairDoggy\AnubsChairDoggy_3_0.hkx
+b -Tn AnubsChairDoggy_4_0 ..\AnubsSpawnFurniture\AnubsChairDoggy\AnubsChairDoggy_4_0.hkx
+b -Tn AnubsChairDoggy_5_0 ..\AnubsSpawnFurniture\AnubsChairDoggy\AnubsChairDoggy_5_0.hkx
+b -Tn AnubsChairDoggy_6_0 ..\AnubsSpawnFurniture\AnubsChairDoggy\AnubsChairDoggy_6_0.hkx
+b -o AnubsChairHypno_1_1 ..\AnubsSpawnFurniture\AnubsChairHypno\AnubsChairHypno_1_1.hkx chairunder2
+b -o AnubsChairHypno_2_1 ..\AnubsSpawnFurniture\AnubsChairHypno\AnubsChairHypno_2_1.hkx chairunder2 AOhead
+b -o AnubsChairHypno_3_1 ..\AnubsSpawnFurniture\AnubsChairHypno\AnubsChairHypno_3_1.hkx chairunder2 AOhead
+b -o AnubsChairHypno_4_1 ..\AnubsSpawnFurniture\AnubsChairHypno\AnubsChairHypno_4_1.hkx chairunder2 AOhead
+b -o AnubsChairHypno_5_1 ..\AnubsSpawnFurniture\AnubsChairHypno\AnubsChairHypno_5_1.hkx chairunder2 AOhead
+b -o AnubsChairHypno_6_1 ..\AnubsSpawnFurniture\AnubsChairHypno\AnubsChairHypno_6_1.hkx chairunder2 AOhead
+b -o AnubsChairHypno_7_1 ..\AnubsSpawnFurniture\AnubsChairHypno\AnubsChairHypno_7_1.hkx chairunder2 AOhead
+b -o AnubsChairHypno_1_0 ..\AnubsSpawnFurniture\AnubsChairHypno\AnubsChairHypno_1_0.hkx AnubAmulet
+b -Tn AnubsChairHypno_2_0 ..\AnubsSpawnFurniture\AnubsChairHypno\AnubsChairHypno_2_0.hkx
+b -Tn AnubsChairHypno_3_0 ..\AnubsSpawnFurniture\AnubsChairHypno\AnubsChairHypno_3_0.hkx
+b -Tn AnubsChairHypno_4_0 ..\AnubsSpawnFurniture\AnubsChairHypno\AnubsChairHypno_4_0.hkx
+b -Tn AnubsChairHypno_5_0 ..\AnubsSpawnFurniture\AnubsChairHypno\AnubsChairHypno_5_0.hkx
+b -Tn AnubsChairHypno_6_0 ..\AnubsSpawnFurniture\AnubsChairHypno\AnubsChairHypno_6_0.hkx
+b -Tn AnubsChairHypno_7_0 ..\AnubsSpawnFurniture\AnubsChairHypno\AnubsChairHypno_7_0.hkx
+b -o AnubsDrunk_1_1 ..\AnubsSpawnFurniture\AnubsDrunk\AnubsDrunk_1_1.hkx AnubTankardFullB AnubBarStoolA
+b -o AnubsDrunk_2_1 ..\AnubsSpawnFurniture\AnubsDrunk\AnubsDrunk_2_1.hkx AnubTankardFullB AnubBarStoolA
+b -o AnubsDrunk_3_1 ..\AnubsSpawnFurniture\AnubsDrunk\AnubsDrunk_3_1.hkx AnubTankardEmptyB AnubBarStoolA
+b -o AnubsDrunk_4_1 ..\AnubsSpawnFurniture\AnubsDrunk\AnubsDrunk_4_1.hkx AnubTankardEmptyB AnubBarStoolA
+b -o AnubsDrunk_5_1 ..\AnubsSpawnFurniture\AnubsDrunk\AnubsDrunk_5_1.hkx AnubTankardEmptyB AnubBarStoolA
+b -o AnubsDrunk_6_1 ..\AnubsSpawnFurniture\AnubsDrunk\AnubsDrunk_6_1.hkx AnubTankardEmptyB AnubBarStoolA
+b -o AnubsDrunk_7_1 ..\AnubsSpawnFurniture\AnubsDrunk\AnubsDrunk_7_1.hkx AnubTankardEmptyB AnubBarStoolA
+b -o AnubsDrunk_8_1 ..\AnubsSpawnFurniture\AnubsDrunk\AnubsDrunk_8_1.hkx AnubBarStoolA
+b -o AnubsDrunk_9_1 ..\AnubsSpawnFurniture\AnubsDrunk\AnubsDrunk_9_1.hkx AnubBarStoolA
+b -o AnubsDrunk_1_0 ..\AnubsSpawnFurniture\AnubsDrunk\AnubsDrunk_1_0.hkx AnubMeadB
+b -o AnubsDrunk_2_0 ..\AnubsSpawnFurniture\AnubsDrunk\AnubsDrunk_2_0.hkx AnubMeadB
+b -o AnubsDrunk_3_0 ..\AnubsSpawnFurniture\AnubsDrunk\AnubsDrunk_3_0.hkx AnubMeadB
+b -o AnubsDrunk_4_0 ..\AnubsSpawnFurniture\AnubsDrunk\AnubsDrunk_4_0.hkx AnubMeadB
+b -o AnubsDrunk_5_0 ..\AnubsSpawnFurniture\AnubsDrunk\AnubsDrunk_5_0.hkx AnubMeadB
+b -o AnubsDrunk_6_0 ..\AnubsSpawnFurniture\AnubsDrunk\AnubsDrunk_6_0.hkx AnubMeadB
+b -o AnubsDrunk_7_0 ..\AnubsSpawnFurniture\AnubsDrunk\AnubsDrunk_7_0.hkx AnubMeadB
+b -o AnubsDrunk_8_0 ..\AnubsSpawnFurniture\AnubsDrunk\AnubsDrunk_8_0.hkx AnubTankardEmptyA AnubMeadB
+b -o AnubsDrunk_9_0 ..\AnubsSpawnFurniture\AnubsDrunk\AnubsDrunk_9_0.hkx AnubTankardEmptyA AnubMeadB
+b -o AnubsIxChair_1_1 ..\AnubsSpawnFurniture\AnubsIxChair\AnubsIxChair_1_1.hkx ixchair
+b -o AnubsIxChair_2_1 ..\AnubsSpawnFurniture\AnubsIxChair\AnubsIxChair_2_1.hkx ixchair
+b -o AnubsIxChair_3_1 ..\AnubsSpawnFurniture\AnubsIxChair\AnubsIxChair_3_1.hkx ixchair
+b -o AnubsIxChair_4_1 ..\AnubsSpawnFurniture\AnubsIxChair\AnubsIxChair_4_1.hkx ixchair
+b -o AnubsIxChair_5_1 ..\AnubsSpawnFurniture\AnubsIxChair\AnubsIxChair_5_1.hkx ixchair
+b -o AnubsIxChair_6_1 ..\AnubsSpawnFurniture\AnubsIxChair\AnubsIxChair_6_1.hkx ixchair
+b -Tn AnubsIxChair_1_0 ..\AnubsSpawnFurniture\AnubsIxChair\AnubsIxChair_1_0.hkx
+b -Tn AnubsIxChair_2_0 ..\AnubsSpawnFurniture\AnubsIxChair\AnubsIxChair_2_0.hkx
+b -Tn AnubsIxChair_3_0 ..\AnubsSpawnFurniture\AnubsIxChair\AnubsIxChair_3_0.hkx
+b -Tn AnubsIxChair_4_0 ..\AnubsSpawnFurniture\AnubsIxChair\AnubsIxChair_4_0.hkx
+b -Tn AnubsIxChair_5_0 ..\AnubsSpawnFurniture\AnubsIxChair\AnubsIxChair_5_0.hkx
+b -Tn AnubsIxChair_6_0 ..\AnubsSpawnFurniture\AnubsIxChair\AnubsIxChair_6_0.hkx
+b -Tn AnubsMilkingMassage_1_1 ..\AnubsSpawnFurniture\AnubsMilkingMassage\AnubsMilkingMassage_1_1.hkx
+b -Tn AnubsMilkingMassage_2_1 ..\AnubsSpawnFurniture\AnubsMilkingMassage\AnubsMilkingMassage_2_1.hkx
+b -Tn AnubsMilkingMassage_3_1 ..\AnubsSpawnFurniture\AnubsMilkingMassage\AnubsMilkingMassage_3_1.hkx
+b -Tn AnubsMilkingMassage_4_1 ..\AnubsSpawnFurniture\AnubsMilkingMassage\AnubsMilkingMassage_4_1.hkx
+b -Tn AnubsMilkingMassage_5_1 ..\AnubsSpawnFurniture\AnubsMilkingMassage\AnubsMilkingMassage_5_1.hkx
+b -Tn AnubsMilkingMassage_6_1 ..\AnubsSpawnFurniture\AnubsMilkingMassage\AnubsMilkingMassage_6_1.hkx
+b -Tn AnubsMilkingMassage_7_1 ..\AnubsSpawnFurniture\AnubsMilkingMassage\AnubsMilkingMassage_7_1.hkx
+b -Tn AnubsMilkingMassage_8_1 ..\AnubsSpawnFurniture\AnubsMilkingMassage\AnubsMilkingMassage_8_1.hkx
+b -o AnubsMilkingMassage_1_0 ..\AnubsSpawnFurniture\AnubsMilkingMassage\AnubsMilkingMassage_1_0.hkx AnubMassageTable
+b -o AnubsMilkingMassage_2_0 ..\AnubsSpawnFurniture\AnubsMilkingMassage\AnubsMilkingMassage_2_0.hkx AnubMassageTable
+b -o AnubsMilkingMassage_3_0 ..\AnubsSpawnFurniture\AnubsMilkingMassage\AnubsMilkingMassage_3_0.hkx AnubMassageTable
+b -o AnubsMilkingMassage_4_0 ..\AnubsSpawnFurniture\AnubsMilkingMassage\AnubsMilkingMassage_4_0.hkx AnubMassageTable
+b -o AnubsMilkingMassage_5_0 ..\AnubsSpawnFurniture\AnubsMilkingMassage\AnubsMilkingMassage_5_0.hkx AnubMassageTable
+b -o AnubsMilkingMassage_6_0 ..\AnubsSpawnFurniture\AnubsMilkingMassage\AnubsMilkingMassage_6_0.hkx AnubMassageTable
+b -o AnubsMilkingMassage_7_0 ..\AnubsSpawnFurniture\AnubsMilkingMassage\AnubsMilkingMassage_7_0.hkx AnubMassageTable
+b -o AnubsMilkingMassage_8_0 ..\AnubsSpawnFurniture\AnubsMilkingMassage\AnubsMilkingMassage_8_0.hkx AnubMassageTable
+b -o AnubsTableFootjob_1_1 ..\AnubsSpawnFurniture\AnubsTableFootjob\AnubsTableFootjob_1_1.hkx Anubroundtable
+b -o AnubsTableFootjob_2_1 ..\AnubsSpawnFurniture\AnubsTableFootjob\AnubsTableFootjob_2_1.hkx Anubroundtable
+b -o AnubsTableFootjob_3_1 ..\AnubsSpawnFurniture\AnubsTableFootjob\AnubsTableFootjob_3_1.hkx Anubroundtable
+b -o AnubsTableFootjob_4_1 ..\AnubsSpawnFurniture\AnubsTableFootjob\AnubsTableFootjob_4_1.hkx Anubroundtable
+b -o AnubsTableFootjob_5_1 ..\AnubsSpawnFurniture\AnubsTableFootjob\AnubsTableFootjob_5_1.hkx Anubroundtable
+b -o AnubsTableFootjob_6_1 ..\AnubsSpawnFurniture\AnubsTableFootjob\AnubsTableFootjob_6_1.hkx Anubroundtable
+b -Tn AnubsTableFootjob_1_0 ..\AnubsSpawnFurniture\AnubsTableFootjob\AnubsTableFootjob_1_0.hkx
+b -Tn AnubsTableFootjob_2_0 ..\AnubsSpawnFurniture\AnubsTableFootjob\AnubsTableFootjob_2_0.hkx
+b -Tn AnubsTableFootjob_3_0 ..\AnubsSpawnFurniture\AnubsTableFootjob\AnubsTableFootjob_3_0.hkx
+b -Tn AnubsTableFootjob_4_0 ..\AnubsSpawnFurniture\AnubsTableFootjob\AnubsTableFootjob_4_0.hkx
+b -Tn AnubsTableFootjob_5_0 ..\AnubsSpawnFurniture\AnubsTableFootjob\AnubsTableFootjob_5_0.hkx
+b -Tn AnubsTableFootjob_6_0 ..\AnubsSpawnFurniture\AnubsTableFootjob\AnubsTableFootjob_6_0.hkx
+b -o AnubsThronechain_1_1 ..\AnubsSpawnFurniture\AnubsThronechain\AnubsThronechain_1_1.hkx Anubcollar
+b -o AnubsThronechain_2_1 ..\AnubsSpawnFurniture\AnubsThronechain\AnubsThronechain_2_1.hkx Anubcollar
+b -o AnubsThronechain_3_1 ..\AnubsSpawnFurniture\AnubsThronechain\AnubsThronechain_3_1.hkx Anubcollar
+b -o AnubsThronechain_4_1 ..\AnubsSpawnFurniture\AnubsThronechain\AnubsThronechain_4_1.hkx Anubcollar
+b -o AnubsThronechain_5_1 ..\AnubsSpawnFurniture\AnubsThronechain\AnubsThronechain_5_1.hkx Anubcollar
+b -o AnubsThronechain_6_1 ..\AnubsSpawnFurniture\AnubsThronechain\AnubsThronechain_6_1.hkx Anubcollar
+b -o AnubsThronechain_1_0 ..\AnubsSpawnFurniture\AnubsThronechain\AnubsThronechain_1_0.hkx AnubThrone Anubchain3 Anubchain4
+b -o AnubsThronechain_2_0 ..\AnubsSpawnFurniture\AnubsThronechain\AnubsThronechain_2_0.hkx AnubThrone Anubchain3 Anubchain4
+b -o AnubsThronechain_3_0 ..\AnubsSpawnFurniture\AnubsThronechain\AnubsThronechain_3_0.hkx AnubThrone Anubchain3 Anubchain4
+b -o AnubsThronechain_4_0 ..\AnubsSpawnFurniture\AnubsThronechain\AnubsThronechain_4_0.hkx AnubThrone Anubchain3 Anubchain4
+b -o AnubsThronechain_5_0 ..\AnubsSpawnFurniture\AnubsThronechain\AnubsThronechain_5_0.hkx AnubThrone Anubchain3 Anubchain4
+b -o AnubsThronechain_6_0 ..\AnubsSpawnFurniture\AnubsThronechain\AnubsThronechain_6_0.hkx AnubThrone Anubchain3 Anubchain4
+b -o AnubsThroneFemdom_1_1 ..\AnubsSpawnFurniture\AnubsThroneFemdom\AnubsThroneFemdom_1_1.hkx AOThroneR
+b -o AnubsThroneFemdom_2_1 ..\AnubsSpawnFurniture\AnubsThroneFemdom\AnubsThroneFemdom_2_1.hkx AOThroneR
+b -o AnubsThroneFemdom_3_1 ..\AnubsSpawnFurniture\AnubsThroneFemdom\AnubsThroneFemdom_3_1.hkx AOThroneR
+b -o AnubsThroneFemdom_4_1 ..\AnubsSpawnFurniture\AnubsThroneFemdom\AnubsThroneFemdom_4_1.hkx AOThroneR
+b -o AnubsThroneFemdom_5_1 ..\AnubsSpawnFurniture\AnubsThroneFemdom\AnubsThroneFemdom_5_1.hkx AOThroneR
+b -o AnubsThroneFemdom_1_0 ..\AnubsSpawnFurniture\AnubsThroneFemdom\AnubsThroneFemdom_1_0.hkx AOWristropeA AOWristropeB
+b -o AnubsThroneFemdom_2_0 ..\AnubsSpawnFurniture\AnubsThroneFemdom\AnubsThroneFemdom_2_0.hkx AOWristropeA AOWristropeB
+b -o AnubsThroneFemdom_3_0 ..\AnubsSpawnFurniture\AnubsThroneFemdom\AnubsThroneFemdom_3_0.hkx AOWristropeA AOWristropeB
+b -o AnubsThroneFemdom_4_0 ..\AnubsSpawnFurniture\AnubsThroneFemdom\AnubsThroneFemdom_4_0.hkx AOWristropeA AOWristropeB
+b -o AnubsThroneFemdom_5_0 ..\AnubsSpawnFurniture\AnubsThroneFemdom\AnubsThroneFemdom_5_0.hkx AOWristropeA AOWristropeB
+b -o AnubsAdultRbed2_1_1 ..\AnubsSpawnFurniture\AnubsAdultRbed2\AnubsAdultRbed2_1_1.hkx MMBED2
+b -o AnubsAdultRbed2_2_1 ..\AnubsSpawnFurniture\AnubsAdultRbed2\AnubsAdultRbed2_2_1.hkx MMBED2
+b -o AnubsAdultRbed2_3_1 ..\AnubsSpawnFurniture\AnubsAdultRbed2\AnubsAdultRbed2_3_1.hkx MMBED2
+b -o AnubsAdultRbed2_4_1 ..\AnubsSpawnFurniture\AnubsAdultRbed2\AnubsAdultRbed2_4_1.hkx MMBED2
+b -o AnubsAdultRbed2_5_1 ..\AnubsSpawnFurniture\AnubsAdultRbed2\AnubsAdultRbed2_5_1.hkx MMBED2
+b -Tn AnubsAdultRbed2_1_2 ..\AnubsSpawnFurniture\AnubsAdultRbed2\AnubsAdultRbed2_1_2.hkx
+b -Tn AnubsAdultRbed2_2_2 ..\AnubsSpawnFurniture\AnubsAdultRbed2\AnubsAdultRbed2_2_2.hkx
+b -Tn AnubsAdultRbed2_3_2 ..\AnubsSpawnFurniture\AnubsAdultRbed2\AnubsAdultRbed2_3_2.hkx
+b -Tn AnubsAdultRbed2_4_2 ..\AnubsSpawnFurniture\AnubsAdultRbed2\AnubsAdultRbed2_4_2.hkx
+b -Tn AnubsAdultRbed2_5_2 ..\AnubsSpawnFurniture\AnubsAdultRbed2\AnubsAdultRbed2_5_2.hkx
+b -Tn AnubsAdultRbed2_1_0 ..\AnubsSpawnFurniture\AnubsAdultRbed2\AnubsAdultRbed2_1_0.hkx
+b -Tn AnubsAdultRbed2_2_0 ..\AnubsSpawnFurniture\AnubsAdultRbed2\AnubsAdultRbed2_2_0.hkx
+b -Tn AnubsAdultRbed2_3_0 ..\AnubsSpawnFurniture\AnubsAdultRbed2\AnubsAdultRbed2_3_0.hkx
+b -Tn AnubsAdultRbed2_4_0 ..\AnubsSpawnFurniture\AnubsAdultRbed2\AnubsAdultRbed2_4_0.hkx
+b -Tn AnubsAdultRbed2_5_0 ..\AnubsSpawnFurniture\AnubsAdultRbed2\AnubsAdultRbed2_5_0.hkx
+b -o AnubsChest_1_2 ..\AnubsSpawnFurniture\AnubsChest\AnubsChest_1_2.hkx AOChest
+b -o AnubsChest_2_2 ..\AnubsSpawnFurniture\AnubsChest\AnubsChest_2_2.hkx AOChest
+b -o AnubsChest_3_2 ..\AnubsSpawnFurniture\AnubsChest\AnubsChest_3_2.hkx AOChest
+b -o AnubsChest_4_2 ..\AnubsSpawnFurniture\AnubsChest\AnubsChest_4_2.hkx AOChest
+b -Tn AnubsChest_1_0 ..\AnubsSpawnFurniture\AnubsChest\AnubsChest_1_0.hkx
+b -Tn AnubsChest_2_0 ..\AnubsSpawnFurniture\AnubsChest\AnubsChest_2_0.hkx
+b -Tn AnubsChest_3_0 ..\AnubsSpawnFurniture\AnubsChest\AnubsChest_3_0.hkx
+b -Tn AnubsChest_4_0 ..\AnubsSpawnFurniture\AnubsChest\AnubsChest_4_0.hkx
+b -Tn AnubsChest_1_1 ..\AnubsSpawnFurniture\AnubsChest\AnubsChest_1_1.hkx
+b -Tn AnubsChest_2_1 ..\AnubsSpawnFurniture\AnubsChest\AnubsChest_2_1.hkx
+b -Tn AnubsChest_3_1 ..\AnubsSpawnFurniture\AnubsChest\AnubsChest_3_1.hkx
+b -Tn AnubsChest_4_1 ..\AnubsSpawnFurniture\AnubsChest\AnubsChest_4_1.hkx
+b -o AnubsFfmBed_1_1 ..\AnubsSpawnFurniture\AnubsFfmBed\AnubsFfmBed_1_1.hkx MMBED
+b -o AnubsFfmBed_2_1 ..\AnubsSpawnFurniture\AnubsFfmBed\AnubsFfmBed_2_1.hkx MMBED
+b -o AnubsFfmBed_3_1 ..\AnubsSpawnFurniture\AnubsFfmBed\AnubsFfmBed_3_1.hkx MMBED
+b -o AnubsFfmBed_4_1 ..\AnubsSpawnFurniture\AnubsFfmBed\AnubsFfmBed_4_1.hkx MMBED
+b -o AnubsFfmBed_5_1 ..\AnubsSpawnFurniture\AnubsFfmBed\AnubsFfmBed_5_1.hkx MMBED
+b -o AnubsFfmBed_6_1 ..\AnubsSpawnFurniture\AnubsFfmBed\AnubsFfmBed_6_1.hkx MMBED
+b -Tn AnubsFfmBed_1_2 ..\AnubsSpawnFurniture\AnubsFfmBed\AnubsFfmBed_1_2.hkx
+b -Tn AnubsFfmBed_2_2 ..\AnubsSpawnFurniture\AnubsFfmBed\AnubsFfmBed_2_2.hkx
+b -Tn AnubsFfmBed_3_2 ..\AnubsSpawnFurniture\AnubsFfmBed\AnubsFfmBed_3_2.hkx
+b -Tn AnubsFfmBed_4_2 ..\AnubsSpawnFurniture\AnubsFfmBed\AnubsFfmBed_4_2.hkx
+b -Tn AnubsFfmBed_5_2 ..\AnubsSpawnFurniture\AnubsFfmBed\AnubsFfmBed_5_2.hkx
+b -Tn AnubsFfmBed_6_2 ..\AnubsSpawnFurniture\AnubsFfmBed\AnubsFfmBed_6_2.hkx
+b -Tn AnubsFfmBed_1_0 ..\AnubsSpawnFurniture\AnubsFfmBed\AnubsFfmBed_1_0.hkx
+b -Tn AnubsFfmBed_2_0 ..\AnubsSpawnFurniture\AnubsFfmBed\AnubsFfmBed_2_0.hkx
+b -Tn AnubsFfmBed_3_0 ..\AnubsSpawnFurniture\AnubsFfmBed\AnubsFfmBed_3_0.hkx
+b -Tn AnubsFfmBed_4_0 ..\AnubsSpawnFurniture\AnubsFfmBed\AnubsFfmBed_4_0.hkx
+b -Tn AnubsFfmBed_5_0 ..\AnubsSpawnFurniture\AnubsFfmBed\AnubsFfmBed_5_0.hkx
+b -Tn AnubsFfmBed_6_0 ..\AnubsSpawnFurniture\AnubsFfmBed\AnubsFfmBed_6_0.hkx
+b -Tn AnubsFfmFemdom3_1_1 ..\AnubsSpawnFurniture\AnubsFfmFemdom3\AnubsFfmFemdom3_1_1.hkx
+b -Tn AnubsFfmFemdom3_2_1 ..\AnubsSpawnFurniture\AnubsFfmFemdom3\AnubsFfmFemdom3_2_1.hkx
+b -Tn AnubsFfmFemdom3_3_1 ..\AnubsSpawnFurniture\AnubsFfmFemdom3\AnubsFfmFemdom3_3_1.hkx
+b -Tn AnubsFfmFemdom3_4_1 ..\AnubsSpawnFurniture\AnubsFfmFemdom3\AnubsFfmFemdom3_4_1.hkx
+b -Tn AnubsFfmFemdom3_1_2 ..\AnubsSpawnFurniture\AnubsFfmFemdom3\AnubsFfmFemdom3_1_2.hkx
+b -Tn AnubsFfmFemdom3_2_2 ..\AnubsSpawnFurniture\AnubsFfmFemdom3\AnubsFfmFemdom3_2_2.hkx
+b -Tn AnubsFfmFemdom3_3_2 ..\AnubsSpawnFurniture\AnubsFfmFemdom3\AnubsFfmFemdom3_3_2.hkx
+b -Tn AnubsFfmFemdom3_4_2 ..\AnubsSpawnFurniture\AnubsFfmFemdom3\AnubsFfmFemdom3_4_2.hkx
+b -o AnubsFfmFemdom3_1_0 ..\AnubsSpawnFurniture\AnubsFfmFemdom3\AnubsFfmFemdom3_1_0.hkx AOcuffL2 AOcuffR2 AOchair4
+b -o AnubsFfmFemdom3_2_0 ..\AnubsSpawnFurniture\AnubsFfmFemdom3\AnubsFfmFemdom3_2_0.hkx AOcuffL2 AOcuffR2 AOchair4
+b -o AnubsFfmFemdom3_3_0 ..\AnubsSpawnFurniture\AnubsFfmFemdom3\AnubsFfmFemdom3_3_0.hkx AOcuffL2 AOcuffR2 AOchair4
+b -o AnubsFfmFemdom3_4_0 ..\AnubsSpawnFurniture\AnubsFfmFemdom3\AnubsFfmFemdom3_4_0.hkx AOcuffL2 AOcuffR2 AOchair4
+b -o AnubsFmmThrone_1_2 ..\AnubsSpawnFurniture\AnubsFmmThrone\AnubsFmmThrone_1_2.hkx throne2anub
+b -o AnubsFmmThrone_2_2 ..\AnubsSpawnFurniture\AnubsFmmThrone\AnubsFmmThrone_2_2.hkx throne2anub
+b -o AnubsFmmThrone_3_2 ..\AnubsSpawnFurniture\AnubsFmmThrone\AnubsFmmThrone_3_2.hkx throne2anub
+b -o AnubsFmmThrone_4_2 ..\AnubsSpawnFurniture\AnubsFmmThrone\AnubsFmmThrone_4_2.hkx throne2anub
+b -o AnubsFmmThrone_5_2 ..\AnubsSpawnFurniture\AnubsFmmThrone\AnubsFmmThrone_5_2.hkx throne2anub
+b -o AnubsFmmThrone_6_2 ..\AnubsSpawnFurniture\AnubsFmmThrone\AnubsFmmThrone_6_2.hkx throne2anub
+b -Tn AnubsFmmThrone_1_0 ..\AnubsSpawnFurniture\AnubsFmmThrone\AnubsFmmThrone_1_0.hkx
+b -Tn AnubsFmmThrone_2_0 ..\AnubsSpawnFurniture\AnubsFmmThrone\AnubsFmmThrone_2_0.hkx
+b -Tn AnubsFmmThrone_3_0 ..\AnubsSpawnFurniture\AnubsFmmThrone\AnubsFmmThrone_3_0.hkx
+b -Tn AnubsFmmThrone_4_0 ..\AnubsSpawnFurniture\AnubsFmmThrone\AnubsFmmThrone_4_0.hkx
+b -Tn AnubsFmmThrone_5_0 ..\AnubsSpawnFurniture\AnubsFmmThrone\AnubsFmmThrone_5_0.hkx
+b -Tn AnubsFmmThrone_6_0 ..\AnubsSpawnFurniture\AnubsFmmThrone\AnubsFmmThrone_6_0.hkx
+b -Tn AnubsFmmThrone_1_1 ..\AnubsSpawnFurniture\AnubsFmmThrone\AnubsFmmThrone_1_1.hkx
+b -Tn AnubsFmmThrone_2_1 ..\AnubsSpawnFurniture\AnubsFmmThrone\AnubsFmmThrone_2_1.hkx
+b -Tn AnubsFmmThrone_3_1 ..\AnubsSpawnFurniture\AnubsFmmThrone\AnubsFmmThrone_3_1.hkx
+b -Tn AnubsFmmThrone_4_1 ..\AnubsSpawnFurniture\AnubsFmmThrone\AnubsFmmThrone_4_1.hkx
+b -Tn AnubsFmmThrone_5_1 ..\AnubsSpawnFurniture\AnubsFmmThrone\AnubsFmmThrone_5_1.hkx
+b -Tn AnubsFmmThrone_6_1 ..\AnubsSpawnFurniture\AnubsFmmThrone\AnubsFmmThrone_6_1.hkx
+b -o AnubsTavernBench_1_2 ..\AnubsSpawnFurniture\AnubsTavernBench\AnubsTavernBench_1_2.hkx AnubTavernBench
+b -o AnubsTavernBench_2_2 ..\AnubsSpawnFurniture\AnubsTavernBench\AnubsTavernBench_2_2.hkx AnubTavernBench
+b -o AnubsTavernBench_3_2 ..\AnubsSpawnFurniture\AnubsTavernBench\AnubsTavernBench_3_2.hkx AnubTavernBench
+b -o AnubsTavernBench_4_2 ..\AnubsSpawnFurniture\AnubsTavernBench\AnubsTavernBench_4_2.hkx AnubTavernBench
+b -o AnubsTavernBench_5_2 ..\AnubsSpawnFurniture\AnubsTavernBench\AnubsTavernBench_5_2.hkx AnubTavernBench
+b -o AnubsTavernBench_6_2 ..\AnubsSpawnFurniture\AnubsTavernBench\AnubsTavernBench_6_2.hkx AnubTavernBench
+b -o AnubsTavernBench_7_2 ..\AnubsSpawnFurniture\AnubsTavernBench\AnubsTavernBench_7_2.hkx AnubTavernBench
+b -o AnubsTavernBench_8_2 ..\AnubsSpawnFurniture\AnubsTavernBench\AnubsTavernBench_8_2.hkx AnubTavernBench
+b -Tn AnubsTavernBench_1_0 ..\AnubsSpawnFurniture\AnubsTavernBench\AnubsTavernBench_1_0.hkx
+b -Tn AnubsTavernBench_2_0 ..\AnubsSpawnFurniture\AnubsTavernBench\AnubsTavernBench_2_0.hkx
+b -Tn AnubsTavernBench_3_0 ..\AnubsSpawnFurniture\AnubsTavernBench\AnubsTavernBench_3_0.hkx
+b -Tn AnubsTavernBench_4_0 ..\AnubsSpawnFurniture\AnubsTavernBench\AnubsTavernBench_4_0.hkx
+b -Tn AnubsTavernBench_5_0 ..\AnubsSpawnFurniture\AnubsTavernBench\AnubsTavernBench_5_0.hkx
+b -Tn AnubsTavernBench_6_0 ..\AnubsSpawnFurniture\AnubsTavernBench\AnubsTavernBench_6_0.hkx
+b -Tn AnubsTavernBench_7_0 ..\AnubsSpawnFurniture\AnubsTavernBench\AnubsTavernBench_7_0.hkx
+b -Tn AnubsTavernBench_8_0 ..\AnubsSpawnFurniture\AnubsTavernBench\AnubsTavernBench_8_0.hkx
+b -Tn AnubsTavernBench_1_1 ..\AnubsSpawnFurniture\AnubsTavernBench\AnubsTavernBench_1_1.hkx
+b -Tn AnubsTavernBench_2_1 ..\AnubsSpawnFurniture\AnubsTavernBench\AnubsTavernBench_2_1.hkx
+b -Tn AnubsTavernBench_3_1 ..\AnubsSpawnFurniture\AnubsTavernBench\AnubsTavernBench_3_1.hkx
+b -Tn AnubsTavernBench_4_1 ..\AnubsSpawnFurniture\AnubsTavernBench\AnubsTavernBench_4_1.hkx
+b -Tn AnubsTavernBench_5_1 ..\AnubsSpawnFurniture\AnubsTavernBench\AnubsTavernBench_5_1.hkx
+b -Tn AnubsTavernBench_6_1 ..\AnubsSpawnFurniture\AnubsTavernBench\AnubsTavernBench_6_1.hkx
+b -Tn AnubsTavernBench_7_1 ..\AnubsSpawnFurniture\AnubsTavernBench\AnubsTavernBench_7_1.hkx
+b -Tn AnubsTavernBench_8_1 ..\AnubsSpawnFurniture\AnubsTavernBench\AnubsTavernBench_8_1.hkx
+b -o AnubsTw_1_1 ..\AnubsSpawnFurniture\AnubsTw\AnubsTw_1_1.hkx AOThroneR
+b -o AnubsTw_2_1 ..\AnubsSpawnFurniture\AnubsTw\AnubsTw_2_1.hkx AOThroneR
+b -o AnubsTw_3_1 ..\AnubsSpawnFurniture\AnubsTw\AnubsTw_3_1.hkx AOThroneR
+b -o AnubsTw_4_1 ..\AnubsSpawnFurniture\AnubsTw\AnubsTw_4_1.hkx AOThroneR
+b -o AnubsTw_5_1 ..\AnubsSpawnFurniture\AnubsTw\AnubsTw_5_1.hkx AOThroneR
+b -o AnubsTw_6_1 ..\AnubsSpawnFurniture\AnubsTw\AnubsTw_6_1.hkx AOThroneR
+b -Tn AnubsTw_1_2 ..\AnubsSpawnFurniture\AnubsTw\AnubsTw_1_2.hkx
+b -Tn AnubsTw_2_2 ..\AnubsSpawnFurniture\AnubsTw\AnubsTw_2_2.hkx
+b -Tn AnubsTw_3_2 ..\AnubsSpawnFurniture\AnubsTw\AnubsTw_3_2.hkx
+b -Tn AnubsTw_4_2 ..\AnubsSpawnFurniture\AnubsTw\AnubsTw_4_2.hkx
+b -Tn AnubsTw_5_2 ..\AnubsSpawnFurniture\AnubsTw\AnubsTw_5_2.hkx
+b -Tn AnubsTw_6_2 ..\AnubsSpawnFurniture\AnubsTw\AnubsTw_6_2.hkx
+b -Tn AnubsTw_1_0 ..\AnubsSpawnFurniture\AnubsTw\AnubsTw_1_0.hkx
+b -Tn AnubsTw_2_0 ..\AnubsSpawnFurniture\AnubsTw\AnubsTw_2_0.hkx
+b -Tn AnubsTw_3_0 ..\AnubsSpawnFurniture\AnubsTw\AnubsTw_3_0.hkx
+b -Tn AnubsTw_4_0 ..\AnubsSpawnFurniture\AnubsTw\AnubsTw_4_0.hkx
+b -Tn AnubsTw_5_0 ..\AnubsSpawnFurniture\AnubsTw\AnubsTw_5_0.hkx
+b -Tn AnubsTw_6_0 ..\AnubsSpawnFurniture\AnubsTw\AnubsTw_6_0.hkx

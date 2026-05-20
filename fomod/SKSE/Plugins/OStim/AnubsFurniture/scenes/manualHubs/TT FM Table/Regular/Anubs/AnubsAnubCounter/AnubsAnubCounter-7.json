@@ -1,0 +1,48 @@
+{
+    "name": "Anubs Counter Sex (Invisible)",
+    "modpack": "Anubs",
+    "length": 10.2,
+    "destination": "AnubsAnubCounter-6",
+    "speeds": [
+        {
+            "animation": "AnubsAnubCounter_7"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 3,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "lyingback",
+                "spreadlegs",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "vaginalsex",
+            "actor": 0,
+            "target": 1
+        }
+    ],
+    "tags": [
+        "missionary",
+        "transition"
+    ],
+    "furniture": "table",
+    "offset": {
+        "z": -10
+    }
+}

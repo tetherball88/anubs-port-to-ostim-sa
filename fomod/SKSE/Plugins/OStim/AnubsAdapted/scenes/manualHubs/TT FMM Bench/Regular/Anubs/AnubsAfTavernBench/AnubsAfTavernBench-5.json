@@ -1,0 +1,86 @@
+{
+    "name": "Anubs MMF Tavern Bench",
+    "modpack": "Anubs",
+    "length": 2,
+    "navigations": [
+        {
+            "destination": "AnubsAfTavernBench-6",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "AnubsAfTavernBench-4",
+            "description": "Back",
+            "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "tt_fmm_bench_regular_anubs",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "AnubsAfTavernBench_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1,
+            "sosBend": 4,
+            "feetOnGround": true,
+            "tags": [
+                "sitting"
+            ]
+        },
+        {
+            "intendedSex": "male",
+            "scale": 1,
+            "sosBend": 0,
+            "feetOnGround": true,
+            "tags": [
+                "standing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "allfours"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 1,
+            "target": 2,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 0,
+            "target": 2,
+            "type": "holdinghead"
+        },
+        {
+            "actor": 2,
+            "target": 0,
+            "type": "blowjob"
+        },
+        {
+            "actor": 2,
+            "target": 0,
+            "type": "hugging"
+        }
+    ],
+    "tags": [
+        "spitroast",
+        "doggystyle"
+    ],
+    "furniture": "bench",
+    "offset": {
+        "r": 180,
+        "y": 30
+    }
+}

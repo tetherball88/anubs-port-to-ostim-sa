@@ -1,0 +1,51 @@
+{
+    "name": "Anubs Lesbian Double Dildo",
+    "modpack": "Anubs",
+    "length": 12,
+    "destination": "AnubsLdd-5",
+    "speeds": [
+        {
+            "animation": "AnubsLdd_6"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling",
+                "facingaway",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling",
+                "facingaway",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "vaginaltoying"
+        },
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "vaginaltoying"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdinghand"
+        }
+    ],
+    "tags": []
+}

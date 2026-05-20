@@ -1,0 +1,38 @@
+{
+    "name": "Anubs Glory Hole Solo 2",
+    "modpack": "Anubs",
+    "length": 2,
+    "navigations": [
+        {
+            "destination": "AnubsJkshitter2-6",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "AnubsJkshitter2-4",
+            "description": "Back",
+            "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "tt_f_sf_anubs",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "AnubsJkshitter2_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "female",
+            "scale": 1.0,
+            "feetOnGround": false,
+            "tags": []
+        }
+    ],
+    "actions": [],
+    "noRandomSelection": true,
+    "tags": []
+}

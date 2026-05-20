@@ -1,0 +1,50 @@
+{
+    "name": "Anubs Femdom Cowgirl",
+    "modpack": "Anubs",
+    "length": 5.8,
+    "destination": "AnubsAnubdomcow-4",
+    "speeds": [
+        {
+            "animation": "AnubsAnubdomcow_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 0,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "climaxing",
+                "lyingback"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "climaxing",
+                "squatting"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "vaginalsex",
+            "actor": 0,
+            "target": 1
+        },
+        {
+            "type": "holdingarm",
+            "actor": 1,
+            "target": 0
+        }
+    ],
+    "tags": [
+        "cowgirl",
+        "femdom",
+        "transition",
+        "dom"
+    ]
+}

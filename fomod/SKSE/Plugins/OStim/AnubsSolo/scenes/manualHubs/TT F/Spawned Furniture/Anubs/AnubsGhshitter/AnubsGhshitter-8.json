@@ -1,0 +1,48 @@
+{
+    "name": "Anubs Glory Hole Solo",
+    "modpack": "Anubs",
+    "length": 2,
+    "navigations": [
+        {
+            "destination": "AnubsGhshitter-9",
+            "description": "Next(climax)",
+            "icon": "OStim/symbols/climax"
+        },
+        {
+            "destination": "AnubsGhshitter-7",
+            "description": "Back",
+            "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "tt_f_sf_anubs",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "AnubsGhshitter_8"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing"
+            ],
+            "autoTransitions": {
+                "climax": "AnubsGhshitter-9"
+            }
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "type": "vaginaltoying"
+        }
+    ],
+    "noRandomSelection": true,
+    "tags": []
+}

@@ -1,0 +1,52 @@
+{
+    "name": "Anubs",
+    "modpack": "Anubs",
+    "length": 2.0,
+    "speeds": [
+        {
+            "animation": "OStim3PLyingMFF"
+        }
+    ],
+    "navigations": [
+        {
+            "origin": "tt_ffm_bed_regular",
+            "description": "Anubs",
+            "icon": "OStim/anub_pack",
+            "priority": 0
+        },
+        {
+            "destination": "tt_ffm_bed_regular",
+            "description": "Return",
+            "icon": "OStim/symbols/return",
+            "priority": -1000
+        }
+    ],
+    "tags": [
+        "idle"
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "tags": [
+                "lyingback"
+            ],
+            "feetOnGround": false
+        },
+        {
+            "intendedSex": "female",
+            "tags": [
+                "kneeling"
+            ],
+            "feetOnGround": false
+        },
+        {
+            "intendedSex": "female",
+            "tags": [
+                "kneeling"
+            ],
+            "feetOnGround": false
+        }
+    ],
+    "noRandomSelection": true,
+    "furniture": "bed"
+}

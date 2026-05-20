@@ -1,0 +1,53 @@
+{
+    "name": "Regular",
+    "modpack": "Anubs",
+    "length": 2.0,
+    "furniture": "chair",
+    "speeds": [
+        {
+            "animation": "OStimBench3PSittingStandingMFF"
+        }
+    ],
+    "navigations": [
+        {
+            "origin": "tt_ffm_chair",
+            "description": "Regular",
+            "icon": "OStim/sensual/embrace_mf",
+            "priority": 0
+        },
+        {
+            "destination": "tt_ffm_chair",
+            "description": "Return",
+            "icon": "OStim/symbols/return",
+            "priority": -1000
+        }
+    ],
+    "tags": [
+        "idle"
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1.03,
+            "tags": [
+                "sitting"
+            ],
+            "feetOnGround": false
+        },
+        {
+            "intendedSex": "female",
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": true
+        },
+        {
+            "intendedSex": "female",
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": true
+        }
+    ],
+    "noRandomSelection": true
+}

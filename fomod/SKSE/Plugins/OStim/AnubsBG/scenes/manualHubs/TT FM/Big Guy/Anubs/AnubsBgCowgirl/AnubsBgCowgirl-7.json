@@ -1,0 +1,55 @@
+{
+    "name": "Anubs BigGuy Cowgirl(Basescale 1.15)",
+    "modpack": "Anubs",
+    "length": 12,
+    "destination": "AnubsBgCowgirl-6",
+    "speeds": [
+        {
+            "animation": "AnubsBgCowgirl_7"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1.15,
+            "sosBend": 8,
+            "feetOnGround": true,
+            "tags": [
+                "lyingback",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "lyingfront",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "hugging"
+        },
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "mounting"
+        }
+    ],
+    "noRandomSelection": true,
+    "tags": [
+        "cowgirl",
+        "romantic",
+        "bigguy"
+    ]
+}

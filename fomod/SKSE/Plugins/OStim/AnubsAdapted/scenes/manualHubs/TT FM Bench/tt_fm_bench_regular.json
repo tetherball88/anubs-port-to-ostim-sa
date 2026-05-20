@@ -1,0 +1,48 @@
+{
+    "name": "Regular",
+    "modpack": "Anubs",
+    "length": 2.0,
+    "furniture": "bench",
+    "speeds": [
+        {
+            "animation": "OStimBench2PBothSittingMF"
+        }
+    ],
+    "navigations": [
+        {
+            "origin": "tt_fm_bench",
+            "description": "Regular",
+            "icon": "OStim/sensual/embrace_mf",
+            "priority": 0
+        },
+        {
+            "destination": "tt_fm_bench",
+            "description": "Return",
+            "icon": "OStim/symbols/return",
+            "priority": -1000
+        }
+    ],
+    "tags": [
+        "idle"
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1.03,
+            "lookLeft": -25,
+            "tags": [
+                "sitting"
+            ],
+            "feetOnGround": false
+        },
+        {
+            "intendedSex": "female",
+            "lookLeft": 35,
+            "tags": [
+                "sitting"
+            ],
+            "feetOnGround": false
+        }
+    ],
+    "noRandomSelection": true
+}
