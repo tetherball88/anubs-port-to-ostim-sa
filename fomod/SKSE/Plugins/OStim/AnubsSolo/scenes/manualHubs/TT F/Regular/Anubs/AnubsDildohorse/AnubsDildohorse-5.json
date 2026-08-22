@@ -5,8 +5,8 @@
     "navigations": [
         {
             "destination": "AnubsDildohorse-6",
-            "description": "Next",
-            "icon": "OStim/symbols/next"
+            "description": "Next(climax)",
+            "icon": "OStim/symbols/climax"
         },
         {
             "destination": "AnubsDildohorse-4",
@@ -31,7 +31,10 @@
             "feetOnGround": true,
             "tags": [
                 "allfours"
-            ]
+            ],
+            "autoTransitions": {
+                "climax": "AnubsDildohorse-6"
+            }
         }
     ],
     "actions": [
