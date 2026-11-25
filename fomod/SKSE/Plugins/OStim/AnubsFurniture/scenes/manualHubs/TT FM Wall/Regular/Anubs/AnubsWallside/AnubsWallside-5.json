@@ -1,7 +1,7 @@
 {
     "name": "Anubs Wall Side (Remake)",
     "modpack": "Anubs",
-    "length": 2,
+    "length": 2.666667,
     "navigations": [
         {
             "destination": "AnubsWallside-6",

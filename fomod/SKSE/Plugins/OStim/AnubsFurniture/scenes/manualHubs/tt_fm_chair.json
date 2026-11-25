@@ -16,6 +16,12 @@
             "priority": 0
         },
         {
+            "origin": "OStimChair2PSittingStandingFacingAwayMF",
+            "description": "TT FM Chair",
+            "icon": "OStim/tt_pack",
+            "priority": 0
+        },
+        {
             "origin": "OStimChair2PStandingSittingMF",
             "description": "TT FM Chair",
             "icon": "OStim/tt_pack",

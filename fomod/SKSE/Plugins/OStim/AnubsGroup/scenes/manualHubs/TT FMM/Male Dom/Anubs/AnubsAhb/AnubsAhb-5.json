@@ -67,7 +67,6 @@
             "target": 2
         }
     ],
-    "noRandomSelection": true,
     "tags": [
         "sideways",
         "dom"

@@ -42,7 +42,6 @@
             "target": 1
         }
     ],
-    "noRandomSelection": true,
     "tags": [
         "transition",
         "aggressive",

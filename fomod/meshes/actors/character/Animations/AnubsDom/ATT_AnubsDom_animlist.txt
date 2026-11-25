@@ -1,111 +1,106 @@
-b -Tn AnubsAdultLegupFootjob_1_1 ..\AnubsDom\AnubsAdultLegupFootjob\AnubsAdultLegupFootjob_1_1.hkx
-b -Tn AnubsAdultLegupFootjob_2_1 ..\AnubsDom\AnubsAdultLegupFootjob\AnubsAdultLegupFootjob_2_1.hkx
-b -Tn AnubsAdultLegupFootjob_3_1 ..\AnubsDom\AnubsAdultLegupFootjob\AnubsAdultLegupFootjob_3_1.hkx
-b -Tn AnubsAdultLegupFootjob_4_1 ..\AnubsDom\AnubsAdultLegupFootjob\AnubsAdultLegupFootjob_4_1.hkx
-b -Tn AnubsAdultLegupFootjob_5_1 ..\AnubsDom\AnubsAdultLegupFootjob\AnubsAdultLegupFootjob_5_1.hkx
-b -Tn AnubsAdultLegupFootjob_1_0 ..\AnubsDom\AnubsAdultLegupFootjob\AnubsAdultLegupFootjob_1_0.hkx
-b -Tn AnubsAdultLegupFootjob_2_0 ..\AnubsDom\AnubsAdultLegupFootjob\AnubsAdultLegupFootjob_2_0.hkx
-b -Tn AnubsAdultLegupFootjob_3_0 ..\AnubsDom\AnubsAdultLegupFootjob\AnubsAdultLegupFootjob_3_0.hkx
-b -Tn AnubsAdultLegupFootjob_4_0 ..\AnubsDom\AnubsAdultLegupFootjob\AnubsAdultLegupFootjob_4_0.hkx
-b -Tn AnubsAdultLegupFootjob_5_0 ..\AnubsDom\AnubsAdultLegupFootjob\AnubsAdultLegupFootjob_5_0.hkx
-b -Tn AnubsAfc2_1_1 ..\AnubsDom\AnubsAfc2\AnubsAfc2_1_1.hkx
-b -Tn AnubsAfc2_2_1 ..\AnubsDom\AnubsAfc2\AnubsAfc2_2_1.hkx
-b -Tn AnubsAfc2_3_1 ..\AnubsDom\AnubsAfc2\AnubsAfc2_3_1.hkx
-b -Tn AnubsAfc2_4_1 ..\AnubsDom\AnubsAfc2\AnubsAfc2_4_1.hkx
-b -Tn AnubsAfc2_5_1 ..\AnubsDom\AnubsAfc2\AnubsAfc2_5_1.hkx
-b -Tn AnubsAfc2_6_1 ..\AnubsDom\AnubsAfc2\AnubsAfc2_6_1.hkx
-b -Tn AnubsAfc2_1_0 ..\AnubsDom\AnubsAfc2\AnubsAfc2_1_0.hkx
-b -Tn AnubsAfc2_2_0 ..\AnubsDom\AnubsAfc2\AnubsAfc2_2_0.hkx
-b -Tn AnubsAfc2_3_0 ..\AnubsDom\AnubsAfc2\AnubsAfc2_3_0.hkx
-b -Tn AnubsAfc2_4_0 ..\AnubsDom\AnubsAfc2\AnubsAfc2_4_0.hkx
-b -Tn AnubsAfc2_5_0 ..\AnubsDom\AnubsAfc2\AnubsAfc2_5_0.hkx
-b -Tn AnubsAfc2_6_0 ..\AnubsDom\AnubsAfc2\AnubsAfc2_6_0.hkx
-b -Tn AnubsAmazon_1_1 ..\AnubsDom\AnubsAmazon\AnubsAmazon_1_1.hkx
-b -Tn AnubsAmazon_2_1 ..\AnubsDom\AnubsAmazon\AnubsAmazon_2_1.hkx
-b -Tn AnubsAmazon_3_1 ..\AnubsDom\AnubsAmazon\AnubsAmazon_3_1.hkx
-b -Tn AnubsAmazon_4_1 ..\AnubsDom\AnubsAmazon\AnubsAmazon_4_1.hkx
-b -Tn AnubsAmazon_5_1 ..\AnubsDom\AnubsAmazon\AnubsAmazon_5_1.hkx
-b -Tn AnubsAmazon_1_0 ..\AnubsDom\AnubsAmazon\AnubsAmazon_1_0.hkx
-b -Tn AnubsAmazon_2_0 ..\AnubsDom\AnubsAmazon\AnubsAmazon_2_0.hkx
-b -Tn AnubsAmazon_3_0 ..\AnubsDom\AnubsAmazon\AnubsAmazon_3_0.hkx
-b -Tn AnubsAmazon_4_0 ..\AnubsDom\AnubsAmazon\AnubsAmazon_4_0.hkx
-b -Tn AnubsAmazon_5_0 ..\AnubsDom\AnubsAmazon\AnubsAmazon_5_0.hkx
-b -Tn AnubsAnubdomcow_1_1 ..\AnubsDom\AnubsAnubdomcow\AnubsAnubdomcow_1_1.hkx
-b -Tn AnubsAnubdomcow_2_1 ..\AnubsDom\AnubsAnubdomcow\AnubsAnubdomcow_2_1.hkx
-b -Tn AnubsAnubdomcow_3_1 ..\AnubsDom\AnubsAnubdomcow\AnubsAnubdomcow_3_1.hkx
-b -Tn AnubsAnubdomcow_4_1 ..\AnubsDom\AnubsAnubdomcow\AnubsAnubdomcow_4_1.hkx
-b -Tn AnubsAnubdomcow_5_1 ..\AnubsDom\AnubsAnubdomcow\AnubsAnubdomcow_5_1.hkx
-b -Tn AnubsAnubdomcow_1_0 ..\AnubsDom\AnubsAnubdomcow\AnubsAnubdomcow_1_0.hkx
-b -Tn AnubsAnubdomcow_2_0 ..\AnubsDom\AnubsAnubdomcow\AnubsAnubdomcow_2_0.hkx
-b -Tn AnubsAnubdomcow_3_0 ..\AnubsDom\AnubsAnubdomcow\AnubsAnubdomcow_3_0.hkx
-b -Tn AnubsAnubdomcow_4_0 ..\AnubsDom\AnubsAnubdomcow\AnubsAnubdomcow_4_0.hkx
-b -Tn AnubsAnubdomcow_5_0 ..\AnubsDom\AnubsAnubdomcow\AnubsAnubdomcow_5_0.hkx
-b -Tn AnubsAnubfemdom_1_1 ..\AnubsDom\AnubsAnubfemdom\AnubsAnubfemdom_1_1.hkx
-b -Tn AnubsAnubfemdom_2_1 ..\AnubsDom\AnubsAnubfemdom\AnubsAnubfemdom_2_1.hkx
-b -Tn AnubsAnubfemdom_3_1 ..\AnubsDom\AnubsAnubfemdom\AnubsAnubfemdom_3_1.hkx
-b -Tn AnubsAnubfemdom_4_1 ..\AnubsDom\AnubsAnubfemdom\AnubsAnubfemdom_4_1.hkx
-b -Tn AnubsAnubfemdom_5_1 ..\AnubsDom\AnubsAnubfemdom\AnubsAnubfemdom_5_1.hkx
-b -Tn AnubsAnubfemdom_1_0 ..\AnubsDom\AnubsAnubfemdom\AnubsAnubfemdom_1_0.hkx
-b -Tn AnubsAnubfemdom_2_0 ..\AnubsDom\AnubsAnubfemdom\AnubsAnubfemdom_2_0.hkx
-b -Tn AnubsAnubfemdom_3_0 ..\AnubsDom\AnubsAnubfemdom\AnubsAnubfemdom_3_0.hkx
-b -Tn AnubsAnubfemdom_4_0 ..\AnubsDom\AnubsAnubfemdom\AnubsAnubfemdom_4_0.hkx
-b -Tn AnubsAnubfemdom_5_0 ..\AnubsDom\AnubsAnubfemdom\AnubsAnubfemdom_5_0.hkx
-b -Tn AnubsAAmazon_1_1 ..\AnubsDom\AnubsAAmazon\AnubsAAmazon_1_1.hkx
-b -Tn AnubsAAmazon_2_1 ..\AnubsDom\AnubsAAmazon\AnubsAAmazon_2_1.hkx
-b -Tn AnubsAAmazon_3_1 ..\AnubsDom\AnubsAAmazon\AnubsAAmazon_3_1.hkx
-b -Tn AnubsAAmazon_4_1 ..\AnubsDom\AnubsAAmazon\AnubsAAmazon_4_1.hkx
-b -Tn AnubsAAmazon_5_1 ..\AnubsDom\AnubsAAmazon\AnubsAAmazon_5_1.hkx
-b -Tn AnubsAAmazon_6_1 ..\AnubsDom\AnubsAAmazon\AnubsAAmazon_6_1.hkx
 b -Tn AnubsAAmazon_1_0 ..\AnubsDom\AnubsAAmazon\AnubsAAmazon_1_0.hkx
+b -Tn AnubsAAmazon_1_1 ..\AnubsDom\AnubsAAmazon\AnubsAAmazon_1_1.hkx
 b -Tn AnubsAAmazon_2_0 ..\AnubsDom\AnubsAAmazon\AnubsAAmazon_2_0.hkx
+b -Tn AnubsAAmazon_2_1 ..\AnubsDom\AnubsAAmazon\AnubsAAmazon_2_1.hkx
 b -Tn AnubsAAmazon_3_0 ..\AnubsDom\AnubsAAmazon\AnubsAAmazon_3_0.hkx
+b -Tn AnubsAAmazon_3_1 ..\AnubsDom\AnubsAAmazon\AnubsAAmazon_3_1.hkx
 b -Tn AnubsAAmazon_4_0 ..\AnubsDom\AnubsAAmazon\AnubsAAmazon_4_0.hkx
+b -Tn AnubsAAmazon_4_1 ..\AnubsDom\AnubsAAmazon\AnubsAAmazon_4_1.hkx
 b -Tn AnubsAAmazon_5_0 ..\AnubsDom\AnubsAAmazon\AnubsAAmazon_5_0.hkx
+b -Tn AnubsAAmazon_5_1 ..\AnubsDom\AnubsAAmazon\AnubsAAmazon_5_1.hkx
 b -Tn AnubsAAmazon_6_0 ..\AnubsDom\AnubsAAmazon\AnubsAAmazon_6_0.hkx
-b -Tn AnubsChoke_1_1 ..\AnubsDom\AnubsChoke\AnubsChoke_1_1.hkx
-b -Tn AnubsChoke_2_1 ..\AnubsDom\AnubsChoke\AnubsChoke_2_1.hkx
-b -Tn AnubsChoke_3_1 ..\AnubsDom\AnubsChoke\AnubsChoke_3_1.hkx
-b -Tn AnubsChoke_4_1 ..\AnubsDom\AnubsChoke\AnubsChoke_4_1.hkx
-b -Tn AnubsChoke_5_1 ..\AnubsDom\AnubsChoke\AnubsChoke_5_1.hkx
-b -Tn AnubsChoke_6_1 ..\AnubsDom\AnubsChoke\AnubsChoke_6_1.hkx
+b -Tn AnubsAAmazon_6_1 ..\AnubsDom\AnubsAAmazon\AnubsAAmazon_6_1.hkx
+b -Tn AnubsAdultLegupFootjob_1_0 ..\AnubsDom\AnubsAdultLegupFootjob\AnubsAdultLegupFootjob_1_0.hkx
+b -Tn AnubsAdultLegupFootjob_1_1 ..\AnubsDom\AnubsAdultLegupFootjob\AnubsAdultLegupFootjob_1_1.hkx
+b -Tn AnubsAdultLegupFootjob_2_0 ..\AnubsDom\AnubsAdultLegupFootjob\AnubsAdultLegupFootjob_2_0.hkx
+b -Tn AnubsAdultLegupFootjob_2_1 ..\AnubsDom\AnubsAdultLegupFootjob\AnubsAdultLegupFootjob_2_1.hkx
+b -Tn AnubsAdultLegupFootjob_3_0 ..\AnubsDom\AnubsAdultLegupFootjob\AnubsAdultLegupFootjob_3_0.hkx
+b -Tn AnubsAdultLegupFootjob_3_1 ..\AnubsDom\AnubsAdultLegupFootjob\AnubsAdultLegupFootjob_3_1.hkx
+b -Tn AnubsAdultLegupFootjob_4_0 ..\AnubsDom\AnubsAdultLegupFootjob\AnubsAdultLegupFootjob_4_0.hkx
+b -Tn AnubsAdultLegupFootjob_4_1 ..\AnubsDom\AnubsAdultLegupFootjob\AnubsAdultLegupFootjob_4_1.hkx
+b -Tn AnubsAdultLegupFootjob_5_0 ..\AnubsDom\AnubsAdultLegupFootjob\AnubsAdultLegupFootjob_5_0.hkx
+b -Tn AnubsAdultLegupFootjob_5_1 ..\AnubsDom\AnubsAdultLegupFootjob\AnubsAdultLegupFootjob_5_1.hkx
+b -Tn AnubsAfc2_1_0 ..\AnubsDom\AnubsAfc2\AnubsAfc2_1_0.hkx
+b -Tn AnubsAfc2_1_1 ..\AnubsDom\AnubsAfc2\AnubsAfc2_1_1.hkx
+b -Tn AnubsAfc2_2_0 ..\AnubsDom\AnubsAfc2\AnubsAfc2_2_0.hkx
+b -Tn AnubsAfc2_2_1 ..\AnubsDom\AnubsAfc2\AnubsAfc2_2_1.hkx
+b -Tn AnubsAfc2_3_0 ..\AnubsDom\AnubsAfc2\AnubsAfc2_3_0.hkx
+b -Tn AnubsAfc2_3_1 ..\AnubsDom\AnubsAfc2\AnubsAfc2_3_1.hkx
+b -Tn AnubsAfc2_4_0 ..\AnubsDom\AnubsAfc2\AnubsAfc2_4_0.hkx
+b -Tn AnubsAfc2_4_1 ..\AnubsDom\AnubsAfc2\AnubsAfc2_4_1.hkx
+b -Tn AnubsAfc2_5_0 ..\AnubsDom\AnubsAfc2\AnubsAfc2_5_0.hkx
+b -Tn AnubsAfc2_5_1 ..\AnubsDom\AnubsAfc2\AnubsAfc2_5_1.hkx
+b -Tn AnubsAfc2_6_0 ..\AnubsDom\AnubsAfc2\AnubsAfc2_6_0.hkx
+b -Tn AnubsAfc2_6_1 ..\AnubsDom\AnubsAfc2\AnubsAfc2_6_1.hkx
+b -Tn AnubsAmazon_1_0 ..\AnubsDom\AnubsAmazon\AnubsAmazon_1_0.hkx
+b -Tn AnubsAmazon_1_1 ..\AnubsDom\AnubsAmazon\AnubsAmazon_1_1.hkx
+b -Tn AnubsAmazon_2_0 ..\AnubsDom\AnubsAmazon\AnubsAmazon_2_0.hkx
+b -Tn AnubsAmazon_2_1 ..\AnubsDom\AnubsAmazon\AnubsAmazon_2_1.hkx
+b -Tn AnubsAmazon_3_0 ..\AnubsDom\AnubsAmazon\AnubsAmazon_3_0.hkx
+b -Tn AnubsAmazon_3_1 ..\AnubsDom\AnubsAmazon\AnubsAmazon_3_1.hkx
+b -Tn AnubsAmazon_4_0 ..\AnubsDom\AnubsAmazon\AnubsAmazon_4_0.hkx
+b -Tn AnubsAmazon_4_1 ..\AnubsDom\AnubsAmazon\AnubsAmazon_4_1.hkx
+b -Tn AnubsAmazon_5_0 ..\AnubsDom\AnubsAmazon\AnubsAmazon_5_0.hkx
+b -Tn AnubsAmazon_5_1 ..\AnubsDom\AnubsAmazon\AnubsAmazon_5_1.hkx
+b -Tn AnubsAnubdomcow_1_0 ..\AnubsDom\AnubsAnubdomcow\AnubsAnubdomcow_1_0.hkx
+b -Tn AnubsAnubdomcow_1_1 ..\AnubsDom\AnubsAnubdomcow\AnubsAnubdomcow_1_1.hkx
+b -Tn AnubsAnubdomcow_2_0 ..\AnubsDom\AnubsAnubdomcow\AnubsAnubdomcow_2_0.hkx
+b -Tn AnubsAnubdomcow_2_1 ..\AnubsDom\AnubsAnubdomcow\AnubsAnubdomcow_2_1.hkx
+b -Tn AnubsAnubdomcow_3_0 ..\AnubsDom\AnubsAnubdomcow\AnubsAnubdomcow_3_0.hkx
+b -Tn AnubsAnubdomcow_3_1 ..\AnubsDom\AnubsAnubdomcow\AnubsAnubdomcow_3_1.hkx
+b -Tn AnubsAnubdomcow_4_0 ..\AnubsDom\AnubsAnubdomcow\AnubsAnubdomcow_4_0.hkx
+b -Tn AnubsAnubdomcow_4_1 ..\AnubsDom\AnubsAnubdomcow\AnubsAnubdomcow_4_1.hkx
+b -Tn AnubsAnubdomcow_5_0 ..\AnubsDom\AnubsAnubdomcow\AnubsAnubdomcow_5_0.hkx
+b -Tn AnubsAnubdomcow_5_1 ..\AnubsDom\AnubsAnubdomcow\AnubsAnubdomcow_5_1.hkx
+b -Tn AnubsAnubfemdom_1_0 ..\AnubsDom\AnubsAnubfemdom\AnubsAnubfemdom_1_0.hkx
+b -Tn AnubsAnubfemdom_1_1 ..\AnubsDom\AnubsAnubfemdom\AnubsAnubfemdom_1_1.hkx
+b -Tn AnubsAnubfemdom_2_0 ..\AnubsDom\AnubsAnubfemdom\AnubsAnubfemdom_2_0.hkx
+b -Tn AnubsAnubfemdom_2_1 ..\AnubsDom\AnubsAnubfemdom\AnubsAnubfemdom_2_1.hkx
+b -Tn AnubsAnubfemdom_3_0 ..\AnubsDom\AnubsAnubfemdom\AnubsAnubfemdom_3_0.hkx
+b -Tn AnubsAnubfemdom_3_1 ..\AnubsDom\AnubsAnubfemdom\AnubsAnubfemdom_3_1.hkx
+b -Tn AnubsAnubfemdom_4_0 ..\AnubsDom\AnubsAnubfemdom\AnubsAnubfemdom_4_0.hkx
+b -Tn AnubsAnubfemdom_4_1 ..\AnubsDom\AnubsAnubfemdom\AnubsAnubfemdom_4_1.hkx
+b -Tn AnubsAnubfemdom_5_0 ..\AnubsDom\AnubsAnubfemdom\AnubsAnubfemdom_5_0.hkx
+b -Tn AnubsAnubfemdom_5_1 ..\AnubsDom\AnubsAnubfemdom\AnubsAnubfemdom_5_1.hkx
 b -Tn AnubsChoke_1_0 ..\AnubsDom\AnubsChoke\AnubsChoke_1_0.hkx
+b -Tn AnubsChoke_1_1 ..\AnubsDom\AnubsChoke\AnubsChoke_1_1.hkx
 b -Tn AnubsChoke_2_0 ..\AnubsDom\AnubsChoke\AnubsChoke_2_0.hkx
+b -Tn AnubsChoke_2_1 ..\AnubsDom\AnubsChoke\AnubsChoke_2_1.hkx
 b -Tn AnubsChoke_3_0 ..\AnubsDom\AnubsChoke\AnubsChoke_3_0.hkx
+b -Tn AnubsChoke_3_1 ..\AnubsDom\AnubsChoke\AnubsChoke_3_1.hkx
 b -Tn AnubsChoke_4_0 ..\AnubsDom\AnubsChoke\AnubsChoke_4_0.hkx
+b -Tn AnubsChoke_4_1 ..\AnubsDom\AnubsChoke\AnubsChoke_4_1.hkx
 b -Tn AnubsChoke_5_0 ..\AnubsDom\AnubsChoke\AnubsChoke_5_0.hkx
+b -Tn AnubsChoke_5_1 ..\AnubsDom\AnubsChoke\AnubsChoke_5_1.hkx
 b -Tn AnubsChoke_6_0 ..\AnubsDom\AnubsChoke\AnubsChoke_6_0.hkx
-b -Tn AnubsFacesit_1_1 ..\AnubsDom\AnubsFacesit\AnubsFacesit_1_1.hkx
-b -Tn AnubsFacesit_2_1 ..\AnubsDom\AnubsFacesit\AnubsFacesit_2_1.hkx
-b -Tn AnubsFacesit_3_1 ..\AnubsDom\AnubsFacesit\AnubsFacesit_3_1.hkx
-b -Tn AnubsFacesit_4_1 ..\AnubsDom\AnubsFacesit\AnubsFacesit_4_1.hkx
-b -Tn AnubsFacesit_5_1 ..\AnubsDom\AnubsFacesit\AnubsFacesit_5_1.hkx
+b -Tn AnubsChoke_6_1 ..\AnubsDom\AnubsChoke\AnubsChoke_6_1.hkx
 b -Tn AnubsFacesit_1_0 ..\AnubsDom\AnubsFacesit\AnubsFacesit_1_0.hkx
+b -Tn AnubsFacesit_1_1 ..\AnubsDom\AnubsFacesit\AnubsFacesit_1_1.hkx
 b -Tn AnubsFacesit_2_0 ..\AnubsDom\AnubsFacesit\AnubsFacesit_2_0.hkx
+b -Tn AnubsFacesit_2_1 ..\AnubsDom\AnubsFacesit\AnubsFacesit_2_1.hkx
 b -Tn AnubsFacesit_3_0 ..\AnubsDom\AnubsFacesit\AnubsFacesit_3_0.hkx
+b -Tn AnubsFacesit_3_1 ..\AnubsDom\AnubsFacesit\AnubsFacesit_3_1.hkx
 b -Tn AnubsFacesit_4_0 ..\AnubsDom\AnubsFacesit\AnubsFacesit_4_0.hkx
+b -Tn AnubsFacesit_4_1 ..\AnubsDom\AnubsFacesit\AnubsFacesit_4_1.hkx
 b -Tn AnubsFacesit_5_0 ..\AnubsDom\AnubsFacesit\AnubsFacesit_5_0.hkx
+b -Tn AnubsFacesit_5_1 ..\AnubsDom\AnubsFacesit\AnubsFacesit_5_1.hkx
 b -Tn AnubsFemdomTiedCowgirl_1_1 ..\AnubsDom\AnubsFemdomTiedCowgirl\AnubsFemdomTiedCowgirl_1_1.hkx
 b -Tn AnubsFemdomTiedCowgirl_2_1 ..\AnubsDom\AnubsFemdomTiedCowgirl\AnubsFemdomTiedCowgirl_2_1.hkx
 b -Tn AnubsFemdomTiedCowgirl_3_1 ..\AnubsDom\AnubsFemdomTiedCowgirl\AnubsFemdomTiedCowgirl_3_1.hkx
 b -Tn AnubsFemdomTiedCowgirl_4_1 ..\AnubsDom\AnubsFemdomTiedCowgirl\AnubsFemdomTiedCowgirl_4_1.hkx
 b -Tn AnubsFemdomTiedCowgirl_5_1 ..\AnubsDom\AnubsFemdomTiedCowgirl\AnubsFemdomTiedCowgirl_5_1.hkx
-b -o AnubsFemdomTiedCowgirl_1_0 ..\AnubsDom\AnubsFemdomTiedCowgirl\AnubsFemdomTiedCowgirl_1_0.hkx AnubFWristRopeL AnubFWristRopeR
-b -o AnubsFemdomTiedCowgirl_2_0 ..\AnubsDom\AnubsFemdomTiedCowgirl\AnubsFemdomTiedCowgirl_2_0.hkx AnubFWristRopeL AnubFWristRopeR
-b -o AnubsFemdomTiedCowgirl_3_0 ..\AnubsDom\AnubsFemdomTiedCowgirl\AnubsFemdomTiedCowgirl_3_0.hkx AnubFWristRopeL AnubFWristRopeR
-b -o AnubsFemdomTiedCowgirl_4_0 ..\AnubsDom\AnubsFemdomTiedCowgirl\AnubsFemdomTiedCowgirl_4_0.hkx AnubFWristRopeL AnubFWristRopeR
-b -o AnubsFemdomTiedCowgirl_5_0 ..\AnubsDom\AnubsFemdomTiedCowgirl\AnubsFemdomTiedCowgirl_5_0.hkx AnubFWristRopeL AnubFWristRopeR
-b -Tn AnubsFemfoot_1_1 ..\AnubsDom\AnubsFemfoot\AnubsFemfoot_1_1.hkx
-b -Tn AnubsFemfoot_2_1 ..\AnubsDom\AnubsFemfoot\AnubsFemfoot_2_1.hkx
-b -Tn AnubsFemfoot_3_1 ..\AnubsDom\AnubsFemfoot\AnubsFemfoot_3_1.hkx
-b -Tn AnubsFemfoot_4_1 ..\AnubsDom\AnubsFemfoot\AnubsFemfoot_4_1.hkx
-b -Tn AnubsFemfoot_5_1 ..\AnubsDom\AnubsFemfoot\AnubsFemfoot_5_1.hkx
-b -Tn AnubsFemfoot_6_1 ..\AnubsDom\AnubsFemfoot\AnubsFemfoot_6_1.hkx
 b -Tn AnubsFemfoot_1_0 ..\AnubsDom\AnubsFemfoot\AnubsFemfoot_1_0.hkx
+b -Tn AnubsFemfoot_1_1 ..\AnubsDom\AnubsFemfoot\AnubsFemfoot_1_1.hkx
 b -Tn AnubsFemfoot_2_0 ..\AnubsDom\AnubsFemfoot\AnubsFemfoot_2_0.hkx
+b -Tn AnubsFemfoot_2_1 ..\AnubsDom\AnubsFemfoot\AnubsFemfoot_2_1.hkx
 b -Tn AnubsFemfoot_3_0 ..\AnubsDom\AnubsFemfoot\AnubsFemfoot_3_0.hkx
+b -Tn AnubsFemfoot_3_1 ..\AnubsDom\AnubsFemfoot\AnubsFemfoot_3_1.hkx
 b -Tn AnubsFemfoot_4_0 ..\AnubsDom\AnubsFemfoot\AnubsFemfoot_4_0.hkx
+b -Tn AnubsFemfoot_4_1 ..\AnubsDom\AnubsFemfoot\AnubsFemfoot_4_1.hkx
 b -Tn AnubsFemfoot_5_0 ..\AnubsDom\AnubsFemfoot\AnubsFemfoot_5_0.hkx
+b -Tn AnubsFemfoot_5_1 ..\AnubsDom\AnubsFemfoot\AnubsFemfoot_5_1.hkx
 b -Tn AnubsFemfoot_6_0 ..\AnubsDom\AnubsFemfoot\AnubsFemfoot_6_0.hkx
+b -Tn AnubsFemfoot_6_1 ..\AnubsDom\AnubsFemfoot\AnubsFemfoot_6_1.hkx
 b -Tn AnubsHypno_1_1 ..\AnubsDom\AnubsHypno\AnubsHypno_1_1.hkx
 b -Tn AnubsHypno_2_1 ..\AnubsDom\AnubsHypno\AnubsHypno_2_1.hkx
 b -Tn AnubsHypno_3_1 ..\AnubsDom\AnubsHypno\AnubsHypno_3_1.hkx
@@ -114,6 +109,43 @@ b -Tn AnubsHypno_5_1 ..\AnubsDom\AnubsHypno\AnubsHypno_5_1.hkx
 b -Tn AnubsHypno_6_1 ..\AnubsDom\AnubsHypno\AnubsHypno_6_1.hkx
 b -Tn AnubsHypno_7_1 ..\AnubsDom\AnubsHypno\AnubsHypno_7_1.hkx
 b -Tn AnubsHypno_8_1 ..\AnubsDom\AnubsHypno\AnubsHypno_8_1.hkx
+b -Tn AnubsKnife_1_0 ..\AnubsDom\AnubsKnife\AnubsKnife_1_0.hkx
+b -Tn AnubsKnife_2_0 ..\AnubsDom\AnubsKnife\AnubsKnife_2_0.hkx
+b -Tn AnubsKnife_3_0 ..\AnubsDom\AnubsKnife\AnubsKnife_3_0.hkx
+b -Tn AnubsKnife_4_0 ..\AnubsDom\AnubsKnife\AnubsKnife_4_0.hkx
+b -Tn AnubsKnife_5_0 ..\AnubsDom\AnubsKnife\AnubsKnife_5_0.hkx
+b -Tn AnubsKnife_6_0 ..\AnubsDom\AnubsKnife\AnubsKnife_6_0.hkx
+b -Tn AnubsRune_2_1 ..\AnubsDom\AnubsRune\AnubsRune_2_1.hkx
+b -Tn AnubsRune_5_1 ..\AnubsDom\AnubsRune\AnubsRune_5_1.hkx
+b -Tn AnubsRune_6_1 ..\AnubsDom\AnubsRune\AnubsRune_6_1.hkx
+b -Tn AnubsRune_7_1 ..\AnubsDom\AnubsRune\AnubsRune_7_1.hkx
+b -Tn AnubsRune_8_1 ..\AnubsDom\AnubsRune\AnubsRune_8_1.hkx
+b -Tn AnubsRune_9_1 ..\AnubsDom\AnubsRune\AnubsRune_9_1.hkx
+b -Tn AnubsSwordCg_1_0 ..\AnubsDom\AnubsSwordCg\AnubsSwordCg_1_0.hkx
+b -Tn AnubsSwordCg_2_0 ..\AnubsDom\AnubsSwordCg\AnubsSwordCg_2_0.hkx
+b -Tn AnubsSwordCg_3_0 ..\AnubsDom\AnubsSwordCg\AnubsSwordCg_3_0.hkx
+b -Tn AnubsSwordCg_4_0 ..\AnubsDom\AnubsSwordCg\AnubsSwordCg_4_0.hkx
+b -Tn AnubsSwordCg_5_0 ..\AnubsDom\AnubsSwordCg\AnubsSwordCg_5_0.hkx
+b -Tn AnubsSwordCg_6_0 ..\AnubsDom\AnubsSwordCg\AnubsSwordCg_6_0.hkx
+b -Tn AnubsTied69_1_0 ..\AnubsDom\AnubsTied69\AnubsTied69_1_0.hkx
+b -Tn AnubsTied69_2_0 ..\AnubsDom\AnubsTied69\AnubsTied69_2_0.hkx
+b -Tn AnubsTied69_3_0 ..\AnubsDom\AnubsTied69\AnubsTied69_3_0.hkx
+b -Tn AnubsTied69_4_0 ..\AnubsDom\AnubsTied69\AnubsTied69_4_0.hkx
+b -Tn AnubsTied69_5_0 ..\AnubsDom\AnubsTied69\AnubsTied69_5_0.hkx
+b -Tn AnubsTied69_6_0 ..\AnubsDom\AnubsTied69\AnubsTied69_6_0.hkx
+b -Tn AnubsTiedGentle_1_0 ..\AnubsDom\AnubsTiedGentle\AnubsTiedGentle_1_0.hkx
+b -Tn AnubsTiedGentle_2_0 ..\AnubsDom\AnubsTiedGentle\AnubsTiedGentle_2_0.hkx
+b -Tn AnubsTiedGentle_3_0 ..\AnubsDom\AnubsTiedGentle\AnubsTiedGentle_3_0.hkx
+b -Tn AnubsTiedGentle_4_0 ..\AnubsDom\AnubsTiedGentle\AnubsTiedGentle_4_0.hkx
+b -Tn AnubsTiedGentle_5_0 ..\AnubsDom\AnubsTiedGentle\AnubsTiedGentle_5_0.hkx
+b -Tn AnubsTiedGentle_6_0 ..\AnubsDom\AnubsTiedGentle\AnubsTiedGentle_6_0.hkx
+b -Tn AnubsTiedGentle_7_0 ..\AnubsDom\AnubsTiedGentle\AnubsTiedGentle_7_0.hkx
+b -Tn AnubsTiedGentle_8_0 ..\AnubsDom\AnubsTiedGentle\AnubsTiedGentle_8_0.hkx
+b -o AnubsFemdomTiedCowgirl_1_0 ..\AnubsDom\AnubsFemdomTiedCowgirl\AnubsFemdomTiedCowgirl_1_0.hkx AnubFWristRopeL AnubFWristRopeR
+b -o AnubsFemdomTiedCowgirl_2_0 ..\AnubsDom\AnubsFemdomTiedCowgirl\AnubsFemdomTiedCowgirl_2_0.hkx AnubFWristRopeL AnubFWristRopeR
+b -o AnubsFemdomTiedCowgirl_3_0 ..\AnubsDom\AnubsFemdomTiedCowgirl\AnubsFemdomTiedCowgirl_3_0.hkx AnubFWristRopeL AnubFWristRopeR
+b -o AnubsFemdomTiedCowgirl_4_0 ..\AnubsDom\AnubsFemdomTiedCowgirl\AnubsFemdomTiedCowgirl_4_0.hkx AnubFWristRopeL AnubFWristRopeR
+b -o AnubsFemdomTiedCowgirl_5_0 ..\AnubsDom\AnubsFemdomTiedCowgirl\AnubsFemdomTiedCowgirl_5_0.hkx AnubFWristRopeL AnubFWristRopeR
 b -o AnubsHypno_1_0 ..\AnubsDom\AnubsHypno\AnubsHypno_1_0.hkx AnubAmulet
 b -o AnubsHypno_2_0 ..\AnubsDom\AnubsHypno\AnubsHypno_2_0.hkx AnubAmulet
 b -o AnubsHypno_3_0 ..\AnubsDom\AnubsHypno\AnubsHypno_3_0.hkx AnubAmulet
@@ -128,35 +160,23 @@ b -o AnubsKnife_3_1 ..\AnubsDom\AnubsKnife\AnubsKnife_3_1.hkx AOdagger
 b -o AnubsKnife_4_1 ..\AnubsDom\AnubsKnife\AnubsKnife_4_1.hkx AOdagger
 b -o AnubsKnife_5_1 ..\AnubsDom\AnubsKnife\AnubsKnife_5_1.hkx AOdagger
 b -o AnubsKnife_6_1 ..\AnubsDom\AnubsKnife\AnubsKnife_6_1.hkx AOdagger
-b -Tn AnubsKnife_1_0 ..\AnubsDom\AnubsKnife\AnubsKnife_1_0.hkx
-b -Tn AnubsKnife_2_0 ..\AnubsDom\AnubsKnife\AnubsKnife_2_0.hkx
-b -Tn AnubsKnife_3_0 ..\AnubsDom\AnubsKnife\AnubsKnife_3_0.hkx
-b -Tn AnubsKnife_4_0 ..\AnubsDom\AnubsKnife\AnubsKnife_4_0.hkx
-b -Tn AnubsKnife_5_0 ..\AnubsDom\AnubsKnife\AnubsKnife_5_0.hkx
-b -Tn AnubsKnife_6_0 ..\AnubsDom\AnubsKnife\AnubsKnife_6_0.hkx
-b -o AnubsMbf_1_1 ..\AnubsDom\AnubsMbf\AnubsMbf_1_1.hkx AOruneA AOruneB
-b -o AnubsMbf_2_1 ..\AnubsDom\AnubsMbf\AnubsMbf_2_1.hkx AOruneA AOruneB
-b -o AnubsMbf_3_1 ..\AnubsDom\AnubsMbf\AnubsMbf_3_1.hkx AOruneA AOruneB
-b -o AnubsMbf_4_1 ..\AnubsDom\AnubsMbf\AnubsMbf_4_1.hkx AOruneA AOruneB
-b -o AnubsMbf_5_1 ..\AnubsDom\AnubsMbf\AnubsMbf_5_1.hkx AOruneA AOruneB
 b -o AnubsMbf_1_0 ..\AnubsDom\AnubsMbf\AnubsMbf_1_0.hkx AOruneA AOruneB
+b -o AnubsMbf_1_1 ..\AnubsDom\AnubsMbf\AnubsMbf_1_1.hkx AOruneA AOruneB
 b -o AnubsMbf_2_0 ..\AnubsDom\AnubsMbf\AnubsMbf_2_0.hkx AOruneA AOruneB
+b -o AnubsMbf_2_1 ..\AnubsDom\AnubsMbf\AnubsMbf_2_1.hkx AOruneA AOruneB
 b -o AnubsMbf_3_0 ..\AnubsDom\AnubsMbf\AnubsMbf_3_0.hkx AOruneA AOruneB
+b -o AnubsMbf_3_1 ..\AnubsDom\AnubsMbf\AnubsMbf_3_1.hkx AOruneA AOruneB
 b -o AnubsMbf_4_0 ..\AnubsDom\AnubsMbf\AnubsMbf_4_0.hkx AOruneA AOruneB
+b -o AnubsMbf_4_1 ..\AnubsDom\AnubsMbf\AnubsMbf_4_1.hkx AOruneA AOruneB
 b -o AnubsMbf_5_0 ..\AnubsDom\AnubsMbf\AnubsMbf_5_0.hkx AOruneA AOruneB
-b -o AnubsRune_1_1 ..\AnubsDom\AnubsRune\AnubsRune_1_1.hkx AOruneA
-b -Tn AnubsRune_2_1 ..\AnubsDom\AnubsRune\AnubsRune_2_1.hkx
-b -o AnubsRune_3_1 ..\AnubsDom\AnubsRune\AnubsRune_3_1.hkx AOruneA AOruneB
-b -o AnubsRune_4_1 ..\AnubsDom\AnubsRune\AnubsRune_4_1.hkx AOruneA
-b -Tn AnubsRune_5_1 ..\AnubsDom\AnubsRune\AnubsRune_5_1.hkx
-b -Tn AnubsRune_6_1 ..\AnubsDom\AnubsRune\AnubsRune_6_1.hkx
-b -Tn AnubsRune_7_1 ..\AnubsDom\AnubsRune\AnubsRune_7_1.hkx
-b -Tn AnubsRune_8_1 ..\AnubsDom\AnubsRune\AnubsRune_8_1.hkx
-b -Tn AnubsRune_9_1 ..\AnubsDom\AnubsRune\AnubsRune_9_1.hkx
+b -o AnubsMbf_5_1 ..\AnubsDom\AnubsMbf\AnubsMbf_5_1.hkx AOruneA AOruneB
 b -o AnubsRune_1_0 ..\AnubsDom\AnubsRune\AnubsRune_1_0.hkx AOGhosts AOruneBIG
+b -o AnubsRune_1_1 ..\AnubsDom\AnubsRune\AnubsRune_1_1.hkx AOruneA
 b -o AnubsRune_2_0 ..\AnubsDom\AnubsRune\AnubsRune_2_0.hkx AOruneBIG
 b -o AnubsRune_3_0 ..\AnubsDom\AnubsRune\AnubsRune_3_0.hkx AOruneBIG
+b -o AnubsRune_3_1 ..\AnubsDom\AnubsRune\AnubsRune_3_1.hkx AOruneA AOruneB
 b -o AnubsRune_4_0 ..\AnubsDom\AnubsRune\AnubsRune_4_0.hkx AOruneBIG
+b -o AnubsRune_4_1 ..\AnubsDom\AnubsRune\AnubsRune_4_1.hkx AOruneA
 b -o AnubsRune_5_0 ..\AnubsDom\AnubsRune\AnubsRune_5_0.hkx AOruneBIG
 b -o AnubsRune_6_0 ..\AnubsDom\AnubsRune\AnubsRune_6_0.hkx AOruneBIG
 b -o AnubsRune_7_0 ..\AnubsDom\AnubsRune\AnubsRune_7_0.hkx AOruneBIG
@@ -168,24 +188,12 @@ b -o AnubsSwordCg_3_1 ..\AnubsDom\AnubsSwordCg\AnubsSwordCg_3_1.hkx AOswordBIG
 b -o AnubsSwordCg_4_1 ..\AnubsDom\AnubsSwordCg\AnubsSwordCg_4_1.hkx AOswordBIG
 b -o AnubsSwordCg_5_1 ..\AnubsDom\AnubsSwordCg\AnubsSwordCg_5_1.hkx AOswordBIG
 b -o AnubsSwordCg_6_1 ..\AnubsDom\AnubsSwordCg\AnubsSwordCg_6_1.hkx AOswordBIG
-b -Tn AnubsSwordCg_1_0 ..\AnubsDom\AnubsSwordCg\AnubsSwordCg_1_0.hkx
-b -Tn AnubsSwordCg_2_0 ..\AnubsDom\AnubsSwordCg\AnubsSwordCg_2_0.hkx
-b -Tn AnubsSwordCg_3_0 ..\AnubsDom\AnubsSwordCg\AnubsSwordCg_3_0.hkx
-b -Tn AnubsSwordCg_4_0 ..\AnubsDom\AnubsSwordCg\AnubsSwordCg_4_0.hkx
-b -Tn AnubsSwordCg_5_0 ..\AnubsDom\AnubsSwordCg\AnubsSwordCg_5_0.hkx
-b -Tn AnubsSwordCg_6_0 ..\AnubsDom\AnubsSwordCg\AnubsSwordCg_6_0.hkx
 b -o AnubsTied69_1_1 ..\AnubsDom\AnubsTied69\AnubsTied69_1_1.hkx AnubFWristRopeL AnubFWristRopeR
 b -o AnubsTied69_2_1 ..\AnubsDom\AnubsTied69\AnubsTied69_2_1.hkx AnubFWristRopeL AnubFWristRopeR
 b -o AnubsTied69_3_1 ..\AnubsDom\AnubsTied69\AnubsTied69_3_1.hkx AnubFWristRopeL AnubFWristRopeR
 b -o AnubsTied69_4_1 ..\AnubsDom\AnubsTied69\AnubsTied69_4_1.hkx AnubFWristRopeL AnubFWristRopeR
 b -o AnubsTied69_5_1 ..\AnubsDom\AnubsTied69\AnubsTied69_5_1.hkx AnubFWristRopeL AnubFWristRopeR
 b -o AnubsTied69_6_1 ..\AnubsDom\AnubsTied69\AnubsTied69_6_1.hkx AnubFWristRopeL AnubFWristRopeR
-b -Tn AnubsTied69_1_0 ..\AnubsDom\AnubsTied69\AnubsTied69_1_0.hkx
-b -Tn AnubsTied69_2_0 ..\AnubsDom\AnubsTied69\AnubsTied69_2_0.hkx
-b -Tn AnubsTied69_3_0 ..\AnubsDom\AnubsTied69\AnubsTied69_3_0.hkx
-b -Tn AnubsTied69_4_0 ..\AnubsDom\AnubsTied69\AnubsTied69_4_0.hkx
-b -Tn AnubsTied69_5_0 ..\AnubsDom\AnubsTied69\AnubsTied69_5_0.hkx
-b -Tn AnubsTied69_6_0 ..\AnubsDom\AnubsTied69\AnubsTied69_6_0.hkx
 b -o AnubsTiedGentle_1_1 ..\AnubsDom\AnubsTiedGentle\AnubsTiedGentle_1_1.hkx AnubFWristRopeL AnubFWristRopeR
 b -o AnubsTiedGentle_2_1 ..\AnubsDom\AnubsTiedGentle\AnubsTiedGentle_2_1.hkx AnubFWristRopeL AnubFWristRopeR
 b -o AnubsTiedGentle_3_1 ..\AnubsDom\AnubsTiedGentle\AnubsTiedGentle_3_1.hkx AnubFWristRopeL AnubFWristRopeR
@@ -194,11 +202,3 @@ b -o AnubsTiedGentle_5_1 ..\AnubsDom\AnubsTiedGentle\AnubsTiedGentle_5_1.hkx Anu
 b -o AnubsTiedGentle_6_1 ..\AnubsDom\AnubsTiedGentle\AnubsTiedGentle_6_1.hkx AnubFWristRopeL AnubFWristRopeR
 b -o AnubsTiedGentle_7_1 ..\AnubsDom\AnubsTiedGentle\AnubsTiedGentle_7_1.hkx AnubFWristRopeL AnubFWristRopeR
 b -o AnubsTiedGentle_8_1 ..\AnubsDom\AnubsTiedGentle\AnubsTiedGentle_8_1.hkx AnubFWristRopeL AnubFWristRopeR
-b -Tn AnubsTiedGentle_1_0 ..\AnubsDom\AnubsTiedGentle\AnubsTiedGentle_1_0.hkx
-b -Tn AnubsTiedGentle_2_0 ..\AnubsDom\AnubsTiedGentle\AnubsTiedGentle_2_0.hkx
-b -Tn AnubsTiedGentle_3_0 ..\AnubsDom\AnubsTiedGentle\AnubsTiedGentle_3_0.hkx
-b -Tn AnubsTiedGentle_4_0 ..\AnubsDom\AnubsTiedGentle\AnubsTiedGentle_4_0.hkx
-b -Tn AnubsTiedGentle_5_0 ..\AnubsDom\AnubsTiedGentle\AnubsTiedGentle_5_0.hkx
-b -Tn AnubsTiedGentle_6_0 ..\AnubsDom\AnubsTiedGentle\AnubsTiedGentle_6_0.hkx
-b -Tn AnubsTiedGentle_7_0 ..\AnubsDom\AnubsTiedGentle\AnubsTiedGentle_7_0.hkx
-b -Tn AnubsTiedGentle_8_0 ..\AnubsDom\AnubsTiedGentle\AnubsTiedGentle_8_0.hkx

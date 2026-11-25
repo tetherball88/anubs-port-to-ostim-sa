@@ -2,7 +2,7 @@
     "name": "Anubs",
     "modpack": "Anubs",
     "length": 2.0,
-    "furniture": "chair",
+    "furniture": "bench",
     "speeds": [
         {
             "animation": "OStimBench3PSittingStandingMMF"

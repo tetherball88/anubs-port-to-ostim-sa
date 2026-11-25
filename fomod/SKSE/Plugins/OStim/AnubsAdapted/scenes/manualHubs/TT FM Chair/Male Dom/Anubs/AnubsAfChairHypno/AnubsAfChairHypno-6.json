@@ -59,7 +59,6 @@
             "type": "holdingleg"
         }
     ],
-    "noRandomSelection": true,
     "tags": [
         "dom",
         "butterfly"
