@@ -54,7 +54,7 @@
     "actions": [],
     "tags": [],
     "furniture": "chair",
-    "offset": {
+    "hkxOffset": {
         "y": 15
     }
 }

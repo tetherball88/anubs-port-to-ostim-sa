@@ -61,7 +61,7 @@
         "doggystyle"
     ],
     "furniture": "table",
-    "offset": {
+    "hkxOffset": {
         "y": 30,
         "z": 10,
         "r": 180

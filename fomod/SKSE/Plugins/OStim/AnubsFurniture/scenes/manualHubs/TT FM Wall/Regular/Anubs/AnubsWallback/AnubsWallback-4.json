@@ -67,7 +67,7 @@
         "doggystyle"
     ],
     "furniture": "wall",
-    "offset": {
+    "hkxOffset": {
         "y": 50,
         "r": 180
     }

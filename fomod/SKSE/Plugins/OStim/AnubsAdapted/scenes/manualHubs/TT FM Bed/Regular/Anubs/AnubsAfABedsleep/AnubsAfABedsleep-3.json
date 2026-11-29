@@ -33,7 +33,7 @@
             "tags": [
                 "standing"
             ],
-            "offset": {
+            "hkxOffset": {
                 "z": -1
             }
         },
@@ -60,7 +60,7 @@
     ],
     "tags": [],
     "furniture": "bed",
-    "offset": {
+    "hkxOffset": {
         "x": 15,
         "y": 17,
         "z": -40,

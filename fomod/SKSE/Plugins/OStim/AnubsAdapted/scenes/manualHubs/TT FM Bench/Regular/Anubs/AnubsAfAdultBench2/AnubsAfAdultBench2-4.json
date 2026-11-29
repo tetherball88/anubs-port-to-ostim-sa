@@ -55,7 +55,7 @@
         "doggystyle"
     ],
     "furniture": "bench",
-    "offset": {
+    "hkxOffset": {
         "z": 5
     }
 }

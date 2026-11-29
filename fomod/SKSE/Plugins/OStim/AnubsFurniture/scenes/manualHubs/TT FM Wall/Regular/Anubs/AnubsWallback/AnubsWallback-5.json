@@ -48,7 +48,7 @@
         "transition"
     ],
     "furniture": "wall",
-    "offset": {
+    "hkxOffset": {
         "y": 49,
         "r": 180
     }

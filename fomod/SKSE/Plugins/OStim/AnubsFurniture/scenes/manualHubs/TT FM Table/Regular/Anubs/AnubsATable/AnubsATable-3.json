@@ -55,7 +55,7 @@
         "romantic"
     ],
     "furniture": "table",
-    "offset": {
+    "hkxOffset": {
         "y": 20
     }
 }

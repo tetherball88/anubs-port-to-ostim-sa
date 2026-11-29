@@ -54,8 +54,8 @@
         "bodyguard"
     ],
     "furniture": "chair",
-    "offset": {
-        "r": 180,
-        "y": 10
+    "hkxOffset": {
+        "y": 10,
+        "r": 180
     }
 }

@@ -53,7 +53,7 @@
     ],
     "tags": [],
     "furniture": "wall",
-    "offset": {
+    "hkxOffset": {
         "y": 26,
         "r": 180
     }

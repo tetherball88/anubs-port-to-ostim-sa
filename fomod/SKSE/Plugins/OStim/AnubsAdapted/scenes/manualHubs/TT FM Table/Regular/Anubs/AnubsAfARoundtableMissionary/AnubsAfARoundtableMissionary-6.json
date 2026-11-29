@@ -51,9 +51,9 @@
         "missionary"
     ],
     "furniture": "table",
-    "offset": {
-        "r": 180,
+    "hkxOffset": {
         "y": 38,
-        "z": 10
+        "z": 10,
+        "r": 180
     }
 }

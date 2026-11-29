@@ -63,9 +63,9 @@
     ],
     "tags": [],
     "furniture": "table",
-    "offset": {
-        "r": 180,
+    "hkxOffset": {
         "y": 18,
-        "z": 10
+        "z": 10,
+        "r": 180
     }
 }

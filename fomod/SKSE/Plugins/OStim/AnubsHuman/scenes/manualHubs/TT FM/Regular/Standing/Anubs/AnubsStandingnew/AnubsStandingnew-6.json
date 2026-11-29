@@ -36,7 +36,7 @@
             "autoTransitions": {
                 "climax": "AnubsStandingnew-7"
             },
-            "offset": {
+            "hkxOffset": {
                 "y": 2
             }
         },

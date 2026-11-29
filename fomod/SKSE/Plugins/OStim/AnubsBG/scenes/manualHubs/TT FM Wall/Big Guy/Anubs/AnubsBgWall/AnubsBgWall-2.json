@@ -60,7 +60,7 @@
         "bigguy"
     ],
     "furniture": "wall",
-    "offset": {
+    "hkxOffset": {
         "y": -15,
         "r": 180
     }

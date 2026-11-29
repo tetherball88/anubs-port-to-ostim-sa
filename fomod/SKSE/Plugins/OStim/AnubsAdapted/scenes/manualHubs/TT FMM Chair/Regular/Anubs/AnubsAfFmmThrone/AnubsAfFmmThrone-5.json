@@ -77,7 +77,7 @@
         "cowgirl"
     ],
     "furniture": "chair",
-    "offset": {
+    "hkxOffset": {
         "y": 15
     }
 }

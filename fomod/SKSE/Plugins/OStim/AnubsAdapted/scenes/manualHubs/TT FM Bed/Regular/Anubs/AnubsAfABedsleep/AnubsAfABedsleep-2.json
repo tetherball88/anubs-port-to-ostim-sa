@@ -56,7 +56,7 @@
     ],
     "tags": [],
     "furniture": "bed",
-    "offset": {
+    "hkxOffset": {
         "x": 15,
         "y": 17,
         "z": -40,

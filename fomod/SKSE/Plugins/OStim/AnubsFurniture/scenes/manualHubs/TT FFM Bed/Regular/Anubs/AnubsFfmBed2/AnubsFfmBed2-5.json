@@ -74,7 +74,7 @@
         "doggystyle"
     ],
     "furniture": "bed",
-    "offset": {
+    "hkxOffset": {
         "x": -20,
         "z": -44,
         "r": 180

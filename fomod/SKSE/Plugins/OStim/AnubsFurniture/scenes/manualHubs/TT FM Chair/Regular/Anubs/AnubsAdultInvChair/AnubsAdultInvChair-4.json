@@ -59,8 +59,8 @@
     ],
     "tags": [],
     "furniture": "chair",
-    "offset": {
-        "r": 180,
-        "y": 20
+    "hkxOffset": {
+        "y": 20,
+        "r": 180
     }
 }

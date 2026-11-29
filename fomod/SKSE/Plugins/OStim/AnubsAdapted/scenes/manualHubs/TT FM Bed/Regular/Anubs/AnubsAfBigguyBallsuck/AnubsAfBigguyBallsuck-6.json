@@ -45,9 +45,9 @@
         "bigguy"
     ],
     "furniture": "bed",
-    "offset": {
-        "r": 90,
+    "hkxOffset": {
         "x": -80,
-        "z": -40
+        "z": -40,
+        "r": 90
     }
 }

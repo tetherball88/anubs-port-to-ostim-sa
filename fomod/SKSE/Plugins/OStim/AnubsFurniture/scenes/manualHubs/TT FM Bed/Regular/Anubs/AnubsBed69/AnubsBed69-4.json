@@ -65,7 +65,7 @@
         "sixtynine"
     ],
     "furniture": "bed",
-    "offset": {
+    "hkxOffset": {
         "y": -53,
         "z": -40
     }

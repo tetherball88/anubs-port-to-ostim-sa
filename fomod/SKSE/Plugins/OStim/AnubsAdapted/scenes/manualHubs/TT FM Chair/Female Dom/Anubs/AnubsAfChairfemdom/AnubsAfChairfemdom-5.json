@@ -61,7 +61,7 @@
         "dom"
     ],
     "furniture": "chair",
-    "offset": {
+    "hkxOffset": {
         "r": 180
     }
 }

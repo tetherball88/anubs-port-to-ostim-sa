@@ -70,8 +70,8 @@
     ],
     "tags": [],
     "furniture": "bench",
-    "offset": {
-        "r": 180,
-        "y": 30
+    "hkxOffset": {
+        "y": 30,
+        "r": 180
     }
 }

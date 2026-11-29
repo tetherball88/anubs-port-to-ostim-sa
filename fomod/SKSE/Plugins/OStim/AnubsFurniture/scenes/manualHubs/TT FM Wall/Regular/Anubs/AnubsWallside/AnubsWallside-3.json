@@ -61,7 +61,7 @@
         "standing"
     ],
     "furniture": "wall",
-    "offset": {
+    "hkxOffset": {
         "r": 180
     }
 }

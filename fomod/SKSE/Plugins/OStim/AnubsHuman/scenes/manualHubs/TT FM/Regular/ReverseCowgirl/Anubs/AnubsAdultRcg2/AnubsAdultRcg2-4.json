@@ -42,7 +42,7 @@
                 "facingaway",
                 "kneeling"
             ],
-            "offset": {
+            "hkxOffset": {
                 "y": -1
             }
         }

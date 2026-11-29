@@ -50,7 +50,7 @@
         "dom"
     ],
     "furniture": "chair",
-    "offset": {
+    "hkxOffset": {
         "y": -7
     }
 }
