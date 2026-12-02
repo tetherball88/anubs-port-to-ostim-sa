@@ -12,7 +12,7 @@
         {
             "origin": "tt_fm_wall",
             "description": "Regular",
-            "icon": "OStim/sensual/embrace_mf",
+            "icon": "OIconForge/hubs/regular",
             "priority": 0
         },
         {

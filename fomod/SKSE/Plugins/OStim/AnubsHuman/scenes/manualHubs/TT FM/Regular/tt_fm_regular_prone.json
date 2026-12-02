@@ -11,7 +11,7 @@
         {
             "origin": "tt_fm_regular",
             "description": "Prone",
-            "icon": "OStim/sexual/prone_mf",
+            "icon": "OIconForge/hubs/prone",
             "priority": 70
         },
         {

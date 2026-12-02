@@ -11,7 +11,7 @@
         {
             "origin": "tt_fm_regular",
             "description": "Standing",
-            "icon": "OStim/sexual/legup_mf",
+            "icon": "OIconForge/hubs/standing",
             "priority": 75
         },
         {

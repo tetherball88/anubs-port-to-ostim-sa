@@ -11,7 +11,7 @@
         {
             "origin": "tt_fm_sf",
             "description": "Bed",
-            "icon": "OStim/sexual/missionary_mf",
+            "icon": "OIconForge/hubs/bed",
             "priority": 40
         },
         {

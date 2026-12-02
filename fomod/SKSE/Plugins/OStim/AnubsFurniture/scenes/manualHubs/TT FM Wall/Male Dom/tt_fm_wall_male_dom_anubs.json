@@ -12,7 +12,7 @@
         {
             "origin": "tt_fm_wall_male_dom",
             "description": "Anubs",
-            "icon": "OStim/anub_pack",
+            "icon": "OIconForge/hubs/anubs",
             "priority": 0
         },
         {

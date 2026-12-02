@@ -11,7 +11,7 @@
         {
             "origin": "tt_fm_regular",
             "description": "Spoon",
-            "icon": "OStim/sensual/spooning_mf",
+            "icon": "OIconForge/hubs/spoon",
             "priority": 35
         },
         {

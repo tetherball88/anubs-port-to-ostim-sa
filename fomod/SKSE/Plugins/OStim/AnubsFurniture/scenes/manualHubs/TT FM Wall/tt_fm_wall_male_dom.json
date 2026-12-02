@@ -12,7 +12,7 @@
         {
             "origin": "tt_fm_wall",
             "description": "Male Dom",
-            "icon": "OStim/detail/holdinghead_mf",
+            "icon": "OIconForge/hubs/male_dom",
             "priority": 10
         },
         {

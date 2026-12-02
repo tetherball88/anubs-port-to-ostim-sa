@@ -11,7 +11,7 @@
         {
             "origin": "tt_fmm",
             "description": "Spawned Furniture",
-            "icon": "OStim/objects/barstool",
+            "icon": "OIconForge/hubs/spawned_furniture",
             "priority": 30
         },
         {

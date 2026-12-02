@@ -12,7 +12,7 @@
         {
             "origin": "OStimWall2PStandingLeaningMF",
             "description": "TT FM Wall",
-            "icon": "OStim/tt_pack",
+            "icon": "OIconForge/hubs/tt_pack",
             "priority": 0
         },
         {

@@ -11,7 +11,7 @@
         {
             "origin": "tt_fm_sf",
             "description": "Other",
-            "icon": "OStim/objects/cage_f",
+            "icon": "OIconForge/hubs/other",
             "priority": 50
         },
         {

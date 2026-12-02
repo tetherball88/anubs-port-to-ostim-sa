@@ -12,7 +12,7 @@
         {
             "origin": "tt_fmm_bench_regular",
             "description": "Anubs",
-            "icon": "OStim/anub_pack",
+            "icon": "OIconForge/hubs/anubs",
             "priority": 0
         },
         {

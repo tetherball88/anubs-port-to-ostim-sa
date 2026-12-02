@@ -11,7 +11,7 @@
         {
             "origin": "tt_ffm_female_dom",
             "description": "Anubs",
-            "icon": "OStim/anub_pack",
+            "icon": "OIconForge/hubs/anubs",
             "priority": 0
         },
         {

@@ -11,7 +11,7 @@
         {
             "origin": "tt_fm_sf",
             "description": "Table",
-            "icon": "OStim/sexual/table/missionary_mf",
+            "icon": "OIconForge/hubs/table",
             "priority": 30
         },
         {

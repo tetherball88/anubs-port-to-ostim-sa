@@ -11,7 +11,7 @@
         {
             "origin": "tt_fm_regular",
             "description": "Cowgirl",
-            "icon": "OStim/sexual/cowgirl_mf",
+            "icon": "OIconForge/hubs/cowgirl",
             "priority": 40
         },
         {

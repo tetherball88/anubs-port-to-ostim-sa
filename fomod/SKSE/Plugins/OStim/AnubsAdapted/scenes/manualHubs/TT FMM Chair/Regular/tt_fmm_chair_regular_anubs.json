@@ -12,7 +12,7 @@
         {
             "origin": "tt_fmm_chair_regular",
             "description": "Anubs",
-            "icon": "OStim/anub_pack",
+            "icon": "OIconForge/hubs/anubs",
             "priority": 0
         },
         {

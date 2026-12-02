@@ -11,7 +11,7 @@
         {
             "origin": "tt_fm_sf_bench_big_guy",
             "description": "Anubs",
-            "icon": "OStim/anub_pack",
+            "icon": "OIconForge/hubs/anubs",
             "priority": 0
         },
         {

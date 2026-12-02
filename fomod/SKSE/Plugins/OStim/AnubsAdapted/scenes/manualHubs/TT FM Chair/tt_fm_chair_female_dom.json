@@ -12,7 +12,7 @@
         {
             "origin": "tt_fm_chair",
             "description": "Female Dom",
-            "icon": "OStim/detail/holdingneck_fm",
+            "icon": "OIconForge/hubs/female_dom",
             "priority": 5
         },
         {

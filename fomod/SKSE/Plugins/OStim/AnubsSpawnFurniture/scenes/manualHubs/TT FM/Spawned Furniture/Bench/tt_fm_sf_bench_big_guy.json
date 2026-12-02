@@ -11,7 +11,7 @@
         {
             "origin": "tt_fm_sf_bench",
             "description": "Big Guy",
-            "icon": "OStim/positional/princesscarry_mf",
+            "icon": "OIconForge/hubs/big_guy",
             "priority": 10
         },
         {

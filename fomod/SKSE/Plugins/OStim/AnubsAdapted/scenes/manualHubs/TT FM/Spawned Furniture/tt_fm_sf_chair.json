@@ -11,7 +11,7 @@
         {
             "origin": "tt_fm_sf",
             "description": "Chair",
-            "icon": "OStim/objects/throne_blue",
+            "icon": "OIconForge/hubs/chair",
             "priority": 0
         },
         {

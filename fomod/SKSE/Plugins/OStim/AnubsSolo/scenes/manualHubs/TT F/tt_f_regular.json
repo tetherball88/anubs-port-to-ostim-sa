@@ -11,7 +11,7 @@
         {
             "origin": "tt_f",
             "description": "Regular",
-            "icon": "OStim/positional/assup_f",
+            "icon": "OIconForge/hubs/regular",
             "priority": 0
         },
         {

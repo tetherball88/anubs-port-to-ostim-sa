@@ -11,13 +11,13 @@
         {
             "origin": "OStim2PStandingApartMF",
             "description": "TT FM",
-            "icon": "OStim/tt_pack",
+            "icon": "OIconForge/hubs/tt_pack",
             "priority": 0
         },
         {
             "origin": "OStim2PBothLyingMF",
             "description": "TT FM",
-            "icon": "OStim/tt_pack",
+            "icon": "OIconForge/hubs/tt_pack",
             "priority": 0
         },
         {

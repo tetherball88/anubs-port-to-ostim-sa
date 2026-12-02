@@ -11,7 +11,7 @@
         {
             "origin": "tt_fm_sf",
             "description": "Bench",
-            "icon": "OStim/sensual/restinghead_sitting_mf",
+            "icon": "OIconForge/hubs/bench",
             "priority": 20
         },
         {

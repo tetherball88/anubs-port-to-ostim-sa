@@ -12,7 +12,7 @@
         {
             "origin": "tt_fm_wall",
             "description": "Big Guy",
-            "icon": "OStim/positional/princesscarry_mf",
+            "icon": "OIconForge/hubs/big_guy",
             "priority": 20
         },
         {

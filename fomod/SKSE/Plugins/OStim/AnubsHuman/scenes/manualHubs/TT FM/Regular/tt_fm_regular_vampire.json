@@ -11,7 +11,7 @@
         {
             "origin": "tt_fm_regular",
             "description": "Vampire",
-            "icon": "OStim/sensual/vampirebite",
+            "icon": "OIconForge/hubs/vampire",
             "priority": 80
         },
         {

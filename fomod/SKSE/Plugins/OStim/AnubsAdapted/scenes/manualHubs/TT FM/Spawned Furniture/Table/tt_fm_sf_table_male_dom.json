@@ -11,7 +11,7 @@
         {
             "origin": "tt_fm_sf_table",
             "description": "Male Dom",
-            "icon": "OStim/detail/holdingneck_mf",
+            "icon": "OIconForge/hubs/male_dom",
             "priority": 10
         },
         {

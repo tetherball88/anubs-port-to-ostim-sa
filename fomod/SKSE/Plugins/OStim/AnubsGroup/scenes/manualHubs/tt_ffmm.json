@@ -11,13 +11,13 @@
         {
             "origin": "OStim4PStandingMMFF",
             "description": "TT FFMM",
-            "icon": "OStim/tt_pack",
+            "icon": "OIconForge/hubs/tt_pack",
             "priority": 0
         },
         {
             "origin": "OStim4PLyingMMFF",
             "description": "TT FFMM",
-            "icon": "OStim/tt_pack",
+            "icon": "OIconForge/hubs/tt_pack",
             "priority": 0
         },
         {

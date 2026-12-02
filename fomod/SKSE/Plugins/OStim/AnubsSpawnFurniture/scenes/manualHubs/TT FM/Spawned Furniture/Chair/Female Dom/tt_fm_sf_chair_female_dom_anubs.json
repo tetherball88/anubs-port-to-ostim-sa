@@ -11,7 +11,7 @@
         {
             "origin": "tt_fm_sf_chair_female_dom",
             "description": "Anubs",
-            "icon": "OStim/anub_pack",
+            "icon": "OIconForge/hubs/anubs",
             "priority": 0
         },
         {
