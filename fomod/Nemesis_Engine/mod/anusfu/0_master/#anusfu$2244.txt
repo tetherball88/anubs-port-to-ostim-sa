@@ -1,0 +1,25 @@
+		<hkobject name="#anusfu$2244" class="hkbStateMachineEventPropertyArray" signature="0xb07b4388">
+			<hkparam name="events" numelements="4">
+				<hkobject>
+					<hkparam name="id">937</hkparam>
+					<hkparam name="payload">#anusfu$2242</hkparam>
+				</hkobject>
+
+				<hkobject>
+					<hkparam name="id">936</hkparam>
+					<hkparam name="payload">#anusfu$2242</hkparam>
+				</hkobject>
+
+				<hkobject>
+					<hkparam name="id">937</hkparam>
+					<hkparam name="payload">#anusfu$2243</hkparam>
+				</hkobject>
+
+				<hkobject>
+					<hkparam name="id">936</hkparam>
+					<hkparam name="payload">#anusfu$2243</hkparam>
+				</hkobject>
+
+			</hkparam>
+		</hkobject>
+

@@ -1,0 +1,10 @@
+		<hkobject name="#anuafu$1757" class="hkbStateMachineEventPropertyArray" signature="0xb07b4388">
+			<hkparam name="events" numelements="1">
+				<hkobject>
+					<hkparam name="id">543</hkparam>
+					<hkparam name="payload">null</hkparam>
+				</hkobject>
+
+			</hkparam>
+		</hkobject>
+

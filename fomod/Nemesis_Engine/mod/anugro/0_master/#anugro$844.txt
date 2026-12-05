@@ -1,0 +1,4 @@
+		<hkobject name="#anugro$844" class="hkbStringEventPayload" signature="0xed04256a">
+			<hkparam name="data">AOcuffR</hkparam>
+		</hkobject>
+

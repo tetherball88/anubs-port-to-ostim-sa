@@ -1,0 +1,4 @@
+		<hkobject name="#anuafu$1472" class="hkbStringEventPayload" signature="0xed04256a">
+			<hkparam name="data">AnubKey1</hkparam>
+		</hkobject>
+

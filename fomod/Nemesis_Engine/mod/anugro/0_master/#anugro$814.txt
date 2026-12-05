@@ -1,0 +1,13 @@
+		<hkobject name="#anugro$814" class="hkbStateMachineStateInfo" signature="0xed7f9d0">
+			<hkparam name="variableBindingSet">null</hkparam>
+			<hkparam name="listeners" numelements="0"></hkparam>
+			<hkparam name="enterNotifyEvents">#anugro$819</hkparam>
+			<hkparam name="exitNotifyEvents">#anugro$820</hkparam>
+			<hkparam name="transitions">null</hkparam>
+			<hkparam name="generator">#anugro$815</hkparam>
+			<hkparam name="name">AnubsGroup_Anim263</hkparam>
+			<hkparam name="stateId">263</hkparam>
+			<hkparam name="probability">1.000000</hkparam>
+			<hkparam name="enable">true</hkparam>
+		</hkobject>
+

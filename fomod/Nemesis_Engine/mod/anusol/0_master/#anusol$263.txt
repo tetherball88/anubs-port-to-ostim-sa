@@ -1,0 +1,65 @@
+		<hkobject name="#anusol$263" class="hkbStateMachineEventPropertyArray" signature="0xb07b4388">
+			<hkparam name="events" numelements="12">
+				<hkobject>
+					<hkparam name="id">937</hkparam>
+					<hkparam name="payload">#anusol$257</hkparam>
+				</hkobject>
+
+				<hkobject>
+					<hkparam name="id">936</hkparam>
+					<hkparam name="payload">#anusol$257</hkparam>
+				</hkobject>
+
+				<hkobject>
+					<hkparam name="id">937</hkparam>
+					<hkparam name="payload">#anusol$258</hkparam>
+				</hkobject>
+
+				<hkobject>
+					<hkparam name="id">936</hkparam>
+					<hkparam name="payload">#anusol$258</hkparam>
+				</hkobject>
+
+				<hkobject>
+					<hkparam name="id">937</hkparam>
+					<hkparam name="payload">#anusol$259</hkparam>
+				</hkobject>
+
+				<hkobject>
+					<hkparam name="id">936</hkparam>
+					<hkparam name="payload">#anusol$259</hkparam>
+				</hkobject>
+
+				<hkobject>
+					<hkparam name="id">937</hkparam>
+					<hkparam name="payload">#anusol$260</hkparam>
+				</hkobject>
+
+				<hkobject>
+					<hkparam name="id">936</hkparam>
+					<hkparam name="payload">#anusol$260</hkparam>
+				</hkobject>
+
+				<hkobject>
+					<hkparam name="id">937</hkparam>
+					<hkparam name="payload">#anusol$261</hkparam>
+				</hkobject>
+
+				<hkobject>
+					<hkparam name="id">936</hkparam>
+					<hkparam name="payload">#anusol$261</hkparam>
+				</hkobject>
+
+				<hkobject>
+					<hkparam name="id">937</hkparam>
+					<hkparam name="payload">#anusol$262</hkparam>
+				</hkobject>
+
+				<hkobject>
+					<hkparam name="id">936</hkparam>
+					<hkparam name="payload">#anusol$262</hkparam>
+				</hkobject>
+
+			</hkparam>
+		</hkobject>
+

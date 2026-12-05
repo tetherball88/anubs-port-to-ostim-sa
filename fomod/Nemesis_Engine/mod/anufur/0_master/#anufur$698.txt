@@ -1,0 +1,4 @@
+		<hkobject name="#anufur$698" class="hkbStringEventPayload" signature="0xed04256a">
+			<hkparam name="data">SGblindfold</hkparam>
+		</hkobject>
+

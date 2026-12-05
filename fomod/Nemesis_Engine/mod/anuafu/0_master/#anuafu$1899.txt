@@ -1,0 +1,4 @@
+		<hkobject name="#anuafu$1899" class="hkbStringEventPayload" signature="0xed04256a">
+			<hkparam name="data">AOWristropeA</hkparam>
+		</hkobject>
+

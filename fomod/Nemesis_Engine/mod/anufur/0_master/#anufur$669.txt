@@ -1,0 +1,4 @@
+		<hkobject name="#anufur$669" class="hkbStringEventPayload" signature="0xed04256a">
+			<hkparam name="data">SGwall</hkparam>
+		</hkobject>
+

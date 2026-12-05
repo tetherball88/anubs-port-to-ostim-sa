@@ -1,0 +1,27 @@
+		<hkobject name="#anubgu$1" class="hkbStateMachine" signature="0x816c1dcb">
+			<hkparam name="variableBindingSet">null</hkparam>
+			<hkparam name="userData">0</hkparam>
+			<hkparam name="name">AnubsBG_Root</hkparam>
+			<hkparam name="eventToSendWhenStateOrTransitionChanges">
+				<hkobject>
+					<hkparam name="id">-1</hkparam>
+					<hkparam name="payload">null</hkparam>
+				</hkobject>
+			</hkparam>
+			<hkparam name="startStateChooser">null</hkparam>
+			<hkparam name="startStateId">0</hkparam>
+			<hkparam name="returnToPreviousStateEventId">-1</hkparam>
+			<hkparam name="randomTransitionEventId">-1</hkparam>
+			<hkparam name="transitionToNextHigherStateEventId">-1</hkparam>
+			<hkparam name="transitionToNextLowerStateEventId">-1</hkparam>
+			<hkparam name="syncVariableIndex">-1</hkparam>
+			<hkparam name="wrapAroundStateId">false</hkparam>
+			<hkparam name="maxSimultaneousTransitions">32</hkparam>
+			<hkparam name="startStateMode">START_STATE_MODE_DEFAULT</hkparam>
+			<hkparam name="selfTransitionMode">SELF_TRANSITION_MODE_NO_TRANSITION</hkparam>
+			<hkparam name="states" numelements="114">
+				#anubgu$4 #anubgu$10 #anubgu$13 #anubgu$16 #anubgu$19 #anubgu$22 #anubgu$25 #anubgu$28 #anubgu$31 #anubgu$34 #anubgu$37 #anubgu$40 #anubgu$43 #anubgu$46 #anubgu$49 #anubgu$52 #anubgu$55 #anubgu$58 #anubgu$61 #anubgu$64 #anubgu$67 #anubgu$70 #anubgu$73 #anubgu$76 #anubgu$79 #anubgu$82 #anubgu$85 #anubgu$88 #anubgu$91 #anubgu$94 #anubgu$97 #anubgu$100 #anubgu$103 #anubgu$106 #anubgu$109 #anubgu$112 #anubgu$115 #anubgu$118 #anubgu$121 #anubgu$124 #anubgu$127 #anubgu$130 #anubgu$133 #anubgu$136 #anubgu$139 #anubgu$142 #anubgu$145 #anubgu$148 #anubgu$151 #anubgu$154 #anubgu$157 #anubgu$160 #anubgu$163 #anubgu$166 #anubgu$169 #anubgu$172 #anubgu$175 #anubgu$178 #anubgu$181 #anubgu$184 #anubgu$187 #anubgu$190 #anubgu$193 #anubgu$196 #anubgu$199 #anubgu$202 #anubgu$205 #anubgu$208 #anubgu$211 #anubgu$214 #anubgu$217 #anubgu$220 #anubgu$223 #anubgu$226 #anubgu$229 #anubgu$232 #anubgu$235 #anubgu$238 #anubgu$241 #anubgu$244 #anubgu$247 #anubgu$250 #anubgu$253 #anubgu$256 #anubgu$259 #anubgu$262 #anubgu$265 #anubgu$268 #anubgu$271 #anubgu$274 #anubgu$277 #anubgu$280 #anubgu$283 #anubgu$286 #anubgu$289 #anubgu$292 #anubgu$295 #anubgu$298 #anubgu$301 #anubgu$304 #anubgu$307 #anubgu$310 #anubgu$313 #anubgu$316 #anubgu$319 #anubgu$322 #anubgu$325 #anubgu$328 #anubgu$331 #anubgu$334 #anubgu$337 #anubgu$340 #anubgu$343 #anubgu$346
+			</hkparam>
+			<hkparam name="wildcardTransitions">#anubgu$349</hkparam>
+		</hkobject>
+

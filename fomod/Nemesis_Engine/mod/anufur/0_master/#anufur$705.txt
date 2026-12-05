@@ -1,0 +1,4 @@
+		<hkobject name="#anufur$705" class="hkbStringEventPayload" signature="0xed04256a">
+			<hkparam name="data">SGbottom2</hkparam>
+		</hkobject>
+

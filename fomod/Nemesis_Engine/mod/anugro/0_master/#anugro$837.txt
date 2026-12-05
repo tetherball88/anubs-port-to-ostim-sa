@@ -1,0 +1,4 @@
+		<hkobject name="#anugro$837" class="hkbStringEventPayload" signature="0xed04256a">
+			<hkparam name="data">AOdagger2</hkparam>
+		</hkobject>
+

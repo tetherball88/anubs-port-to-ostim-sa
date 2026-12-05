@@ -1,0 +1,4 @@
+		<hkobject name="#anugro$939" class="hkbStringEventPayload" signature="0xed04256a">
+			<hkparam name="data">Yoke_Anub</hkparam>
+		</hkobject>
+

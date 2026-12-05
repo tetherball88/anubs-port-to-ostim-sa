@@ -1,0 +1,27 @@
+		<hkobject name="#anudom$1" class="hkbStateMachine" signature="0x816c1dcb">
+			<hkparam name="variableBindingSet">null</hkparam>
+			<hkparam name="userData">0</hkparam>
+			<hkparam name="name">AnubsDom_Root</hkparam>
+			<hkparam name="eventToSendWhenStateOrTransitionChanges">
+				<hkobject>
+					<hkparam name="id">-1</hkparam>
+					<hkparam name="payload">null</hkparam>
+				</hkobject>
+			</hkparam>
+			<hkparam name="startStateChooser">null</hkparam>
+			<hkparam name="startStateId">0</hkparam>
+			<hkparam name="returnToPreviousStateEventId">-1</hkparam>
+			<hkparam name="randomTransitionEventId">-1</hkparam>
+			<hkparam name="transitionToNextHigherStateEventId">-1</hkparam>
+			<hkparam name="transitionToNextLowerStateEventId">-1</hkparam>
+			<hkparam name="syncVariableIndex">-1</hkparam>
+			<hkparam name="wrapAroundStateId">false</hkparam>
+			<hkparam name="maxSimultaneousTransitions">32</hkparam>
+			<hkparam name="startStateMode">START_STATE_MODE_DEFAULT</hkparam>
+			<hkparam name="selfTransitionMode">SELF_TRANSITION_MODE_NO_TRANSITION</hkparam>
+			<hkparam name="states" numelements="204">
+				#anudom$4 #anudom$10 #anudom$13 #anudom$16 #anudom$19 #anudom$22 #anudom$25 #anudom$28 #anudom$31 #anudom$34 #anudom$37 #anudom$40 #anudom$43 #anudom$46 #anudom$49 #anudom$52 #anudom$55 #anudom$58 #anudom$61 #anudom$64 #anudom$67 #anudom$70 #anudom$73 #anudom$76 #anudom$79 #anudom$82 #anudom$85 #anudom$88 #anudom$91 #anudom$94 #anudom$97 #anudom$100 #anudom$103 #anudom$106 #anudom$109 #anudom$112 #anudom$115 #anudom$118 #anudom$121 #anudom$124 #anudom$127 #anudom$130 #anudom$133 #anudom$136 #anudom$139 #anudom$142 #anudom$145 #anudom$148 #anudom$151 #anudom$154 #anudom$157 #anudom$160 #anudom$163 #anudom$166 #anudom$169 #anudom$172 #anudom$175 #anudom$178 #anudom$181 #anudom$184 #anudom$187 #anudom$190 #anudom$193 #anudom$196 #anudom$199 #anudom$202 #anudom$205 #anudom$208 #anudom$211 #anudom$214 #anudom$217 #anudom$220 #anudom$223 #anudom$226 #anudom$229 #anudom$232 #anudom$235 #anudom$238 #anudom$241 #anudom$244 #anudom$247 #anudom$250 #anudom$253 #anudom$256 #anudom$259 #anudom$262 #anudom$265 #anudom$268 #anudom$271 #anudom$274 #anudom$277 #anudom$280 #anudom$283 #anudom$286 #anudom$289 #anudom$292 #anudom$295 #anudom$298 #anudom$301 #anudom$304 #anudom$307 #anudom$310 #anudom$313 #anudom$316 #anudom$319 #anudom$322 #anudom$325 #anudom$328 #anudom$331 #anudom$334 #anudom$337 #anudom$340 #anudom$343 #anudom$346 #anudom$349 #anudom$352 #anudom$355 #anudom$358 #anudom$361 #anudom$364 #anudom$367 #anudom$370 #anudom$373 #anudom$376 #anudom$379 #anudom$382 #anudom$385 #anudom$388 #anudom$391 #anudom$394 #anudom$397 #anudom$400 #anudom$403 #anudom$406 #anudom$409 #anudom$412 #anudom$415 #anudom$418 #anudom$421 #anudom$424 #anudom$427 #anudom$430 #anudom$433 #anudom$436 #anudom$443 #anudom$450 #anudom$457 #anudom$464 #anudom$471 #anudom$477 #anudom$483 #anudom$489 #anudom$495 #anudom$501 #anudom$507 #anudom$513 #anudom$519 #anudom$525 #anudom$531 #anudom$537 #anudom$543 #anudom$549 #anudom$555 #anudom$562 #anudom$569 #anudom$576 #anudom$583 #anudom$590 #anudom$597 #anudom$604 #anudom$611 #anudom$618 #anudom$625 #anudom$632 #anudom$638 #anudom$644 #anudom$650 #anudom$657 #anudom$663 #anudom$669 #anudom$675 #anudom$681 #anudom$687 #anudom$693 #anudom$699 #anudom$705 #anudom$711 #anudom$717 #anudom$723 #anudom$729 #anudom$735 #anudom$742 #anudom$749 #anudom$756 #anudom$763 #anudom$770 #anudom$777 #anudom$784 #anudom$791 #anudom$798 #anudom$805 #anudom$812 #anudom$819 #anudom$826
+			</hkparam>
+			<hkparam name="wildcardTransitions">#anudom$833</hkparam>
+		</hkobject>
+

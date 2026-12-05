@@ -1,0 +1,4 @@
+		<hkobject name="#anules$238" class="hkbStringEventPayload" signature="0xed04256a">
+			<hkparam name="data">doubledildoANUB</hkparam>
+		</hkobject>
+

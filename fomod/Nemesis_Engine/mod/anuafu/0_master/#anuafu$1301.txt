@@ -1,0 +1,4 @@
+		<hkobject name="#anuafu$1301" class="hkbStringEventPayload" signature="0xed04256a">
+			<hkparam name="data">RuneSoulgemSMALL</hkparam>
+		</hkobject>
+

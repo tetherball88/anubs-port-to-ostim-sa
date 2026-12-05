@@ -1,0 +1,4 @@
+		<hkobject name="#anusfu$2345" class="hkbStringEventPayload" signature="0xed04256a">
+			<hkparam name="data">AOThroneR</hkparam>
+		</hkobject>
+

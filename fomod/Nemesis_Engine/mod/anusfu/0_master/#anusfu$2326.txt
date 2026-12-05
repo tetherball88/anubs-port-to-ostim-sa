@@ -1,0 +1,4 @@
+		<hkobject name="#anusfu$2326" class="hkbStringEventPayload" signature="0xed04256a">
+			<hkparam name="data">Anubchain3</hkparam>
+		</hkobject>
+

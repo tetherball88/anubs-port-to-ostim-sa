@@ -1,0 +1,27 @@
+		<hkobject name="#anusol$1" class="hkbStateMachine" signature="0x816c1dcb">
+			<hkparam name="variableBindingSet">null</hkparam>
+			<hkparam name="userData">0</hkparam>
+			<hkparam name="name">AnubsSolo_Root</hkparam>
+			<hkparam name="eventToSendWhenStateOrTransitionChanges">
+				<hkobject>
+					<hkparam name="id">-1</hkparam>
+					<hkparam name="payload">null</hkparam>
+				</hkobject>
+			</hkparam>
+			<hkparam name="startStateChooser">null</hkparam>
+			<hkparam name="startStateId">0</hkparam>
+			<hkparam name="returnToPreviousStateEventId">-1</hkparam>
+			<hkparam name="randomTransitionEventId">-1</hkparam>
+			<hkparam name="transitionToNextHigherStateEventId">-1</hkparam>
+			<hkparam name="transitionToNextLowerStateEventId">-1</hkparam>
+			<hkparam name="syncVariableIndex">-1</hkparam>
+			<hkparam name="wrapAroundStateId">false</hkparam>
+			<hkparam name="maxSimultaneousTransitions">32</hkparam>
+			<hkparam name="startStateMode">START_STATE_MODE_DEFAULT</hkparam>
+			<hkparam name="selfTransitionMode">SELF_TRANSITION_MODE_NO_TRANSITION</hkparam>
+			<hkparam name="states" numelements="44">
+				#anusol$4 #anusol$10 #anusol$13 #anusol$16 #anusol$19 #anusol$22 #anusol$28 #anusol$34 #anusol$40 #anusol$46 #anusol$53 #anusol$60 #anusol$67 #anusol$74 #anusol$81 #anusol$88 #anusol$95 #anusol$101 #anusol$107 #anusol$113 #anusol$119 #anusol$125 #anusol$132 #anusol$138 #anusol$144 #anusol$150 #anusol$156 #anusol$162 #anusol$171 #anusol$180 #anusol$189 #anusol$198 #anusol$207 #anusol$216 #anusol$225 #anusol$234 #anusol$243 #anusol$254 #anusol$265 #anusol$276 #anusol$287 #anusol$298 #anusol$309 #anusol$320
+			</hkparam>
+			<hkparam name="wildcardTransitions">#anusol$331</hkparam>
+		</hkobject>
+

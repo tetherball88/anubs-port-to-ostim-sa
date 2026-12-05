@@ -1,0 +1,4 @@
+		<hkobject name="#anugro$915" class="hkbStringEventPayload" signature="0xed04256a">
+			<hkparam name="data">AOmagickdildo2</hkparam>
+		</hkobject>
+

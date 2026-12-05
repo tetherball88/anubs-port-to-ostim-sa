@@ -1,0 +1,4 @@
+		<hkobject name="#anusol$98" class="hkbStringEventPayload" signature="0xed04256a">
+			<hkparam name="data">DildoHorse1</hkparam>
+		</hkobject>
+

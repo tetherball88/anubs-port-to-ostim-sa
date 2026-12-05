@@ -1,0 +1,4 @@
+		<hkobject name="#anudom$559" class="hkbStringEventPayload" signature="0xed04256a">
+			<hkparam name="data">AOruneB</hkparam>
+		</hkobject>
+

@@ -1,0 +1,8 @@
+		<hkobject name="#anuafu$5" class="hkbModifierGenerator" signature="0x1f81fae6">
+			<hkparam name="variableBindingSet">null</hkparam>
+			<hkparam name="userData">1</hkparam>
+			<hkparam name="name">AnubsAdapted_Modifier8</hkparam>
+			<hkparam name="modifier">#anuafu$8</hkparam>
+			<hkparam name="generator">#anuafu$1</hkparam>
+		</hkobject>
+

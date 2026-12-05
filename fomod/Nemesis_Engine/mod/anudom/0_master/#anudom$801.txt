@@ -1,0 +1,4 @@
+		<hkobject name="#anudom$801" class="hkbStringEventPayload" signature="0xed04256a">
+			<hkparam name="data">AnubFWristRopeL</hkparam>
+		</hkobject>
+

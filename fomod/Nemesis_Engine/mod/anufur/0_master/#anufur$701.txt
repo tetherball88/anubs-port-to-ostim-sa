@@ -1,0 +1,13 @@
+		<hkobject name="#anufur$701" class="hkbStateMachineStateInfo" signature="0xed7f9d0">
+			<hkparam name="variableBindingSet">null</hkparam>
+			<hkparam name="listeners" numelements="0"></hkparam>
+			<hkparam name="enterNotifyEvents">#anufur$706</hkparam>
+			<hkparam name="exitNotifyEvents">#anufur$707</hkparam>
+			<hkparam name="transitions">null</hkparam>
+			<hkparam name="generator">#anufur$702</hkparam>
+			<hkparam name="name">AnubsFurniture_Anim218</hkparam>
+			<hkparam name="stateId">218</hkparam>
+			<hkparam name="probability">1.000000</hkparam>
+			<hkparam name="enable">true</hkparam>
+		</hkobject>
+

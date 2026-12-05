@@ -1,0 +1,13 @@
+		<hkobject name="#anudom$687" class="hkbStateMachineStateInfo" signature="0xed7f9d0">
+			<hkparam name="variableBindingSet">null</hkparam>
+			<hkparam name="listeners" numelements="0"></hkparam>
+			<hkparam name="enterNotifyEvents">#anudom$691</hkparam>
+			<hkparam name="exitNotifyEvents">#anudom$692</hkparam>
+			<hkparam name="transitions">null</hkparam>
+			<hkparam name="generator">#anudom$688</hkparam>
+			<hkparam name="name">AnubsDom_Anim182</hkparam>
+			<hkparam name="stateId">182</hkparam>
+			<hkparam name="probability">1.000000</hkparam>
+			<hkparam name="enable">true</hkparam>
+		</hkobject>
+

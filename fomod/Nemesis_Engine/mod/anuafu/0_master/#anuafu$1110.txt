@@ -1,0 +1,4 @@
+		<hkobject name="#anuafu$1110" class="hkbStringEventPayload" signature="0xed04256a">
+			<hkparam name="data">aoragbend2</hkparam>
+		</hkobject>
+

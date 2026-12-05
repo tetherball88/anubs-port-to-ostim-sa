@@ -1,0 +1,4 @@
+		<hkobject name="#anusol$238" class="hkbStringEventPayload" signature="0xed04256a">
+			<hkparam name="data">Jkkibel1</hkparam>
+		</hkobject>
+

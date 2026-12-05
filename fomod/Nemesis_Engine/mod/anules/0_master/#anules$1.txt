@@ -1,0 +1,27 @@
+		<hkobject name="#anules$1" class="hkbStateMachine" signature="0x816c1dcb">
+			<hkparam name="variableBindingSet">null</hkparam>
+			<hkparam name="userData">0</hkparam>
+			<hkparam name="name">AnubsLesbian_Root</hkparam>
+			<hkparam name="eventToSendWhenStateOrTransitionChanges">
+				<hkobject>
+					<hkparam name="id">-1</hkparam>
+					<hkparam name="payload">null</hkparam>
+				</hkobject>
+			</hkparam>
+			<hkparam name="startStateChooser">null</hkparam>
+			<hkparam name="startStateId">0</hkparam>
+			<hkparam name="returnToPreviousStateEventId">-1</hkparam>
+			<hkparam name="randomTransitionEventId">-1</hkparam>
+			<hkparam name="transitionToNextHigherStateEventId">-1</hkparam>
+			<hkparam name="transitionToNextLowerStateEventId">-1</hkparam>
+			<hkparam name="syncVariableIndex">-1</hkparam>
+			<hkparam name="wrapAroundStateId">false</hkparam>
+			<hkparam name="maxSimultaneousTransitions">32</hkparam>
+			<hkparam name="startStateMode">START_STATE_MODE_DEFAULT</hkparam>
+			<hkparam name="selfTransitionMode">SELF_TRANSITION_MODE_NO_TRANSITION</hkparam>
+			<hkparam name="states" numelements="68">
+				#anules$4 #anules$10 #anules$13 #anules$16 #anules$19 #anules$22 #anules$25 #anules$28 #anules$31 #anules$34 #anules$37 #anules$40 #anules$43 #anules$46 #anules$49 #anules$52 #anules$55 #anules$58 #anules$61 #anules$64 #anules$67 #anules$70 #anules$73 #anules$76 #anules$79 #anules$82 #anules$85 #anules$88 #anules$91 #anules$94 #anules$97 #anules$100 #anules$103 #anules$106 #anules$109 #anules$112 #anules$115 #anules$118 #anules$121 #anules$124 #anules$127 #anules$130 #anules$133 #anules$136 #anules$139 #anules$142 #anules$145 #anules$148 #anules$151 #anules$154 #anules$157 #anules$160 #anules$163 #anules$166 #anules$169 #anules$172 #anules$175 #anules$182 #anules$189 #anules$196 #anules$203 #anules$210 #anules$217 #anules$223 #anules$229 #anules$235 #anules$241 #anules$247
+			</hkparam>
+			<hkparam name="wildcardTransitions">#anules$253</hkparam>
+		</hkobject>
+

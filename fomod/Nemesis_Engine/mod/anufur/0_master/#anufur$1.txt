@@ -1,0 +1,27 @@
+		<hkobject name="#anufur$1" class="hkbStateMachine" signature="0x816c1dcb">
+			<hkparam name="variableBindingSet">null</hkparam>
+			<hkparam name="userData">0</hkparam>
+			<hkparam name="name">AnubsFurniture_Root</hkparam>
+			<hkparam name="eventToSendWhenStateOrTransitionChanges">
+				<hkobject>
+					<hkparam name="id">-1</hkparam>
+					<hkparam name="payload">null</hkparam>
+				</hkobject>
+			</hkparam>
+			<hkparam name="startStateChooser">null</hkparam>
+			<hkparam name="startStateId">0</hkparam>
+			<hkparam name="returnToPreviousStateEventId">-1</hkparam>
+			<hkparam name="randomTransitionEventId">-1</hkparam>
+			<hkparam name="transitionToNextHigherStateEventId">-1</hkparam>
+			<hkparam name="transitionToNextLowerStateEventId">-1</hkparam>
+			<hkparam name="syncVariableIndex">-1</hkparam>
+			<hkparam name="wrapAroundStateId">false</hkparam>
+			<hkparam name="maxSimultaneousTransitions">32</hkparam>
+			<hkparam name="startStateMode">START_STATE_MODE_DEFAULT</hkparam>
+			<hkparam name="selfTransitionMode">SELF_TRANSITION_MODE_NO_TRANSITION</hkparam>
+			<hkparam name="states" numelements="220">
+				#anufur$4 #anufur$10 #anufur$13 #anufur$16 #anufur$19 #anufur$22 #anufur$25 #anufur$28 #anufur$31 #anufur$34 #anufur$37 #anufur$40 #anufur$43 #anufur$46 #anufur$49 #anufur$52 #anufur$55 #anufur$58 #anufur$61 #anufur$64 #anufur$67 #anufur$70 #anufur$73 #anufur$76 #anufur$79 #anufur$82 #anufur$85 #anufur$88 #anufur$91 #anufur$94 #anufur$97 #anufur$100 #anufur$103 #anufur$106 #anufur$109 #anufur$112 #anufur$115 #anufur$118 #anufur$121 #anufur$124 #anufur$127 #anufur$130 #anufur$133 #anufur$136 #anufur$139 #anufur$142 #anufur$145 #anufur$148 #anufur$151 #anufur$154 #anufur$157 #anufur$160 #anufur$163 #anufur$166 #anufur$169 #anufur$172 #anufur$175 #anufur$178 #anufur$181 #anufur$184 #anufur$187 #anufur$190 #anufur$193 #anufur$196 #anufur$199 #anufur$202 #anufur$205 #anufur$208 #anufur$211 #anufur$214 #anufur$217 #anufur$220 #anufur$223 #anufur$226 #anufur$229 #anufur$232 #anufur$235 #anufur$238 #anufur$241 #anufur$244 #anufur$247 #anufur$250 #anufur$253 #anufur$256 #anufur$259 #anufur$262 #anufur$265 #anufur$268 #anufur$271 #anufur$274 #anufur$277 #anufur$280 #anufur$283 #anufur$286 #anufur$289 #anufur$292 #anufur$295 #anufur$298 #anufur$301 #anufur$304 #anufur$307 #anufur$310 #anufur$313 #anufur$316 #anufur$319 #anufur$322 #anufur$325 #anufur$328 #anufur$331 #anufur$334 #anufur$337 #anufur$340 #anufur$343 #anufur$346 #anufur$349 #anufur$352 #anufur$355 #anufur$358 #anufur$361 #anufur$364 #anufur$367 #anufur$370 #anufur$373 #anufur$376 #anufur$379 #anufur$382 #anufur$385 #anufur$388 #anufur$391 #anufur$394 #anufur$397 #anufur$400 #anufur$403 #anufur$406 #anufur$409 #anufur$412 #anufur$415 #anufur$418 #anufur$421 #anufur$424 #anufur$427 #anufur$430 #anufur$433 #anufur$436 #anufur$439 #anufur$442 #anufur$445 #anufur$448 #anufur$451 #anufur$454 #anufur$457 #anufur$460 #anufur$463 #anufur$466 #anufur$469 #anufur$472 #anufur$475 #anufur$478 #anufur$481 #anufur$484 #anufur$487 #anufur$490 #anufur$493 #anufur$496 #anufur$499 #anufur$502 #anufur$505 #anufur$508 #anufur$511 #anufur$514 #anufur$517 #anufur$520 #anufur$523 #anufur$526 #anufur$529 #anufur$532 #anufur$535 #anufur$538 #anufur$541 #anufur$544 #anufur$547 #anufur$550 #anufur$553 #anufur$556 #anufur$559 #anufur$562 #anufur$565 #anufur$568 #anufur$571 #anufur$574 #anufur$577 #anufur$580 #anufur$583 #anufur$586 #anufur$589 #anufur$592 #anufur$595 #anufur$598 #anufur$601 #anufur$604 #anufur$607 #anufur$610 #anufur$613 #anufur$616 #anufur$619 #anufur$622 #anufur$625 #anufur$628 #anufur$631 #anufur$638 #anufur$645 #anufur$652 #anufur$659 #anufur$666 #anufur$673 #anufur$680 #anufur$687 #anufur$694 #anufur$701 #anufur$708
+			</hkparam>
+			<hkparam name="wildcardTransitions">#anufur$715</hkparam>
+		</hkobject>
+

@@ -1,0 +1,4 @@
+		<hkobject name="#anusfu$2070" class="hkbStringEventPayload" signature="0xed04256a">
+			<hkparam name="data">AnubMassageTable</hkparam>
+		</hkobject>
+

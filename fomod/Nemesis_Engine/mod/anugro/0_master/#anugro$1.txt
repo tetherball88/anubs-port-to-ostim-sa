@@ -1,0 +1,27 @@
+		<hkobject name="#anugro$1" class="hkbStateMachine" signature="0x816c1dcb">
+			<hkparam name="variableBindingSet">null</hkparam>
+			<hkparam name="userData">0</hkparam>
+			<hkparam name="name">AnubsGroup_Root</hkparam>
+			<hkparam name="eventToSendWhenStateOrTransitionChanges">
+				<hkobject>
+					<hkparam name="id">-1</hkparam>
+					<hkparam name="payload">null</hkparam>
+				</hkobject>
+			</hkparam>
+			<hkparam name="startStateChooser">null</hkparam>
+			<hkparam name="startStateId">0</hkparam>
+			<hkparam name="returnToPreviousStateEventId">-1</hkparam>
+			<hkparam name="randomTransitionEventId">-1</hkparam>
+			<hkparam name="transitionToNextHigherStateEventId">-1</hkparam>
+			<hkparam name="transitionToNextLowerStateEventId">-1</hkparam>
+			<hkparam name="syncVariableIndex">-1</hkparam>
+			<hkparam name="wrapAroundStateId">false</hkparam>
+			<hkparam name="maxSimultaneousTransitions">32</hkparam>
+			<hkparam name="startStateMode">START_STATE_MODE_DEFAULT</hkparam>
+			<hkparam name="selfTransitionMode">SELF_TRANSITION_MODE_NO_TRANSITION</hkparam>
+			<hkparam name="states" numelements="285">
+				#anugro$4 #anugro$10 #anugro$13 #anugro$16 #anugro$19 #anugro$22 #anugro$25 #anugro$28 #anugro$31 #anugro$34 #anugro$37 #anugro$40 #anugro$43 #anugro$46 #anugro$49 #anugro$52 #anugro$55 #anugro$58 #anugro$61 #anugro$64 #anugro$67 #anugro$70 #anugro$73 #anugro$76 #anugro$79 #anugro$82 #anugro$85 #anugro$88 #anugro$91 #anugro$94 #anugro$97 #anugro$100 #anugro$103 #anugro$106 #anugro$109 #anugro$112 #anugro$115 #anugro$118 #anugro$121 #anugro$124 #anugro$127 #anugro$130 #anugro$133 #anugro$136 #anugro$139 #anugro$142 #anugro$145 #anugro$148 #anugro$151 #anugro$154 #anugro$157 #anugro$160 #anugro$163 #anugro$166 #anugro$169 #anugro$172 #anugro$175 #anugro$178 #anugro$181 #anugro$184 #anugro$187 #anugro$190 #anugro$193 #anugro$196 #anugro$199 #anugro$202 #anugro$205 #anugro$208 #anugro$211 #anugro$214 #anugro$217 #anugro$220 #anugro$223 #anugro$226 #anugro$229 #anugro$232 #anugro$235 #anugro$238 #anugro$241 #anugro$244 #anugro$247 #anugro$250 #anugro$253 #anugro$256 #anugro$259 #anugro$262 #anugro$265 #anugro$268 #anugro$271 #anugro$274 #anugro$277 #anugro$280 #anugro$283 #anugro$286 #anugro$289 #anugro$292 #anugro$295 #anugro$298 #anugro$301 #anugro$304 #anugro$307 #anugro$310 #anugro$313 #anugro$316 #anugro$319 #anugro$322 #anugro$325 #anugro$328 #anugro$331 #anugro$334 #anugro$337 #anugro$340 #anugro$343 #anugro$346 #anugro$349 #anugro$352 #anugro$355 #anugro$358 #anugro$361 #anugro$364 #anugro$367 #anugro$370 #anugro$373 #anugro$376 #anugro$379 #anugro$382 #anugro$385 #anugro$388 #anugro$391 #anugro$394 #anugro$397 #anugro$400 #anugro$403 #anugro$406 #anugro$409 #anugro$412 #anugro$415 #anugro$418 #anugro$421 #anugro$424 #anugro$427 #anugro$430 #anugro$433 #anugro$436 #anugro$439 #anugro$442 #anugro$445 #anugro$448 #anugro$451 #anugro$454 #anugro$457 #anugro$460 #anugro$463 #anugro$466 #anugro$469 #anugro$472 #anugro$475 #anugro$478 #anugro$481 #anugro$484 #anugro$487 #anugro$490 #anugro$493 #anugro$496 #anugro$499 #anugro$502 #anugro$505 #anugro$508 #anugro$511 #anugro$514 #anugro$517 #anugro$520 #anugro$523 #anugro$526 #anugro$529 #anugro$532 #anugro$535 #anugro$538 #anugro$541 #anugro$544 #anugro$547 #anugro$550 #anugro$553 #anugro$556 #anugro$559 #anugro$562 #anugro$565 #anugro$568 #anugro$571 #anugro$574 #anugro$577 #anugro$580 #anugro$583 #anugro$586 #anugro$589 #anugro$592 #anugro$595 #anugro$598 #anugro$601 #anugro$604 #anugro$607 #anugro$610 #anugro$613 #anugro$616 #anugro$619 #anugro$622 #anugro$625 #anugro$628 #anugro$631 #anugro$634 #anugro$637 #anugro$640 #anugro$643 #anugro$646 #anugro$649 #anugro$652 #anugro$655 #anugro$658 #anugro$661 #anugro$664 #anugro$667 #anugro$670 #anugro$673 #anugro$676 #anugro$679 #anugro$682 #anugro$685 #anugro$688 #anugro$691 #anugro$694 #anugro$697 #anugro$700 #anugro$703 #anugro$706 #anugro$709 #anugro$712 #anugro$715 #anugro$718 #anugro$721 #anugro$724 #anugro$727 #anugro$730 #anugro$733 #anugro$736 #anugro$739 #anugro$742 #anugro$745 #anugro$748 #anugro$751 #anugro$754 #anugro$757 #anugro$760 #anugro$763 #anugro$766 #anugro$769 #anugro$772 #anugro$775 #anugro$778 #anugro$784 #anugro$790 #anugro$796 #anugro$802 #anugro$808 #anugro$814 #anugro$821 #anugro$827 #anugro$834 #anugro$840 #anugro$847 #anugro$853 #anugro$860 #anugro$866 #anugro$873 #anugro$880 #anugro$886 #anugro$893 #anugro$899 #anugro$905 #anugro$912 #anugro$918 #anugro$924 #anugro$930 #anugro$936 #anugro$942 #anugro$948
+			</hkparam>
+			<hkparam name="wildcardTransitions">#anugro$954</hkparam>
+		</hkobject>
+
