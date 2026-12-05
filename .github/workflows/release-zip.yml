@@ -242,13 +242,21 @@ jobs:
           DRY_FILENAME: out/Anubs_Animations_OStim_${{ needs.make-release.outputs.clean_version }}.zip
           DRY_VERSION: ${{ needs.make-release.outputs.clean_version }}
           DRY_DISPLAY_NAME: "Anub's animations for Ostim Standalone"
+          DRY_DESCRIPTION: |
+            FOMOD installer. requires OStim 7.2.0+
+
+            Should be safe mid playthrough
+
+            RUN PANDORA. MAKE SURE YOU DIDN'T MAX OUT ANIMATIONS COUNT.
           DRY_CHANGELOG: ${{ needs.make-release.outputs.changelog_text }}
         run: |
           echo "=== DRY RUN: Nexus Mods upload skipped ==="
           ls -lh "${DRY_FILENAME}"
           echo "version: ${DRY_VERSION}"
           echo "display_name: ${DRY_DISPLAY_NAME}"
-          echo "--- description & changelog ---"
+          echo "--- description ---"
+          printf '%s\n' "${DRY_DESCRIPTION}"
+          echo "--- changelog ---"
           printf '%s\n' "${DRY_CHANGELOG}"
 
       - name: Upload to Nexus Mods
@@ -261,6 +269,12 @@ jobs:
           filename: out/Anubs_Animations_OStim_${{ needs.make-release.outputs.clean_version }}.zip
           version: ${{ needs.make-release.outputs.clean_version }}
           display_name: "Anub's animations for Ostim Standalone"
+          description: |
+            FOMOD installer. requires OStim 7.2.0+
+
+            Should be safe mid playthrough
+
+            RUN PANDORA. MAKE SURE YOU DIDN'T MAX OUT ANIMATIONS COUNT.
           changelog: ${{ needs.make-release.outputs.changelog_text }}
           category: main
           update_mod_version: true
