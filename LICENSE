@@ -1,0 +1,160 @@
+Anub's Animations for OStim Standalone — Modding License & Third-Party Asset Notice
+Copyright (c) 2023-2026 tetherball88 (TangyTweaks / OstimTools).
+All Rights Reserved for Original Port Assets, except as explicitly granted below.
+
+================================================================================
+1. DEFINITIONS & SCOPE
+================================================================================
+- "The Pack" (or "The Mod") refers to Anub's Animations for OStim Standalone
+  (Nexus Mods: https://www.nexusmods.com/skyrimspecialedition/mods/101918 ;
+  GitHub: https://github.com/tetherball88/anubs-port-to-ostim-sa) across all
+  past, present, and future versions, releases, tags, and git commits.
+- "Port Author" refers to tetherball88 (also publishing as TangyTweaks and
+  OstimTools).
+- "Original Port Assets" refers to all original works authored, assembled,
+  configured, or rendered by the Port Author for OStim Standalone, including:
+  1. OStim Standalone scene, hub, and navigation graph JSON definitions
+     (`fomod/SKSE/Plugins/OStim/`), including scene progressions, manual hub
+     trees, actor/furniture alignments and offsets, actions, speed stages,
+     expressions, tags, auto-mode flags, and metadata;
+  2. Animation tagging and icon override JSON files
+     (`fomod/SKSE/Plugins/ppa-animation-tagging/Anubs.json` and any
+     `fomod/SKSE/Plugins/OIconForge/overrides/` files present in any version
+     or commit);
+  3. Custom pack icons (`fomod/Interface/OStim/icons/`), all 6 themed hub icon
+     packs (`fomod/hub-icons/`), and FOMOD installer preview/banner artwork
+     (`fomod/fomod/pictures/`);
+  4. FOMOD installer definitions (`fomod/fomod/ModuleConfig.xml`,
+     `fomod/fomod/info.xml`), adapted-furniture compatibility plugin
+     (`fomod/adaptedFurniturePatch/AnubAnimObjAdaptedFurniture.esp`),
+     documentation (`HUB_TREE.md`, `CHANGELOG.md`), utility scripts, and
+     release automation workflows (`.github/`);
+  5. Nemesis/Pandora behavior registration and modular integration files
+     configured for OStim Standalone (`fomod/Nemesis_Engine/`).
+- "Third-Party Animation & Object Assets" refers to the original SexLab (SLAL)
+  animation and object files created by Anub (`anubiss2167`) and included in
+  The Pack solely to make the port playable, specifically:
+  1. All Havok animation files (`fomod/meshes/actors/character/Animations/**/*.hkx`);
+  2. All original animation-object plugins, 3D meshes, textures, and bundled
+     source files (`fomod/anim-objects/`), as well as adapted furniture mesh
+     derivatives (`fomod/adaptedFurniturePatch/meshes/`).
+
+================================================================================
+2. PERMITTED USES (ORIGINAL PORT ASSETS)
+================================================================================
+Subject to the restrictions in Section 3, the Port Author grants you the
+following non-exclusive, royalty-free permissions for the Original Port Assets:
+
+a) Personal Use & Private Edits:
+   You may download, install, inspect, and modify the Original Port Assets for
+   your own personal, private Skyrim gameplay and load order (such as adjusting
+   `noRandomSelection`, scene tags, alignments, or local hub layouts for
+   personal use).
+
+b) Contributions (GitHub Forks & Pull Requests):
+   In accordance with the GitHub Terms of Service, you may fork this repository
+   on GitHub, make modifications in your fork for testing or development, and
+   submit Pull Requests, bug reports, or issues back to the official repository.
+
+c) Standalone Compatibility Patches, Alignment Overrides & Add-ons:
+   You may create and publish independent compatibility patches, alignment or
+   tag overrides, OStim hub/scene add-ons, PPA/OIconForge override packs, or
+   third-party integrations for The Pack, PROVIDED THAT:
+   - Your upload requires the official release of The Pack as an external
+     dependency;
+   - Your upload contains only your own original patch/override files and does
+     NOT bundle, mirror, copy, or redistribute this pack's scene JSONs, hub
+     JSONs, icons, tagging JSONs, Nemesis configs, or FOMOD files (referencing
+     scene IDs or minimal override keys as needed for compatibility is
+     permitted); and
+   - Clear credit and a link back to the official mod page are provided.
+
+d) Translations:
+   You may create and publish translations of The Pack (such as translated
+   scene/hub display names or FOMOD text), PROVIDED THAT:
+   - The translation is distributed strictly as a translation-only patch or
+     submitted via Pull Request;
+   - It does NOT bundle unmodified Original Port Assets, icons, Nemesis files,
+     or the full release archive; and
+   - Clear credit and a link back to the official mod page are provided.
+
+e) Modlists, Wabbajack & Nexus Collections:
+   You may include The Pack in Wabbajack modlists, Nexus Collections, or
+   similar curated lists, PROVIDED THAT the tool or list downloads The Pack
+   directly from its official Nexus Mods or GitHub release page rather than
+   re-hosting, mirroring, or repacking the archive.
+
+================================================================================
+3. PROHIBITED USES (ORIGINAL PORT ASSETS)
+================================================================================
+Without prior written permission from the Port Author, you may NOT:
+
+a) Redistribute, Mirror, or Re-upload:
+   Upload, host, mirror, repackage, or distribute the Original Port Assets (in
+   whole or in part, whether unmodified or modified, from any version, release,
+   or git commit) as a standalone mod, animation pack, AIO/mega-pack
+   compilation, fork, or replacement archive on Nexus Mods, LoversLab, Discord,
+   Patreon, Boosty, Steam Workshop, Bethesda.net, or any other website or
+   platform.
+
+b) Rip, Plagiarize, or Rebrand:
+   Extract or reuse the Original Port Assets — including scene JSONs, hub
+   structures, actor/furniture offset tuning, PPA tagging JSONs, OIconForge
+   overrides, custom or themed hub icons (`.dds`/`.png`), FOMOD configs/artwork,
+   or Nemesis configurations — to build, bundle into, or publish another
+   animation pack, port, icon pack, or mod under your own or another's name.
+
+c) Commercial Use or Paywalling:
+   Sell, rent, sublicense, or place the Original Port Assets, any derivative
+   patch, or any modpack bundling them behind a paywall, early-access lock,
+   donation gate, or commercial subscription.
+
+================================================================================
+4. THIRD-PARTY ANIMATION & OBJECT ASSETS (IMPORTANT NOTICE)
+================================================================================
+The Third-Party Animation & Object Assets (`.hkx` animations, original `.nif`
+meshes, textures, and anim-object `.esp` files) are NOT the work of the Port
+Author. Full credit belongs to the original creator:
+
+- Original Author: Anub (anubiss2167)
+- Original Mod: Anub's Animation Dump Reborn (SexLab / SLAL)
+  https://www.loverslab.com/files/file/2376-anubs-animation-dump-reborn
+
+Please note:
+1. No Ownership Claimed: The Port Author claims NO copyright or ownership over
+   the Third-Party Animation & Object Assets. All rights in those assets remain
+   exclusively with their original author.
+2. Unspecified Original License: The original author's releases did not specify
+   an explicit license. This LICENSE file governs ONLY the Port Author's
+   Original Port Assets and does NOT grant you any license, permission, or
+   rights to copy, modify, redistribute, or reuse the Third-Party Animation &
+   Object Assets. Any use beyond installing this pack for personal gameplay is
+   solely between you and the original rights holder.
+3. Technical Compatibility Adjustments: Where the Port Author performed minor
+   technical edits to `.hkx` or `.nif` files (such as cleaning Havok metadata,
+   baking actor/furniture offsets, or adapting object geometry strictly so the
+   animations work in OStim Standalone), no ownership is claimed over the
+   underlying animation or 3D artwork.
+4. Rights Holder Requests: This port is distributed non-commercially with full
+   credit to the original author. If the original rights holder requests any
+   attribution change, modification, or removal of their assets from this
+   repository and its official releases, please contact the Port Author via
+   GitHub or Nexus Mods and the request will be honored promptly.
+
+================================================================================
+5. CONTRIBUTOR LICENSE AGREEMENT (INBOUND CONTRIBUTIONS)
+================================================================================
+By submitting a Pull Request, patch, or other contribution to this repository,
+you represent that you have the right to submit the contribution and you grant
+the Port Author a perpetual, worldwide, irrevocable, royalty-free, transferable
+license to use, modify, reproduce, and distribute your contribution as part of
+the Original Port Assets across all official distribution channels.
+
+================================================================================
+6. DISCLAIMER OF WARRANTY
+================================================================================
+THE PACK AND ALL INCLUDED FILES ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO
+EVENT SHALL THE PORT AUTHOR OR CONTRIBUTORS BE LIABLE FOR ANY CLAIM, DAMAGES,
+OR OTHER LIABILITY ARISING FROM THE USE OF OR INABILITY TO USE THE PACK.

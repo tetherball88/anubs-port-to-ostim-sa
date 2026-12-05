@@ -150,6 +150,10 @@ jobs:
             echo "Error: fomod/Nemesis_Engine is missing from repository. Make sure it is committed." >&2
             exit 1
           fi
+          if [ ! -f "LICENSE" ]; then
+            echo "Error: LICENSE is missing from repository root." >&2
+            exit 1
+          fi
           mkdir -p out
           TAG="${{ steps.changelog.outputs.tag }}"
           (
@@ -158,6 +162,7 @@ jobs:
               -x "count-scenes.js" \
               -x "*.DS_Store"
           )
+          zip -j "out/Anubs_Animations_OStim_${TAG}.zip" LICENSE
 
       - name: Upload release artifact
         uses: actions/upload-artifact@v4
