@@ -1,0 +1,74 @@
+{
+    "name": "Anubs FFM Bed 2 (Invisible)",
+    "modpack": "Anubs",
+    "length": 10.133333,
+    "destination": "AnubsFfmBed2DoubleRight-5",
+    "speeds": [
+        {
+            "animation": "AnubsFfmBed2_6"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 0,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "bendover",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "sitting"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "vaginalsex",
+            "actor": 0,
+            "target": 1
+        },
+        {
+            "type": "holdinghand",
+            "actor": 1,
+            "target": 2
+        },
+        {
+            "type": "kissing",
+            "actor": 1,
+            "target": 2
+        }
+    ],
+    "tags": [
+        "doggystyle",
+        "transition"
+    ],
+    "furniture": "doublebed",
+    "offset": {
+        "x": -48,
+        "r": 180
+    },
+    "scaleOffsetWithFurniture": true,
+    "hkxOffset": {
+        "x": -48,
+        "y": 30,
+        "z": -44,
+        "r": 180
+    }
+}

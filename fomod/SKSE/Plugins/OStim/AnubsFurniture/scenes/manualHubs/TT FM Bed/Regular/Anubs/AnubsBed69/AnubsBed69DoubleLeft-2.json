@@ -1,0 +1,69 @@
+{
+    "name": "Anubs Bed 69(invisible)",
+    "modpack": "Anubs",
+    "length": 2,
+    "navigations": [
+        {
+            "destination": "AnubsBed69DoubleLeft-3",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "AnubsBed69DoubleLeft-1",
+            "description": "Back",
+            "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "AnubsBed69DoubleRight-2",
+            "description": "Switch Bed Side",
+            "icon": "OStim/symbols/switch"
+        },
+        {
+            "destination": "tt_fm_bed_regular_anubs",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "AnubsBed69_2"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "sitting"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "blowjob"
+        }
+    ],
+    "tags": [],
+    "furniture": "doublebed",
+    "offset": {
+        "x": 48
+    },
+    "scaleOffsetWithFurniture": true,
+    "hkxOffset": {
+        "x": 22,
+        "y": 7,
+        "z": -40,
+        "r": -90
+    }
+}

@@ -59,6 +59,7 @@
     ],
     "furniture": "bed",
     "hkxOffset": {
+        "y": 10,
         "z": -40,
         "r": 180
     }

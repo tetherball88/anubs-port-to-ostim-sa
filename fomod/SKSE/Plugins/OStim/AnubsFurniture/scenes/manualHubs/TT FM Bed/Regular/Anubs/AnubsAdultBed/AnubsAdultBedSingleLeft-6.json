@@ -1,0 +1,60 @@
+{
+    "name": "Anubs Adult Bed (invisible)",
+    "modpack": "Anubs",
+    "length": 5.8,
+    "destination": "AnubsAdultBedSingleLeft-5",
+    "speeds": [
+        {
+            "animation": "AnubsAdultBed_6"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 0,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "bendover",
+                "facingaway",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "analsex",
+            "actor": 0,
+            "target": 1
+        },
+        {
+            "type": "holdingneck",
+            "actor": 0,
+            "target": 1
+        }
+    ],
+    "tags": [
+        "doggystyle",
+        "transition"
+    ],
+    "furniture": "singlebed",
+    "offset": {
+        "x": 22
+    },
+    "scaleOffsetWithFurniture": true,
+    "hkxOffset": {
+        "x": -23,
+        "z": -41,
+        "r": 180
+    }
+}

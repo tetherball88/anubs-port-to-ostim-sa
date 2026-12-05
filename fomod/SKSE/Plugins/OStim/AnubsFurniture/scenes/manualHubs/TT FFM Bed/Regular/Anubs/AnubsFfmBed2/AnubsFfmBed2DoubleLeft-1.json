@@ -1,0 +1,83 @@
+{
+    "name": "Anubs FFM Bed 2 (Invisible)",
+    "modpack": "Anubs",
+    "length": 2,
+    "navigations": [
+        {
+            "origin": "tt_ffm_bed_regular_anubs",
+            "description": "Anubs FFM Bed 2 (Invisible)",
+            "icon": "OStim/sexual/doggystyle_mff"
+        },
+        {
+            "destination": "AnubsFfmBed2DoubleLeft-2",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "AnubsFfmBed2DoubleRight-1",
+            "description": "Switch Bed Side",
+            "icon": "OStim/symbols/switch"
+        },
+        {
+            "destination": "tt_ffm_bed_regular_anubs",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "AnubsFfmBed2_1"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 3,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "sitting"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "sitting"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "sitting"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "handjob",
+            "actor": 1,
+            "target": 0
+        },
+        {
+            "type": "handjob",
+            "actor": 2,
+            "target": 0
+        }
+    ],
+    "tags": [],
+    "furniture": "doublebed",
+    "offset": {
+        "x": 48
+    },
+    "scaleOffsetWithFurniture": true,
+    "hkxOffset": {
+        "x": -48,
+        "y": 30,
+        "z": -44,
+        "r": 180
+    }
+}

@@ -1,0 +1,55 @@
+{
+    "name": "Anubs Adult bed Boobjob(invisible)",
+    "modpack": "Anubs",
+    "length": 12,
+    "destination": "AnubsABedBoobjobSingleLeft-4",
+    "speeds": [
+        {
+            "animation": "AnubsABedBoobjob_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1,
+            "sosBend": -3,
+            "feetOnGround": true,
+            "tags": [
+                "lyingback",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "handjob"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "facial"
+        }
+    ],
+    "tags": [
+        "romantic"
+    ],
+    "furniture": "singlebed",
+    "offset": {
+        "x": 22
+    },
+    "scaleOffsetWithFurniture": true,
+    "hkxOffset": {
+        "x": -28,
+        "r": 180
+    }
+}
